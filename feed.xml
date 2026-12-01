@@ -5,207 +5,207 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:42:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:16:18 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>Discovery of amyloid-like short peptide assembly codes via an experimentally validated predictive computational platform</title>
-      <link>https://www.nature.com/articles/s41467-026-79591-6</link>
-      <guid isPermaLink="false">d-1c2756b222</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <title>NVIDIA Advances Wireless Networks as Platforms for Physical AI</title>
+      <link>https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</link>
+      <guid isPermaLink="false">d-07ddb593ba</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:52 GMT</pubDate>
+      <category>交叉与基础设施</category>
+      <description>&lt;p&gt;Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [&amp;amp;#8230;]&lt;/p&gt;
+&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/wireless-networks-physical-ai/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit</title>
+      <link>https://blogs.nvidia.com/blog/geonemo-open-toolkit/</link>
+      <guid isPermaLink="false">d-a5a912ed5c</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:47 GMT</pubDate>
+      <category>交叉与基础设施</category>
+      <description>&lt;p&gt;Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&amp;amp;#8230;]&lt;/p&gt;
+&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/geonemo-open-toolkit/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources</title>
+      <link>https://blogs.nvidia.com/blog/genesis-mission-fusion-research/</link>
+      <guid isPermaLink="false">d-80d5006805</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:31 GMT</pubDate>
+      <category>交叉与基础设施</category>
+      <description>&lt;p&gt;Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&amp;amp;#8230;]&lt;/p&gt;
+&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/genesis-mission-fusion-research/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research</title>
+      <link>https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/</link>
+      <guid isPermaLink="false">d-41ecee653c</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:26 GMT</pubDate>
+      <category>交叉与基础设施</category>
+      <description>&lt;p&gt;NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&amp;amp;#8230;]&lt;/p&gt;
+&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI could broaden the search for Nobel-worthy science</title>
+      <link>https://www.nature.com/articles/d41586-026-03908-0</link>
+      <guid isPermaLink="false">d-69d3314584</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-79591-6 Researchers use AI and simulations to decode how peptides form highly ordered amyloids rather than random clumps. Screening millions of sequences, they discover 33 structured amyloid materials, including 16 hydrogels.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79591-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03908-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Rejecting Perfection, Valuing Imperfection in Perinatal Care: a Mixed-Methods Study of Responsive Practice Through The Five Misfits by Beatrice Alemagna</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.02.06.26345631v3</link>
-      <guid isPermaLink="false">d-20177a4be3</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Picture books are recognised within the medical humanities as narrative tools capable of supporting reflective practice, emotional awareness and professional development among healthcare practitioners. In perinatal care, where relational demands are high and emotional exposure is constant, they may help practitioners examine implicit professional models, including attitudes towards vulnerability, imperfection and paternalism. This mixed-methods study explored how 34 perinatal professionals attending a postgraduate training programme interpreted The Five Misfits by Beatrice Alemagna, and how engagement with its characters supported reflection on responsive models of care. Forum-based written reflections following a facilitated reading of the picture book were analysed through inductive thematic analysis; eight thematic dimensions relevant to responsive care were scored on a bipolar scale (-2 to +2), and character profiles were compared statistically and read alongside qualitative excer…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.02.06.26345631v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3</link>
-      <guid isPermaLink="false">d-24c6a3ca0f</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;BackgroundIn randomized trials, first-line immune checkpoint inhibitor (ICI)-based therapy has shown excess early mortality versus chemotherapy- or targeted therapy-containing regimens. ICI monotherapy is often chosen for frail patients because it is perceived as less toxic. Whether treatment benefit varies with baseline prognosis is unknown, as poor-prognosis patients are underrepresented in trials. MethodsUsing the US Flatiron Health electronic health record-derived database, we emulated target trials among 8,688 patients initiating first-line therapy during 2011-2023 across five comparisons: pembrolizumab plus chemotherapy versus pembrolizumab in head and neck squamous cell carcinoma (HNSCC; PD-L1 CPS [&amp;amp;ge;]1 or unknown) and non-small cell lung cancer (NSCLC; PD-L1 TPS [&amp;amp;ge;]50%); carboplatin plus gemcitabine versus pembrolizumab in urothelial carcinoma; pembrolizumab versus chemotherapy in dMMR/MSI-H colorectal cancer; and ipilimumab plus nivolumab versus BRAF/MEK inhibition in BR…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers</title>
-      <link>https://www.nature.com/articles/s41467-026-79847-1</link>
-      <guid isPermaLink="false">d-85322eaeb4</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79847-1 Gaining deeper understanding of antimicrobial resistant Mycoplasma genitalium has been challenging due to its difficulty growing in laboratory conditions. Here, they developed a new culture-independent sequencing method that enables detailed genetic analysis directly from clinical samples.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79847-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RD-Embed: unified representations of rare-disease knowledge from clinical records</title>
-      <link>https://www.nature.com/articles/s41746-026-03496-3</link>
-      <guid isPermaLink="false">d-ef66deb7a2</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 29 November 2026; doi:10.1038/s41746-026-03496-3 RD-Embed: unified representations of rare-disease knowledge from clinical records&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03496-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Publicly Available Genomic Evidence for Nipah and Avian Influenza Viruses in Bangladesh: A Scoping Assessment of Metadata Completeness and Surveillance Representativeness at the Human-Animal Interface</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.23.768755v2</link>
-      <guid isPermaLink="false">d-6a29db21d6</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Bangladesh experiences recurrent Nipah virus (NiV) outbreaks and sustained avian influenza virus (AIV) activity. Whether public genomic records contain metadata needed to assess surveillance representativeness across hosts, locations, and time is unclear.We conducted a structured, source-based scoping assessment of publicly documented NiV and AIV genomic records from Bangladesh (2001-2025), drawing on NCBI GenBank/INSDC and cited peer-reviewed and public-health sources. A pilot registry contained 108 entries (55 NiV, 53 AIV). Metadata were retained only when explicitly reported; unverified fields were recorded as not extracted. The registry is not a complete census. Five analytical questions were prespecified; several could not be evaluated because accession-level metadata were unavailable. The 33-accession AIV set containing H5N1 and H3N8 was excluded from H5/H9-specific interpretation. In the pilot registry, 9/108 entries (8.3%) had explicitly reported host species; the separate hos…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.23.768755v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Efficient 3D Cell Tracking by Integer Programming Guided by Self-Supervised Division Scores</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.17.767274v1</link>
-      <guid isPermaLink="false">d-6a9e747671</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Recognizing divisions in cell tracking is difficult when cells are densely packed and divide frequently. A daughter can lie closer to a neighbor than to its mother, misleading distance-based linking. Visual cues can reduce such errors, but learning them often requires manual lineage annotations, which are particularly costly for 3D data. We propose an efficient self-supervised tracker trained without manual lineage annotations, using biological priors to extract reliable divisions from its distance-based tracks as labels. Networks trained on these labels predict division scores from mother-daughter images and the mothers temporal context to guide an integer linear program in resolving competing daughter assignments. Among the evaluated trackers, ours ranks first on one of three C. elegans datasets and second to a supervised tracker on the other two. It also needs less than half the training or tuning time of any compared method. Code is available at https://github.com/AnAncientMoon/Di…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.17.767274v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Distill-Mol: Learning unified molecular representations via cross-modal fusion and hierarchical geometric distillation</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.17.767226v1</link>
-      <guid isPermaLink="false">d-56677c3645</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Molecular representation learning aims to link molecular structures to downstream tasks in drug discovery and materials design. Molecules contain multi-level information, including semantic, topological, and geometric features. However, existing methods often rely on single-modality representations or shallow fusion strategies, limiting their ability to capture complex structure-property relationships. To address this issue, this paper proposes Distill-Mol, a multimodal molecular representation learning framework that formulates molecular representation learning as a language-structure-physics (LSP) collaborative modeling problem. Distill-Mol aligns SMILES semantics, molecular topology, and three-dimensional geometric information in a shared representation space and transfers geometric knowledge from a teacher trained with conformation angle noise to a student trained with coordinate Gaussian noise, enhancing geometric consistency and structural interpretability. In the fusion stage, …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.17.767226v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cognitive functions relate to the decision-dependent component of football skill in youth academy players</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.24.768799v1</link>
-      <guid isPermaLink="false">d-b76da2b2ac</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Talent identification in football relies increasingly on objective tests. However, these tests capture physical performance better than decision-making, that is, perceiving a game situation and choosing an action. It also remains unclear whether general cognitive functions relate to decision-making on the pitch, partly because studies usually judge skill by playing level or coach ratings, which do not separate decision-making from athletic ability. To address this gap, we tested 79 male academy players aged 12-18 years with a computerized cognitive battery and a football simulator that scores football-specific cognition (decision-making), accuracy, ball control and athletic performance separately. The computerized battery yielded six domain scores: processing speed, executive control, attentional stability, dynamic attention, working memory and cognitive resilience. Processing speed and cognitive resilience correlated with the simulators cognition score, whereas executive control and …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.24.768799v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chewing-related changes in ankle muscle activity and spectral power are modulated by oral anesthesia during single-leg stance</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.23.768621v1</link>
-      <guid isPermaLink="false">d-2decc8f100</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Mastication can facilitate lower-limb motor output, yet whether its influence on postural muscle control depends on oral sensory feedback is unknown. In a randomized, placebo-controlled, parallel-group study, 27 healthy adults performed sub-maximal single-leg stance trials at baseline, after unilateral buccal lidocaine (n = 12) or placebo (n = 15) spray, and while chewing gum. Center-of-pressure sway and surface electromyography of the tibialis anterior (TA) and medial gastrocnemius (GM) were analyzed during the first 3 s of unipedal support. Sway area showed no significant Group, Block, or interaction effects. Group differences emerged only in the change from spray alone to chewing: GM amplitude increased overall, whereas TA amplitude increased only with placebo and TA-GM coactivation only under anesthesia (Group-by-Block interactions). An exploratory cluster-based analysis, at the threshold of significance, showed greater chewing-related increases in TA spectral power (20-200 Hz) un…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.23.768621v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.26.769488v1</link>
-      <guid isPermaLink="false">d-b547042a35</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Regulators must keep testing AI systems even after initial release</title>
+      <link>https://www.nature.com/articles/d41586-026-03910-6</link>
+      <guid isPermaLink="false">d-a8ec731087</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data leakage. We developed a leakage-aware pipeline using 13,469 peptides from DRAMP v5.0 and UniProt, clustered at 40% sequence identity with CD-HIT to enforce cluster-level splitting. A Random Forest trained on sequence and physicochemical features achieved an AUC-ROC of 0.939 and a Matthews correlation coefficient (MCC) of 0.671 on a cluster-disjoint test set (mean AUC-ROC 0.923 {+/-} 0.012 across 20 repeated cluster-disjoint splits, versus 0.945 {+/-} 0.004 under random splitting). Adding ESMFold-derived structural features did not improve aggregate metrics; a diagnostic analysis that separated directly folded from propagated sequences, and examined a length confound, showed a small positive difference (+0.010 AUC, not tested for significance) on directly folded sequences and …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.26.769488v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6 Regulators must keep testing AI systems even after initial release&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03910-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bone Marrow Polyethylene Microplastics Favour Tet2-mutant Haematopoiesis and Aggravate Atherosclerosis</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.20.767985v1</link>
-      <guid isPermaLink="false">d-7aa6c3e54f</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;We investigated whether polyethylene microplastics (PE-MPs) in bone marrow influence clonal haematopoiesis and atherosclerosis. Pyrolysis-gas chromatography/mass spectrometry detected polyethylene in bone marrow aspirates from 27 of 31 adults (87.1%). In Ldlr-/- mice competitively transplanted with wild-type and Tet2+/- marrow, intratibial PE-MPs exposure increased atherosclerotic lesion area in the aortic arch and root, the relative contribution of Tet2+/- donor cells, and the abundance of mutant-derived myeloid cells. In a separate cohort reconstituted with Tet2+/- marrow alone, single-cell RNA sequencing revealed transcriptional signatures of granulocyte-monocyte lineage priming and cellular stress in haematopoietic stem and multipotent progenitor cells following PE-MPs exposure. These findings suggest that marrow PE-MPs exposure can modify Tet2-mutant clonal haematopoiesis and exacerbate atherosclerosis in mice.&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.20.767985v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.23.767962v1</link>
-      <guid isPermaLink="false">d-e304249ca0</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Photosynthesis is a well-studied and essential biochemical process on Earth. It converts light energy into chemical energy by coupling the photosynthetic electron transport chain to the Calvin-Benson-Bassham (CBB) cycle. Central to this coupling is the proton motive force (PMF) across the thylakoid membrane. It drives ATP synthesis, and its partitioning into membrane potential ({Delta}{Psi}) and proton gradient ({Delta}pH) regulates photoprotection and electron flow. How processes in the thylakoid membrane shape the size and composition of the PMF is, however, difficult to measure directly, as the available signals, whether from gas exchange or spectroscopy, integrate several processes. Mechanistic models of PMF regulation have been used to simulate its behavior, but it has not been assessed how much information standard measurements contain about the underlying mechanisms. We extended a dynamic model of C3 photosynthesis to combine an explicit description of {Delta}{Psi} and {Delta}p…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.23.767962v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Durable Tumor Volume Plateau Characterizes Long-Term Responders to Ivosidenib in IDH-Mutant Glioma</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.26.26368351v2</link>
-      <guid isPermaLink="false">d-c315d346c3</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Purpose/Objectives: IDH inhibitor therapy is now FDA-approved for low-grade IDH-mutated (mIDH) gliomas. Early studies with short follow-up periods have reported variable tumor volume reduction. We describe radiographic responses in long-term responders. Materials/Methods: MRIs in patients with progressive mIDH[LK1.1] gliomas treated with targeted therapy for &amp;gt;36 months from 2019-2024 were retrospectively reviewed. Contouring of T2/FLAIR sequences were performed to calculate tumor volumes. Results: From total 49 consecutive patients started on targeted therapy, 13 were included (11 astrocytoma, 2 oligodendroglioma). Total 157 MRI were analyzed. All were on treatment with ivosidenib. Median duration of treatment was 59.5 months (range 37.4-79.3) with 1/13 offered chemoradiation due to radiographic progression. Pretreatment tumor volume increased at the rate of 12.6 cc/year (p = 0.0007) but declined during the first year of therapy at the rate of -9.73 cc/year (p &amp;lt; 0.001). Afterwards, th…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.26.26368351v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Duodenal microbiota and associated environmental enteric dysfunction in undernourished Bangladeshi women and gnotobiotic mice</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.08.14.26360472v3</link>
-      <guid isPermaLink="false">d-3d56b64fe0</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Undernutrition is an intergenerational global health challenge. Environmental enteric dysfunction (EED) is a small intestinal (SI) disorder characterized by villous atrophy, gut barrier dysfunction, malabsorption and systemic inflammation. To examine its pathogenesis and role in undernutrition, we performed esophagogastroduodenoscopy on undernourished Bangladeshi women with EED and their healthy counterparts. Histologic characterization of duodenal mucosal biopsies, aptamer-based proteomic analyses of their duodenal mucosa and plasma, plus metagenomic analyses of their duodenal and fecal microbiota, revealed associations between bacterial taxa and duodenal tissue and plasma proteomes indicative of EED. Colonization of germ-free female mice with consortia of duodenal bacteria from these women, followed by measurements of SI bacterial abundances, SI cellular patterns of gene expression (single nucleus RNA-seq), plus proteomic and flow cytometric analyses disclosed bacterial, epithelial,…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.08.14.26360472v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Smaller Targets and a Shorter Warning: Changes in the Cyberthreat to US Health Care Providers Before and After Generative AI</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.17.26368300v3</link>
-      <guid isPermaLink="false">d-03532eef55</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now</title>
+      <link>https://www.nature.com/articles/d41586-026-03913-3</link>
+      <guid isPermaLink="false">d-b0668c36d4</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Hospitals are critical infrastructure, and attacks on them harm patients at the facility attacked and at its neighbors. Two assumptions shape where defensive investment and national support go: that large organizations are the main targets, and that generative AI is accelerating the threat. We tested both with two public US sources, using interrupted time-series regression with a break at December 2022, the month after ChatGPT was released. We used 578 entries from the federal catalog of known exploited vulnerabilities, published between November 2021 and October 2025, and 3,603 provider hacking incidents among 8,093 federal breach reports. Monthly incidents rose 32.2% per year before the break and did not accelerate afterward; an acceleration of 21% per year would have been detected. The share of incidents affecting fewer than 5,000 individuals fell before the break and rose afterward. A break exists (bootstrap P = .006), but it is dated August to November 2021, holds at every size t…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.17.26368300v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03913-3 The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today’s capabilities.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03913-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Automating postmarketing pharmacovigilance with large language model agents</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.10.26367711v2</link>
-      <guid isPermaLink="false">d-cd557a4475</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Brain cells for hire: scientists are using computers that run on human neurons</title>
+      <link>https://www.nature.com/articles/d41586-026-03514-0</link>
+      <guid isPermaLink="false">d-7d1b540d62</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Postmarketing pharmacovigilance relies on spontaneous adverse event reporting and labor-intensive observational studies, which suffer from underreporting and delayed risk detection. Large language model (LLM) agents could automate real-world evidence generation, but generalist agents make ad hoc analytical decisions that compromise epidemiological validity and reproducibility. Here we present MedCheckpoint, a multi-agent LLM system for automated postmarketing pharmacovigilance. MedCheckpoint grounds each analytical stage in a curated, source-traceable medical knowledge base, locks core study-design parameters before execution, performs patient-level analyses with human-written deterministic statistical tools, and enforces checkpoint rules that abort infeasible analyses, with optional human-in-the-loop review. We evaluated MedCheckpoint using a 54-question benchmark on a dual-purpose simulated electronic health record (EHR) testbed of 2.7 million individuals, designed with reliable cli…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.10.26367711v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03514-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.05.15.26352687v4</link>
-      <guid isPermaLink="false">d-a3be7a4acc</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: Several professional medical societies have removed race and ethnicity from widely used clinical algorithms with implications for millions. Public perspectives on these reforms, particularly outside the United States, have not been systematically explored. Methods: We conducted a multinational cross-sectional online survey with closed and open-ended questions among adults recruited through Prolific in January 2026, with quota sampling for equal participation by sex and across 10 categories of self-identified race and ethnicity. Participants reviewed four guideline-referenced algorithms representing different reform approaches (kidney function, spirometry, cardiovascular risk, and fracture risk), and rated representation, harms, benefits, and preferences between race-specific and race-free versions. Net comfort was the percentage comfortable minus the percentage uncomfortable. Quantitative analyses were descriptive; open-ended responses underwent content analysis. Results: …&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.05.15.26352687v4&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>AI-designed molecules look impressive. How often do they work?</title>
+      <link>https://www.nature.com/articles/d41586-026-03887-2</link>
+      <guid isPermaLink="false">d-51a83a8756</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03887-2 The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03887-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>VNtyper 2 enables open-access short-read genotyping of MUC1 VNTR variants in ADTKD at high-speed</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.05.27.26352937v2</link>
-      <guid isPermaLink="false">d-f95bb400b8</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Introduction: ADTKD-MUC1 is one of the major entities of ADTKD caused by frameshift variants in the MUC1 VNTR that standard short-read sequencing fails to detect. Existing 59dupC-targeted probe-extension assays do not allow for broad screening and miss atypical non-dupC variants and 59dupC in repeat units with altered primer-binding sequence. Recently, VNtyper, a Kestrel-based genotyping pipeline with optional code-adVNTR cross-validation for MUC1 VNTR genotyping from short-read data circumvented this limitation, but needed further development for easy access and rapid sample processing. Methods: VNtyper 2 is a modular, production-grade tool for MUC1 VNTR genotyping from short-read data, with a companion web platform, VNtyper-Online (https://vntyper.org), for freely available browser-based analysis with short turnaround and without local bioinformatics infrastructure. We validated VNtyper 2 on 2000 simulated samples and 142 clinical exomes with independently confirmed genotypes. Resul…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.05.27.26352937v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Metasurface accelerated neural networks for gaze estimation in AR and VR</title>
+      <link>https://www.nature.com/articles/s41467-026-80377-z</link>
+      <guid isPermaLink="false">d-e21d7f62c9</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-80377-z Efficient gaze estimation is important for augmented and virtual reality. Here, the authors demonstrate MetaGaze, a metasurface-based neural network that performs optical feature extraction to reduce digital computation for eye segmentation and gaze estimation.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80377-z&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Clinical AI agents require oversight beyond answer accuracy</title>
-      <link>https://www.nature.com/articles/s41746-026-03559-5</link>
-      <guid isPermaLink="false">d-5340bb0dcd</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Protein O -fucosylation mediated by SPINDLY regulates mucilage cellulose synthesis in Arabidopsis</title>
+      <link>https://www.nature.com/articles/s41467-026-79801-1</link>
+      <guid isPermaLink="false">d-f44191982d</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 28 November 2026; doi:10.1038/s41746-026-03559-5 Clinical AI agents can carry tasks across steps. This changes the safety problem. The question is not only whether an AI system gives a correct response, but what working narrative it carries into action. A wrong narrative can move through tools, tasks, and care. Clinical oversight should examine the agent’s goal, narrative, tools, uncertainty, and stopping conditions before it enters workflow.&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03559-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79801-1 Post-translational modifications can regulate cellulose synthase activity. Here, the authors show that O-fucosylation of the cellulose synthase interactor TRM4 by SPINDLY modulates cellulose deposition in the mucilage of Arabidopsis seeds.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79801-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tissue reconstruction with generative AI</title>
+      <link>https://www.nature.com/articles/s41592-026-03332-2</link>
+      <guid isPermaLink="false">d-0770746304</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 01 December 2026; doi:10.1038/s41592-026-03332-2 LUNA learns spatial priors over existing spatial transcriptomics datasets to infer spatial locations of dissociated single cells and reconstruct tissue structure based on gene expression.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03332-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multi-large language model systems exhibit robust semantic collapse</title>
+      <link>https://www.nature.com/articles/s42256-026-01345-2</link>
+      <guid isPermaLink="false">d-51ff302056</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 01 December 2026; doi:10.1038/s42256-026-01345-2 When multiple large language models converse in a closed loop, their vocabulary grows while their range of meanings narrows. None of 13 tested interventions, from decoding to reinforcement learning, reliably reversed this semantic collapse.&lt;/p&gt;
+&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01345-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Blockchain and federated learning for health data integrity, privacy preservation, and ethical compliance: a systematic review and research agenda</title>
+      <link>https://www.nature.com/articles/s41746-026-03483-8</link>
+      <guid isPermaLink="false">d-902f01dd06</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 01 December 2026; doi:10.1038/s41746-026-03483-8 Blockchain and federated learning for health data integrity, privacy preservation, and ethical compliance: a systematic review and research agenda&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03483-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Neuro-symbolic LLM integration in clinical medicine: a systematic review and taxonomy</title>
+      <link>https://www.nature.com/articles/s41746-026-03364-0</link>
+      <guid isPermaLink="false">d-21ced159fb</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 01 December 2026; doi:10.1038/s41746-026-03364-0 Neuro-symbolic LLM integration in clinical medicine: a systematic review and taxonomy&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03364-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Longitudinal smartphone-derived homestay as an early indicator of affective episode onset in bipolar disorder</title>
+      <link>https://www.nature.com/articles/s41746-026-03188-y</link>
+      <guid isPermaLink="false">d-0e9c14f267</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 01 December 2026; doi:10.1038/s41746-026-03188-y Longitudinal smartphone-derived homestay as an early indicator of affective episode onset in bipolar disorder&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03188-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evaluating speech markers for diagnostic and symptom classification in affective and psychotic disorders</title>
+      <link>https://www.nature.com/articles/s41746-026-03485-6</link>
+      <guid isPermaLink="false">d-bfa568c9e5</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 01 December 2026; doi:10.1038/s41746-026-03485-6 Evaluating speech markers for diagnostic and symptom classification in affective and psychotic disorders&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03485-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</title>
+      <link>https://arxiv.org/abs/2611.41910v1</link>
+      <guid isPermaLink="false">d-55d16efc42</guid>
+      <pubDate>Mon, 30 Nov 2026 18:59:51 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalign…&lt;/p&gt;
+&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2611.41910v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</title>
+      <link>https://arxiv.org/abs/2611.41909v1</link>
+      <guid isPermaLink="false">d-bfbe173fb2</guid>
+      <pubDate>Mon, 30 Nov 2026 18:59:50 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event vid…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2611.41909v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement</title>
+      <link>https://arxiv.org/abs/2611.41908v1</link>
+      <guid isPermaLink="false">d-36c0f62165</guid>
+      <pubDate>Mon, 30 Nov 2026 18:59:48 GMT</pubDate>
+      <category>数字产品与交互</category>
+      <description>&lt;p&gt;Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured …&lt;/p&gt;
+&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2611.41908v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
