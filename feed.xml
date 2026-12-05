@@ -5,9 +5,199 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:02:54 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
+    <item>
+      <title>Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging</title>
+      <link>https://www.nature.com/articles/s41467-026-79831-9</link>
+      <guid isPermaLink="false">d-72d3211711</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79831-9 Halide perovskites could enable next-generation X-ray detectors, but producing high-quality, strain-free wafers remains difficult. Han et al. used ultrasonic spray coating to create scalable wafers and integrated them with a transistor array for low-dose, high-resolution imaging.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79831-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Expanding AI access for California’s public servants</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid isPermaLink="false">d-446bf7c5ff</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/expanding-ai-access-california-government&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Monitor AWS Quick and Kiro usage and adoption across your organization</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
+      <guid isPermaLink="false">d-b596102116</guid>
+      <pubDate>Fri, 04 Dec 2026 15:47:36 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid isPermaLink="false">d-fca73d6d28</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/sierra-internal-ai-codex&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</title>
+      <link>https://www.nature.com/articles/s41586-026-11503-6</link>
+      <guid isPermaLink="false">d-e6a6528ce9</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41586-026-11503-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What’s going on with AI and Internet encryption?</title>
+      <link>https://www.nature.com/articles/d41586-026-03989-x</link>
+      <guid isPermaLink="false">d-371c7d7fc4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03989-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why AI alone can’t end language inequality in science</title>
+      <link>https://www.nature.com/articles/d41586-026-03959-3</link>
+      <guid isPermaLink="false">d-ca0644c73a</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03959-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What the world’s biggest AI research conference reveals about the future of the field</title>
+      <link>https://www.nature.com/articles/d41586-026-02726-8</link>
+      <guid isPermaLink="false">d-3d6861e7ff</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-02726-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genome-wide mapping of transcription factor/DNA interactions reveals quantitative constraints on transcriptional regulation</title>
+      <link>https://www.nature.com/articles/s41467-026-79396-7</link>
+      <guid isPermaLink="false">d-7eb17af36a</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79396-7 Morphogen gradients provide positional information during development, but how they generate precise gene-expression patterns remains unclear. Here, the authors quantitatively map Bicoid-DNA interactions and show that passive competition with nucleosomes, coupled to enhancer and promoter dynamics, can explain the transcriptional response of the developmental target gene hunchback.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79396-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Post-CAR T enterocolitis and the risks of living drugs</title>
+      <link>https://www.nature.com/articles/s41591-026-04769-w</link>
+      <guid isPermaLink="false">d-c277d0ca35</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Nature Medicine, Published online: 04 December 2026; doi:10.1038/s41591-026-04769-w Enterocolitis following treatment with ciltacabtagene autoleucel highlights the potential risks of persistent CAR T cells, in which tissue inflammation and clonal evolution challenge the assumption that long-term persistence is always beneficial.&lt;/p&gt;
+&lt;p&gt;Nature Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41591-026-04769-w&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Machine learning for ecology</title>
+      <link>https://www.nature.com/articles/s41592-026-03399-x</link>
+      <guid isPermaLink="false">d-208360b409</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03399-x Machine learning methods can help find ecological patterns that humans might miss, fill in gaps in data collection, and predict species response to habitat change.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03399-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Behavioral analysis with foundation models</title>
+      <link>https://www.nature.com/articles/s41592-026-03402-5</link>
+      <guid isPermaLink="false">d-8e5be3d5c0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03402-5 Foundation models are poised to transform behavioral studies of rodents and other organisms.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03402-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New detectors for biological microscopy</title>
+      <link>https://www.nature.com/articles/s41592-026-03398-y</link>
+      <guid isPermaLink="false">d-9f8e6045d4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03398-y The landscape of microscopic biological information may change as new detection modes are tested.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03398-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-designed whole genomes</title>
+      <link>https://www.nature.com/articles/s41592-026-03400-7</link>
+      <guid isPermaLink="false">d-50260ba59e</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03400-7 Genome language models are being used to generate functional genomes, beginning a new era of AI-guided synthetic genomics.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03400-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multimodal large language models converge towards the human-like geometry of abstract emotion</title>
+      <link>https://www.nature.com/articles/s42256-026-01338-1</link>
+      <guid isPermaLink="false">d-be24e98abf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 04 December 2026; doi:10.1038/s42256-026-01338-1 Du, Lu and colleagues show that multimodal AI models can develop representations of emotion concepts, capturing both emotion categories and dimensions while closely aligning with patterns of activity in the human brain.&lt;/p&gt;
+&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01338-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uncovering the hidden language of ECG and PPG for disease prediction</title>
+      <link>https://www.nature.com/articles/s41746-026-03571-9</link>
+      <guid isPermaLink="false">d-b3ed7251c6</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 04 December 2026; doi:10.1038/s41746-026-03571-9 Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since the early 20th century, but recent advances in deep learning have revealed hidden insights in their waveforms, enabling diagnostics that exceed human abilities and multi-system disease prediction. Yet translating these signals into better care requires more than model accuracy. Robust benchmarking, uncertainty-aware predictions and evidence of clinical benefit will determine whether AI-enabled waveforms become useful biomarkers or remain promising algorithms.&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03571-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The live chain and digital medicine: opportunities for future combat casualty care</title>
+      <link>https://www.nature.com/articles/s41746-026-03555-9</link>
+      <guid isPermaLink="false">d-86317a4b19</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 04 December 2026; doi:10.1038/s41746-026-03555-9 The live chain and digital medicine: opportunities for future combat casualty care&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03555-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Towards responsible AI for adolescent mental health and well-being. Recommendations for industry, policy, and research</title>
+      <link>https://www.nature.com/articles/s41746-026-03461-0</link>
+      <guid isPermaLink="false">d-852bbcd80d</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 04 December 2026; doi:10.1038/s41746-026-03461-0 Towards responsible AI for adolescent mental health and well-being. Recommendations for industry, policy, and research&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03461-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Personalizable models of cardiac elasticity with physics-informed symbolic regression</title>
+      <link>https://www.nature.com/articles/s41746-026-03419-2</link>
+      <guid isPermaLink="false">d-028113b49e</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 04 December 2026; doi:10.1038/s41746-026-03419-2 Personalizable models of cardiac elasticity with physics-informed symbolic regression&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03419-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’</title>
       <link>https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/</link>
@@ -16,196 +206,6 @@
       <category>交叉与基础设施</category>
       <description>&lt;p&gt;When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&amp;amp;#8230;]&lt;/p&gt;
 &lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid</title>
-      <link>https://blogs.nvidia.com/blog/grid-data-centers/</link>
-      <guid isPermaLink="false">d-a1e8919601</guid>
-      <pubDate>Thu, 03 Dec 2026 23:41:53 GMT</pubDate>
-      <category>交叉与基础设施</category>
-      <description>&lt;p&gt;The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&amp;amp;#8230;]&lt;/p&gt;
-&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/grid-data-centers/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing mid-conversation instructions in the Gemini API</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">d-ff9b25d084</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Update system instructions and tools mid-conversation while preserving your prompt cache.&lt;/p&gt;
-&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline</title>
-      <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</link>
-      <guid isPermaLink="false">d-b506307e9c</guid>
-      <pubDate>Thu, 03 Dec 2026 17:43:50 GMT</pubDate>
-      <category>交叉与基础设施</category>
-      <description>&lt;p&gt;Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [&amp;amp;#8230;]&lt;/p&gt;
-&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The latest AI news we announced in November 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-      <guid isPermaLink="false">d-ef6d20ee2f</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Here are Google’s latest AI updates from November 2026&lt;/p&gt;
-&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench</title>
-      <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link>
-      <guid isPermaLink="false">d-e716875acd</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:33 GMT</pubDate>
-      <category>交叉与基础设施</category>
-      <description>&lt;p&gt;At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences [&amp;amp;#8230;]&lt;/p&gt;
-&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-      <link>https://openai.com/business/customer-stories/intuit</link>
-      <guid isPermaLink="false">d-3deb104ec6</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/intuit&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>3 Gemini holiday trends — and prompts to try</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
-      <guid isPermaLink="false">d-210abbc3c7</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.&lt;/p&gt;
-&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How we measure alignment</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid isPermaLink="false">d-702f3f3438</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/how-we-measure-alignment&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pillsbury is rethinking access to its collective legal knowledge</title>
-      <link>https://openai.com/business/customer-stories/pillsbury</link>
-      <guid isPermaLink="false">d-1cae02a914</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/pillsbury&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HyperTransport: Amortized Conditioning of T2I Generative Models</title>
-      <link>https://machinelearning.apple.com/research/hypertransport-amortized-conditioning</link>
-      <guid isPermaLink="false">d-f7695766ab</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested attribute. This limitation has driven interest in activation steering techniques that offer more stable and predictable control over model behavior. However, existing activation steering methods require per-concept optimization, which makes them ill-suited to deployment scenarios where the concept…&lt;/p&gt;
-&lt;p&gt;Apple 机器学习研究 · 官方一手 · &lt;a href=&quot;https://machinelearning.apple.com/research/hypertransport-amortized-conditioning&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FastFrames: Video Generation at Interactive Latency</title>
-      <link>https://machinelearning.apple.com/research/fastframes-video-generation</link>
-      <guid isPermaLink="false">d-fd94c2f880</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over…&lt;/p&gt;
-&lt;p&gt;Apple 机器学习研究 · 官方一手 · &lt;a href=&quot;https://machinelearning.apple.com/research/fastframes-video-generation&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Statistically Optimal and Near Linear Time Hypothesis Selection</title>
-      <link>https://machinelearning.apple.com/research/optimal-hypothesis-selection</link>
-      <guid isPermaLink="false">d-946f6cfa86</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it. We give a learner that achieves α = 2 with O(log(n/δ)/ε^2) samples of p, with probability at least 1− δ. This matches the sample complexity of Yatracos’s factor-3 estimator, and it removes the logarithmic factors in the factor-2 bound of…&lt;/p&gt;
-&lt;p&gt;Apple 机器学习研究 · 官方一手 · &lt;a href=&quot;https://machinelearning.apple.com/research/optimal-hypothesis-selection&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Points That Matter: Informative Point Selection for Training-Free Referring Segmentation</title>
-      <link>https://machinelearning.apple.com/research/informative-point-selection</link>
-      <guid isPermaLink="false">d-252cd9dbd5</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to construct informative prompts under a small point budget without task-specific training. Our method, PinPoint, fuses four classical visual cues to select spatially diverse interior points, uses a frozen vision-language model (VLM) to verify their positive or negative semantics, and filters low-confidence…&lt;/p&gt;
-&lt;p&gt;Apple 机器学习研究 · 官方一手 · &lt;a href=&quot;https://machinelearning.apple.com/research/informative-point-selection&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A drug to help keep common breast tumours at bay</title>
-      <link>https://www.nature.com/articles/d41586-026-03902-6</link>
-      <guid isPermaLink="false">d-b88c6da47b</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03902-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What is Lean? A guide to the software verifying AI maths breakthroughs</title>
-      <link>https://www.nature.com/articles/d41586-026-03876-5</link>
-      <guid isPermaLink="false">d-b842305cd7</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03876-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Internet security needs urgent ‘post-quantum’ upgrade — what you need to know</title>
-      <link>https://www.nature.com/articles/d41586-026-03971-7</link>
-      <guid isPermaLink="false">d-f29b51f957</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03971-7 Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography.&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03971-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The cost of efficiency in flexible neural representations</title>
-      <link>https://www.nature.com/articles/s41467-026-80079-6</link>
-      <guid isPermaLink="false">d-2649f8a498</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80079-6 Neural mechanisms underlying working memory updating are not fully understood. The authors show that the monkey prefrontal cortex reuses one neural subspace to flexibly update working memory. This efficient code is more error-prone, and nucleus basalis stimulation improves performance by expanding its dimensionality.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80079-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Author Correction: Topological rejection of noise by quantum skyrmions</title>
-      <link>https://www.nature.com/articles/s41467-026-80004-x</link>
-      <guid isPermaLink="false">d-c1dd255192</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80004-x Author Correction: Topological rejection of noise by quantum skyrmions&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80004-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing</title>
-      <link>https://www.nature.com/articles/s41467-026-80002-z</link>
-      <guid isPermaLink="false">d-b16eddfaef</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80002-z Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80002-z&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
