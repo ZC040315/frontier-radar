@@ -5,207 +5,207 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:41:59 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>We should plan for the possibility of AI suffering</title>
-      <link>https://www.nature.com/articles/d41586-026-04006-x</link>
-      <guid isPermaLink="false">d-2d0d4ffcb6</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <title>AI’s water use is colossal — scientists are now revealing just how big</title>
+      <link>https://www.nature.com/articles/d41586-026-04017-8</link>
+      <guid isPermaLink="false">d-ca6ba93510</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04006-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04017-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI should free workers, not overburden them</title>
-      <link>https://www.nature.com/articles/d41586-026-04005-y</link>
-      <guid isPermaLink="false">d-ee9f754ac2</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Pedunculopontine input to the basal ganglia controls locomotion and relieves motor symptoms in a mouse model of Parkinson’s disease</title>
+      <link>https://www.nature.com/articles/s41467-026-79909-4</link>
+      <guid isPermaLink="false">d-d94a208397</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-79909-4 How the PPN controls locomotion through downstream circuits remains unclear. Here, the authors show a glutamatergic PPN–SNr pathway that regulates locomotion through gait modulation.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79909-4&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial</title>
+      <link>https://www.nature.com/articles/s41591-026-04765-0</link>
+      <guid isPermaLink="false">d-bd688b5d27</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Nature Medicine, Published online: 09 December 2026; doi:10.1038/s41591-026-04765-0 In a randomized physician-assistance trial, a newly developed large language model for rare-disease diagnosis strongly improved physicians’ diagnostic accuracy compared to the use of internet search alone.&lt;/p&gt;
+&lt;p&gt;Nature Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41591-026-04765-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation</title>
+      <link>https://www.nature.com/articles/s41592-026-03417-y</link>
+      <guid isPermaLink="false">d-c52341c6d4</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04005-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03417-y AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03417-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>NIR-II imaging-guided photoactivatable nanovaccine reprograms immuno-suppressive microenvironment in glioblastoma</title>
-      <link>https://www.nature.com/articles/s41467-026-79819-5</link>
-      <guid isPermaLink="false">d-7232ec8889</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Neural spectral prediction for structure annotation with tandem mass spectrometry</title>
+      <link>https://www.nature.com/articles/s41592-026-03376-4</link>
+      <guid isPermaLink="false">d-ddd3529bdf</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03376-4 ICEBERG is a deep learning tool that predicts how small molecules fragment, enabling rapid structural annotation from tandem mass spectra. Applied to clinical studies, synthetic reactions and more, it accelerates the discovery of unknown molecules.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03376-4&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Embodied intelligence enables agentic automation in microscopy</title>
+      <link>https://www.nature.com/articles/s41592-026-03312-6</link>
+      <guid isPermaLink="false">d-c4bc7eff58</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79819-5 Due to its highly immunosuppressive microenvironment and the blood-brain barrier, glioblastoma is largely refractory to immunotherapy. Here, the authors develop a near-infrared II imaging-guided photoactivatable nanovaccine for in-situ induction of pyroptosis and immune remodelling, resulting in anti-tumour activity in preclinical models of glioblastoma.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79819-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03312-6 The embodied intelligence microscope system is a smart microscopy platform that can handle a range of samples and experiments, including microscale manipulation of samples and adaptive adjustment of hardware settings.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03312-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
-      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
-      <guid isPermaLink="false">d-3b42b3513d</guid>
-      <pubDate>Mon, 07 Dec 2026 23:05:46 GMT</pubDate>
-      <category>交叉与基础设施</category>
-      <description>&lt;p&gt;In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&amp;amp;#8230;]&lt;/p&gt;
-&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA Open Models Invite Researchers to Break Ground Across Fields</title>
-      <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
-      <guid isPermaLink="false">d-013197624f</guid>
-      <pubDate>Mon, 07 Dec 2026 22:09:17 GMT</pubDate>
-      <category>交叉与基础设施</category>
-      <description>&lt;p&gt;Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&amp;amp;#8230;]&lt;/p&gt;
-&lt;p&gt;NVIDIA 官方博客 · 官方一手 · &lt;a href=&quot;https://blogs.nvidia.com/blog/neurips-open-models-research/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</link>
-      <guid isPermaLink="false">d-47e72ed090</guid>
-      <pubDate>Mon, 07 Dec 2026 21:20:42 GMT</pubDate>
+      <title>An automated proximity proteomics platform for unbiased method benchmarking and cross-verification</title>
+      <link>https://www.nature.com/articles/s41592-026-03383-5</link>
+      <guid isPermaLink="false">d-c535b8ab73</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03383-5 This study establishes an automated proximity proteomics platform for unbiased benchmarking and cross-verification of proximity labeling methods, revealing their distinct strengths and limitations across different application scenarios.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03383-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</title>
-      <link>https://arxiv.org/abs/2612.11716v1</link>
-      <guid isPermaLink="false">d-92938b4b3e</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:56 GMT</pubDate>
+      <title>Lessons in foundation models</title>
+      <link>https://www.nature.com/articles/s42256-026-01358-x</link>
+      <guid isPermaLink="false">d-f54e7a4231</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\times$ the expression diversity and 2.7$\times$ the head-pose diversity. Our streaming variant, EVATal…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11716v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01358-x From atomistic modelling to omics and other data-rich sciences, foundation models are redefining what can be learned from scientific data. Authors of two recent articles, examine what the approach could mean for their respective fields, materials science and ecology.&lt;/p&gt;
+&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01358-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.11717v1</link>
-      <guid isPermaLink="false">d-6cf3490fdb</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:56 GMT</pubDate>
+      <title>Six open questions in machine-learned interatomic potential foundation models</title>
+      <link>https://www.nature.com/articles/s42256-026-01324-7</link>
+      <guid isPermaLink="false">d-ff79aa34e5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11717v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01324-7 This Review examines the rise of foundation models for machine-learned interatomic potentials, proposes a working definition for the field, and outlines the key challenges that will shape their future development and application.&lt;/p&gt;
+&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01324-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>LoopViM: Looped Visual Memory Transformer</title>
-      <link>https://arxiv.org/abs/2612.11715v1</link>
-      <guid isPermaLink="false">d-2466da07e5</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:47 GMT</pubDate>
+      <title>Evolution and hotspots of virtual reality-supported medical education: a comprehensive bibliometric and visualization analysis</title>
+      <link>https://www.nature.com/articles/s41746-026-03491-8</link>
+      <guid isPermaLink="false">d-bbb1c956b3</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 09 December 2026; doi:10.1038/s41746-026-03491-8 Evolution and hotspots of virtual reality-supported medical education: a comprehensive bibliometric and visualization analysis&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03491-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/</link>
+      <guid isPermaLink="false">d-1e5b9205c3</guid>
+      <pubDate>Tue, 08 Dec 2026 21:36:23 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across fiv…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11715v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Code Any Shape: Feedforward 3D Program Generation from a Single Image</title>
-      <link>https://arxiv.org/abs/2612.11712v1</link>
-      <guid isPermaLink="false">d-6664fdd376</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:32 GMT</pubDate>
+      <title>Get transcripts in seconds with the new Amazon Transcribe synchronous API</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/</link>
+      <guid isPermaLink="false">d-645c73bdeb</guid>
+      <pubDate>Tue, 08 Dec 2026 21:31:51 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewar…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11712v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Action Decision Models for Computer Use</title>
-      <link>https://arxiv.org/abs/2612.11711v1</link>
-      <guid isPermaLink="false">d-77b5804102</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:22 GMT</pubDate>
+      <title>How CentralSquare builds and tests software with AI-driven development</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/</link>
+      <guid isPermaLink="false">d-e9c17bab4d</guid>
+      <pubDate>Tue, 08 Dec 2026 19:52:51 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\%$ with local browsers and $7.2%\%$ under stealth browsers, including about $10%\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder&amp;apos;s web success with about $40%\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\%$ through offline preference training and by up to $8\%$ over outcome-only baselines in online RL on Online-Mind2Web.&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11711v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</title>
-      <link>https://arxiv.org/abs/2612.11710v1</link>
-      <guid isPermaLink="false">d-9bcaf63f85</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:22 GMT</pubDate>
+      <title>Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/</link>
+      <guid isPermaLink="false">d-7b210e1156</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:05 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout,…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11710v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild</title>
-      <link>https://arxiv.org/abs/2612.11709v1</link>
-      <guid isPermaLink="false">d-9d58b37a96</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:18 GMT</pubDate>
+      <title>Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models</title>
+      <link>https://arxiv.org/abs/2612.13701v1</link>
+      <guid isPermaLink="false">d-a5cd70f916</guid>
+      <pubDate>Tue, 08 Dec 2026 18:59:59 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, a…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11709v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants&amp;apos; body motions, the generator jointly produces the two participants&amp;apos; egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin&amp;apos;s known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views thr…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13701v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation</title>
-      <link>https://arxiv.org/abs/2612.11706v1</link>
-      <guid isPermaLink="false">d-2161dacb34</guid>
-      <pubDate>Mon, 07 Dec 2026 18:58:55 GMT</pubDate>
+      <title>WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</title>
+      <link>https://arxiv.org/abs/2612.13700v1</link>
+      <guid isPermaLink="false">d-60f553f2e4</guid>
+      <pubDate>Tue, 08 Dec 2026 18:59:55 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA th…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11706v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term cons…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13700v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model</title>
-      <link>https://arxiv.org/abs/2612.11705v1</link>
-      <guid isPermaLink="false">d-c1ba20b574</guid>
-      <pubDate>Mon, 07 Dec 2026 18:58:35 GMT</pubDate>
-      <category>数字产品与交互</category>
-      <description>&lt;p&gt;Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstra…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11705v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Data-Aware Inductive Miner (Extended Version)</title>
-      <link>https://arxiv.org/abs/2612.11704v1</link>
-      <guid isPermaLink="false">d-e5e6a39a44</guid>
-      <pubDate>Mon, 07 Dec 2026 18:58:19 GMT</pubDate>
+      <title>TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</title>
+      <link>https://arxiv.org/abs/2612.13699v1</link>
+      <guid isPermaLink="false">d-5fe35fc81b</guid>
+      <pubDate>Tue, 08 Dec 2026 18:59:53 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11704v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13699v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</title>
-      <link>https://arxiv.org/abs/2612.11702v1</link>
-      <guid isPermaLink="false">d-15b030834e</guid>
-      <pubDate>Mon, 07 Dec 2026 18:57:21 GMT</pubDate>
+      <title>GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning</title>
+      <link>https://arxiv.org/abs/2612.13697v1</link>
+      <guid isPermaLink="false">d-dcf8a58973</guid>
+      <pubDate>Tue, 08 Dec 2026 18:59:35 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11702v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reaso…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13697v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Parallel Instance Decoding for Language-Guided Localization in Aerial Images</title>
-      <link>https://arxiv.org/abs/2612.11701v1</link>
-      <guid isPermaLink="false">d-37db194445</guid>
-      <pubDate>Mon, 07 Dec 2026 18:57:19 GMT</pubDate>
+      <title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
+      <link>https://arxiv.org/abs/2612.13684v1</link>
+      <guid isPermaLink="false">d-b950f75b78</guid>
+      <pubDate>Tue, 08 Dec 2026 18:56:50 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordinates. As the object count increases, this step-by-step decoding becomes slow because boxes are produced one at a time and each prediction relies on earlier ones. To address this limitation, we introduce Parallel Instance Decoding (PID), a unified generative localization framework that separates instance identification from spatial localization. Given a textual reference (a class name or phrase), PID first generates a variable-length set of point addresses, with one address representing each matching object instance. It then predicts the bounding boxes for all identified instances in a single parallel decoding pass. To enable independ…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11701v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench …&lt;/p&gt;
+&lt;p&gt;arXiv cs.CL · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13684v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps</title>
-      <link>https://arxiv.org/abs/2612.11698v1</link>
-      <guid isPermaLink="false">d-a7a0da51a2</guid>
-      <pubDate>Mon, 07 Dec 2026 18:57:03 GMT</pubDate>
+      <title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
+      <link>https://arxiv.org/abs/2612.13678v1</link>
+      <guid isPermaLink="false">d-8a172d6393</guid>
+      <pubDate>Tue, 08 Dec 2026 18:55:21 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map predictor, repurposed from the editing diffusion transformer, predicts a sparse edit map in a single forward step, and a sparse editor, fine-tuned from the same model, denoises only the marked tokens and copies the rest from the input. Unedited tokens are thus kept exactly, and compute follows the edit. Experiments on few-step and many-step image editors and a video editor show high-quality edits with 2.8 to 3.9$\times$ less diffusion transformer compute, more than prior region-skipping methods and superior content preservation. The method further enables map-guided editing and drift-free mult…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11698v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Imitation Imports a Teacher&apos;s Mistakes; Selection Entrenches the Student&apos;s Own</title>
-      <link>https://arxiv.org/abs/2612.11691v1</link>
-      <guid isPermaLink="false">d-2a97ebb89a</guid>
-      <pubDate>Mon, 07 Dec 2026 18:54:29 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher&amp;apos;s mistakes can: each is a tracer with a known owner. We follow teachers&amp;apos; natural mistakes through three routes of post-training (distilling the teacher&amp;apos;s reasoning, fine-tuning on the student&amp;apos;s own samples that reach the teacher&amp;apos;s answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student&amp;apos;s own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistak…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.11691v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the program…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.13678v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
