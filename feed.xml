@@ -5,207 +5,207 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:23:55 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>Honoring human rights defenders</title>
-      <link>https://openai.com/index/honoring-human-rights-defenders</link>
-      <guid isPermaLink="false">d-e5dcd9e42e</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="false">d-bfb1a22ce8</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/honoring-human-rights-defenders&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.&lt;/p&gt;
+&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
-      <guid isPermaLink="false">d-060a6a1da5</guid>
-      <pubDate>Thu, 10 Dec 2026 13:59:25 GMT</pubDate>
+      <title>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</title>
+      <link>https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</link>
+      <guid isPermaLink="false">d-d3266607d4</guid>
+      <pubDate>Fri, 11 Dec 2026 02:00:19 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft&amp;apos;s AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .&lt;/p&gt;
+&lt;p&gt;Microsoft Research · 官方一手 · &lt;a href=&quot;https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes</title>
+      <link>https://www.nature.com/articles/d41586-026-03914-2</link>
+      <guid isPermaLink="false">d-bdb823d639</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03914-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming</title>
+      <link>https://www.nature.com/articles/d41586-026-04061-4</link>
+      <guid isPermaLink="false">d-eaa527b789</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04061-4&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Human iPSC models reveal APOE4 -induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis</title>
+      <link>https://www.nature.com/articles/s41467-026-80651-0</link>
+      <guid isPermaLink="false">d-90522f96f4</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.&lt;/p&gt;
-&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80651-0 The study shows that APOE4 reshapes protein profiles in human microglia and the extracellular vesicles they release, disrupting neuronal function and increasing tau pathology, while NF-κB inhibition attenuates these effects.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80651-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Integrating digital and traditional cognitive assessments for clinical cognitive care: a large-scale comparative study</title>
-      <link>https://www.nature.com/articles/s41746-026-03518-0</link>
-      <guid isPermaLink="false">d-342cc91207</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <title>PennPRS: a centralized cloud computing platform for efficient polygenic risk score training</title>
+      <link>https://www.nature.com/articles/s41592-026-03330-4</link>
+      <guid isPermaLink="false">d-c3710169ee</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03330-4 PennPRS serves as a cloud-based platform for scalable online polygenic risk score model training using summary statistics.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03330-4&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells</title>
+      <link>https://www.nature.com/articles/s41592-026-03388-0</link>
+      <guid isPermaLink="false">d-f52a8242f6</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03388-0 This study presents a multimodal label-free volumetric imaging approach for live cell-based samples, integrating chemical, metabolic and spatiotemporal dynamics data with deep learning-based image restoration, analysis and reconstruction.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03388-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI with prognostic potential for recurrence risk stratification in acral melanoma using case-level whole-slide learning</title>
+      <link>https://www.nature.com/articles/s41746-026-03605-2</link>
+      <guid isPermaLink="false">d-5083407962</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 10 December 2026; doi:10.1038/s41746-026-03518-0 Integrating digital and traditional cognitive assessments for clinical cognitive care: a large-scale comparative study&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03518-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 11 December 2026; doi:10.1038/s41746-026-03605-2 AI with prognostic potential for recurrence risk stratification in acral melanoma using case-level whole-slide learning&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03605-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Understanding medical AI by point of entry into care</title>
-      <link>https://www.nature.com/articles/s41746-026-03480-x</link>
-      <guid isPermaLink="false">d-c557e40b42</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <title>NHRN: a neuromorphic hierarchical resonance network for EEG-based parkinson’s disease classification</title>
+      <link>https://www.nature.com/articles/s41746-026-03523-3</link>
+      <guid isPermaLink="false">d-d1a9be7a2b</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 10 December 2026; doi:10.1038/s41746-026-03480-x Medical AI increasingly enters care through patient-facing, administrative, and documentation pathways, yet evaluation and oversight often overlook where systems enter care and who can intervene. We propose a point-of-entry framework that classifies deployed functions by output recipient and pathway effect, linking them to stakeholder participation, evidence, and oversight needs. This approach can support more context-specific, auditable governance and guide evaluation before deployment and scale.&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03480-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 11 December 2026; doi:10.1038/s41746-026-03523-3 NHRN: a neuromorphic hierarchical resonance network for EEG-based parkinson’s disease classification&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03523-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm</title>
-      <link>https://www.nature.com/articles/s41746-026-03490-9</link>
-      <guid isPermaLink="false">d-71dc771626</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Mobile health interventions supporting self-management in patients with atrial fibrillation: a systematic review and meta-analysis</title>
+      <link>https://www.nature.com/articles/s41746-026-03540-2</link>
+      <guid isPermaLink="false">d-967b1b7749</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 10 December 2026; doi:10.1038/s41746-026-03490-9 RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03490-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 11 December 2026; doi:10.1038/s41746-026-03540-2 Mobile health interventions supporting self-management in patients with atrial fibrillation: a systematic review and meta-analysis&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03540-2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Interpretable risk-stratified decision support for occult cervical lymph node metastasis in cN0 papillary thyroid carcinoma</title>
-      <link>https://www.nature.com/articles/s41746-026-03517-1</link>
-      <guid isPermaLink="false">d-e0e17ed994</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <title>A grounded vision–language framework for lesion localization and report generation in renal ultrasound</title>
+      <link>https://www.nature.com/articles/s41746-026-03531-3</link>
+      <guid isPermaLink="false">d-64e769783e</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 10 December 2026; doi:10.1038/s41746-026-03517-1 Interpretable risk-stratified decision support for occult cervical lymph node metastasis in cN0 papillary thyroid carcinoma&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03517-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 11 December 2026; doi:10.1038/s41746-026-03531-3 A grounded vision–language framework for lesion localization and report generation in renal ultrasound&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03531-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Try your Google AI Ultra plan in eligible coding agents</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
-      <guid isPermaLink="false">d-859dec27b4</guid>
-      <pubDate>Wed, 09 Dec 2026 22:30:00 GMT</pubDate>
+      <title>How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">d-2b8ad51414</guid>
+      <pubDate>Thu, 10 Dec 2026 22:29:27 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.&lt;/p&gt;
-&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Let&apos;s Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
-      <link>https://arxiv.org/abs/2612.15491v1</link>
-      <guid isPermaLink="false">d-8c28ce0ba9</guid>
-      <pubDate>Wed, 09 Dec 2026 18:59:52 GMT</pubDate>
+      <title>Build conversational voice agents on WebRTC with Amazon IVS</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/</link>
+      <guid isPermaLink="false">d-d4eb18171f</guid>
+      <pubDate>Thu, 10 Dec 2026 21:29:28 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning substantially improves the reward&amp;apos;s training effectiveness, whereas positive steering using privileged information or behavioral descriptions yields only marginal gains. We analyze this asymmetry thro…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15491v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>StreamJIT: Duplex inference for Timely Proactive Video Interaction</title>
-      <link>https://arxiv.org/abs/2612.15490v1</link>
-      <guid isPermaLink="false">d-b73eb533db</guid>
-      <pubDate>Wed, 09 Dec 2026 18:59:31 GMT</pubDate>
+      <title>How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link>
+      <guid isPermaLink="false">d-dc4c208022</guid>
+      <pubDate>Thu, 10 Dec 2026 20:12:17 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deliver these candidates through request-level sequence supervision, treating valid notification times for each event as alternatives while jointly constraining event coverage, response timing, and notif…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15490v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user&amp;apos;s context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Learning to Write Contextualized Visual Memories for Personal AI Agents</title>
-      <link>https://arxiv.org/abs/2612.15489v1</link>
-      <guid isPermaLink="false">d-ca979b7c6d</guid>
-      <pubDate>Wed, 09 Dec 2026 18:59:28 GMT</pubDate>
+      <title>Track agent failures with continuous insights in Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">d-350658d0de</guid>
+      <pubDate>Thu, 10 Dec 2026 19:11:01 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users&amp;apos; long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15489v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>On the science of autonomous research and discovery I</title>
-      <link>https://arxiv.org/abs/2612.15488v1</link>
-      <guid isPermaLink="false">d-30be015970</guid>
-      <pubDate>Wed, 09 Dec 2026 18:59:03 GMT</pubDate>
+      <title>MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
+      <link>https://arxiv.org/abs/2612.17347v1</link>
+      <guid isPermaLink="false">d-d290792492</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:59 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking i…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15488v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The eval…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.17347v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</title>
-      <link>https://arxiv.org/abs/2612.15487v1</link>
-      <guid isPermaLink="false">d-6b2c1f7a77</guid>
-      <pubDate>Wed, 09 Dec 2026 18:58:34 GMT</pubDate>
+      <title>Code as Pixels: Language Model Programs for Better Image Diffusion</title>
+      <link>https://arxiv.org/abs/2612.17346v1</link>
+      <guid isPermaLink="false">d-086a25c278</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:58 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object poses and light powers, by trial and error, which is slow and imprecise. Both, however, are well-studied problems in 3D vision. We present AHa-3D, a harness that brings 3D vision into the agentic loop as tools and leaves the judgments to the agent. For feedback, we leverage 3D-based priority queues and frame proposals to tell the agent what to inspect and from which frames, and X-Ray overlays th…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15487v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Traditional computer graphics separates building a scene&amp;apos;s layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nan…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.17346v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.15486v1</link>
-      <guid isPermaLink="false">d-9e10af114f</guid>
-      <pubDate>Wed, 09 Dec 2026 18:58:32 GMT</pubDate>
+      <title>VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing</title>
+      <link>https://arxiv.org/abs/2612.17345v1</link>
+      <guid isPermaLink="false">d-402ca05183</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:56 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution geometry without costly retraining and bypassing the need for scarce and expensive high-resolution 3D and 4D data. Applied to D4RT and without additional high-resolution supervision, CROSSBOW improve…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15486v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during …&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.17345v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
-      <link>https://arxiv.org/abs/2612.15485v1</link>
-      <guid isPermaLink="false">d-dba852f16f</guid>
-      <pubDate>Wed, 09 Dec 2026 18:58:13 GMT</pubDate>
+      <title>SoPhy: Physically Plausible Video Generation via Self-Distillation</title>
+      <link>https://arxiv.org/abs/2612.17344v1</link>
+      <guid isPermaLink="false">d-c649625691</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:55 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occluded content from other views. DiFF3R learns a flow-matching model that transports the features of each view toward their distractor-free counterparts, requiring no distractor masks at inference. A nov…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15485v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher thro…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.17344v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Learning to Reason over Long-Horizon Personal Visual Data</title>
-      <link>https://arxiv.org/abs/2612.15482v1</link>
-      <guid isPermaLink="false">d-81a9e2b1d1</guid>
-      <pubDate>Wed, 09 Dec 2026 18:57:02 GMT</pubDate>
+      <title>MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</title>
+      <link>https://arxiv.org/abs/2612.17342v1</link>
+      <guid isPermaLink="false">d-87a2df475b</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:54 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Personal AI agents are gaining popularity, aiming to understand users&amp;apos; context and then act on their behalf, primarily through text-based interactions with users. Yet much of users&amp;apos; data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15482v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring</title>
-      <link>https://arxiv.org/abs/2612.15479v1</link>
-      <guid isPermaLink="false">d-4b2aafcdb7</guid>
-      <pubDate>Wed, 09 Dec 2026 18:55:23 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical mil…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15479v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies</title>
-      <link>https://arxiv.org/abs/2612.15475v1</link>
-      <guid isPermaLink="false">d-3cb80c7508</guid>
-      <pubDate>Wed, 09 Dec 2026 18:54:52 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3) Projecting based on benchmarked power, throughput, and performance characteristics; and 4) Distributing the weighted proxies to estimate the range of energy per input and output unit. The goal of this approach is to more accurately estimate the energy demands of the most widely used AI models, enabling users and developers to make more informed decisions in their personal and professional AI use.&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15475v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use</title>
-      <link>https://arxiv.org/abs/2612.15470v1</link>
-      <guid isPermaLink="false">d-21907a4a69</guid>
-      <pubDate>Wed, 09 Dec 2026 18:51:44 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while pres…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15470v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design</title>
-      <link>https://arxiv.org/abs/2612.15467v1</link>
-      <guid isPermaLink="false">d-3b3ee6e2b7</guid>
-      <pubDate>Wed, 09 Dec 2026 18:50:22 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence de…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15467v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Proof or Hack? Hacks are Contagious, Intelligence is Less So</title>
-      <link>https://arxiv.org/abs/2612.15466v1</link>
-      <guid isPermaLink="false">d-e83cc1ad14</guid>
-      <pubDate>Wed, 09 Dec 2026 18:50:10 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which detects potential hacks by measuring their transferability across diverse tasks. It is motivated by two observations: reusing an exploit may require less intelligence than discovering it, and exploits of a shared verifier may transfer across unrelated problems. Using mathematics as a test bed, we ask weaker models to learn from a candidate proof and transfer its techniques to diverse hard problems be…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.15466v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this …&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.17342v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
