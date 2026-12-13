@@ -5,17 +5,167 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:55:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:36:57 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>GigaHeart: a cardiac-specific CT foundation model for heart sizing</title>
-      <link>https://www.nature.com/articles/s41467-026-79583-6</link>
-      <guid isPermaLink="false">d-3412c0eff4</guid>
+      <title>Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research</title>
+      <link>https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3</link>
+      <guid isPermaLink="false">d-58e6d28527</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Background The causal relationship between atherosclerosis and the development of aneurysms remains controversial. This study aims to analyze the genetically predicted association between atherosclerosis and intracranial aneurysms, as well as to explore intermediate biomarkers that may mediate the causal relationship between these two conditions. Methods This study utilized head imaging data for a cross-sectional analysis, investigating the prevalence of cerebral atherosclerosis and intracranial aneurysms in 13,739 participants. We performed Mendelian randomization analysis on two samples to explore the genetically predicted association between atherosclerosis and intracranial aneurysms. A non-FinnGen intracranial aneurysm GWAS was used for independent replication. Multivariable MR (MVMR) was performed to evaluate shared vascular risk factors, and a formal two-step analysis combining MVMR direct effects with a product-of-coefficients test was used to assess mediation. Furthermore, we …&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Scalable quantum sensing with robust multiparticle plasmonic systems</title>
+      <link>https://www.nature.com/articles/s41467-026-79931-6</link>
+      <guid isPermaLink="false">d-9df9623f1f</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79931-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence</title>
+      <link>https://www.nature.com/articles/s41467-026-80771-7</link>
+      <guid isPermaLink="false">d-f699d17849</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80771-7 Okra (Abelmoschus esculentus) is an important vegetable crop in the Malvaceae family. Here, the authors assemble T2T genome of the cultivar Rekui 52 and resequence 267 accessions to reveal origin, evolution and divergence of allopolyploid okra.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80771-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pan-disease behavioral clock atlas reveals temporal activity signatures for universal risk stratification</title>
+      <link>https://www.nature.com/articles/s41746-026-03630-1</link>
+      <guid isPermaLink="false">d-6dcb2ed79a</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 13 December 2026; doi:10.1038/s41746-026-03630-1 Pan-disease behavioral clock atlas reveals temporal activity signatures for universal risk stratification&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03630-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1</link>
+      <guid isPermaLink="false">d-727a974ac7</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;At the skin surface, the epidermis produces and maintains the physical barrier of the body. Following injury, epidermal repair must be coordinated with the underlying dermis rich in fibroblasts and sensory nerve endings. To understand how, we use uLIPSTIC, a powerful technology to spatiotemporally monitor direct interactions with epithelial stem cells during mobilization and repair. Adding single cell transcriptomics and functional genetics, we show that stem cells at the migrating wound front activate a multicellular signaling axis between stem cells, neighboring fibroblasts and axon-guiding Schwann cells. We demonstrate that GFRA1+ fibroblasts are recruited early to a GDNF+ re-epithelializing front, where they remodel the local extracellular matrix. As neo-epidermis forms, GFRA1+ Schwann cells come into contact, coupling repair with glial-neuronal re-innervation. Notably, these same markers and cell types appear in human wounds, opening new avenues for healing burn patients. Altoget…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1</link>
+      <guid isPermaLink="false">d-37474eb26f</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Extrachromosomal DNAs (ecDNAs) are present in all domains of life but evolutionarily transient in eukaryotes. The budding yeast two-micron (2) plasmid is a natural exception to this rule, persisting in its hosts for over 100 million years. We investigated the basis of its extraordinary stability. At native copy number, the 2 plasmid imposes no fitness burden, which modeling showed is required for its long-term persistence. Mutation of host restriction factors leads to elevated 2 copy number and a scaled fitness burden due to replication stress-associated cell cycle arrest. Using a transposon mutagenesis screen, we identified host genes critical for surviving 2 over-proliferation, including the replication fork protection complex (FPC). FPC loss leads to runaway 2 plasmid amplification, which drives compromised genomic integrity. Survival of a native eukaryotic ecDNA therefore relies on a fragile copy number equilibrium, a vulnerability that might be exploited to treat ecDNA-dependent …&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1</link>
+      <guid isPermaLink="false">d-771c862d55</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Chimeric antigen receptor (CAR) T-cell therapy has transformed the treatment of hematological malignancies, yet solid tumors remain difficult to treat due to on-target off-tumor toxicity and heterogeneous antigen expression. Recent efforts to reprogram solid tumors to express synthetic neoantigens enable targeted CAR-T killing. However, in vivo delivery of synthetic circuits to native solid tumors remains unsolved. Here, we developed BEACON, a dual-gated immunotherapy platform that couples engineered tumor-targeted viral delivery (ENTER) with focused ultrasound (FUS) mediated spatiotemporal control of neoantigen expression. Systemically administered ENTER viral particles selectively deliver FUS-responsive truncated CD19 (tCD19) cassette into target tumor cells, establishing a spatiotemporal AND-gate. Local FUS stimulation induces surface expression of tCD19 at tumor site, priming local CD19-sensing synNotch CAR-T cells to induce an expression of CAR directed against a native tumor-ass…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Steering protein language models at single-residue resolution accelerates low-N protein engineering</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1</link>
+      <guid isPermaLink="false">d-f11561355f</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under data-sparse conditions. Our method, named SMITEpro, achieves up to 4.6-fold top-1% enrichment across 106 deep mutational scanning assays, outperforming the prior state-of-the-art sequence-level regression model, EVOLVEpro (3.2-fold). Ensembling SMITEpro with EVOLVEpro further improves discovery of top mutants with a 5.5-fold enrichment. In a prospective experimental campaign, we use this method …&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Small Microplastics in the Human Distal Lung: Burden, Physicochemical Characteristics, and Exploratory Transcriptomic Associations</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.09.772341v1</link>
+      <guid isPermaLink="false">d-fcc397c73e</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Rationale: Small microplastics (sMP) are ubiquitous environmental contaminants that can reach the human respiratory tract, but their accumulation and potential biological effects in human lung tissue remain poorly understood. Objectives: To characterize sMP burden and physicochemical properties in human distal lung tissue in pulmonary disease and aged individuals, and to determine transcriptomic associations. Methods: sMP burden was assessed in distal lung tissues from 15 non-diseased, 15 idiopathic pulmonary fibrosis (IPF), 10 chronic obstructive pulmonary disease (COPD), and 8 young and 8 aged non-diseased individuals. Intrinsic autofluorescence was used for sMP identification and quantification, followed by infrared spectroscopic and electron microscopic characterization. Bulk RNA sequencing was performed in 16 non-diseased lung samples and examined by qPCR and immunohistochemistry. Measurements and Main Results: sMP ranged from 15-2,654 particles per 15.3{+/-}7.0 mg of dry tissue,…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.09.772341v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SCO2835 is required for cellulose-like glycan secretion in Streptomyces coelicolor</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1</link>
+      <guid isPermaLink="false">d-38f282e906</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Background: Surface polysaccharide secretion requires coordinated remodeling of the bacterial cell envelope, yet how this process is spatially organized in Gram-positive bacteria remains poorly understood. In Streptomyces coelicolor, a cellulose-like glycan is synthesized at growing hyphal tips and must traverse the thick peptidoglycan layer before being deposited at the cell surface. Here, we investigated the function of SCO2835, a previously uncharacterized protein encoded within the cellulose like glycan biosynthetic gene cluster. Results: Loss of SCO2835 impaired growth under hyperosmotic conditions, reduced cellulose-like glycan deposition, and increased susceptibility to lysozyme, accompanied by the formation of cell wall-deficient cells at hyphal tips. SCO2835 contains a functional N-terminal signal peptide and localizes predominantly to actively growing hyphal tips. Bacterial two-hybrid analyses revealed interactions between SCO2835 and components of the glycan secretion machi…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Expanded AIS in Large Human Cortical Pyramidal Neurons Accelerates Action Potentials</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1</link>
+      <guid isPermaLink="false">d-a7e1ad0ab7</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Rapid and precise action potential (AP) generation in cortical circuits has been linked to higher cognitive abilities. Compared with rodents, the human supragranular layers 2/3 (L2/3) contain a more diverse population of excitatory pyramidal neurons. Notably, large pyramidal neurons in deep layer 3 (L3) exhibit fast AP initiation and are selectively vulnerable in cognitive disorders. However, the cellular mechanisms underlying the fast AP generation remain poorly understood. Here, we investigated how structural and functional properties of the axon initial segment (AIS) contribute to fast AP onset kinetics in human neocortical L2/3 pyramidal neurons obtained from neurosurgical resections. We found that AP onset rapidity varied with cortical depth and cell size, reaching its highest values in large L3 pyramidal neurons. These neurons exhibited larger AIS dimensions and increased NaV1.6 expression. Biophysical modeling identified AIS diameter as a major determinant of AP rise speed, par…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1</link>
+      <guid isPermaLink="false">d-e4508bd712</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Aging impairs movement, motivation, reward-based learning, and cognitive flexibility in humans. These brain functions depend in part on the medium spiny neurons (MSNs) of the striatum. Single-cell atlases of the aging mouse brain have so far reported few age-associated changes in these neurons. We reanalyzed the largest published aging atlas (Allen Institute), which compares adult (2 months) and aged (18 months) mice, at the animal level. This approach complements cell-level testing and was used to identify neuronal changes that are robust, cell type-specific, and reproducible. Counts were aggregated by animal and cell type and tested with DESeq2. Specificity was assessed across 201 neuronal groups. Findings were evaluated in independent single-nucleus, bulk, and spatial transcriptomic datasets, and cells were mapped to an adult spatial atlas. D1 and D2 MSNs of the ventral striatum showed an extensive, shared aging signature (1,310 and 897 genes; 5 adult and 5 aged animals; 99% concor…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2</link>
+      <guid isPermaLink="false">d-ccdf525d7b</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Objective. Population growth and ageing are placing increasing pressure on eye care services. We describe the scale and composition of eye care need identified by large-scale community screening programmes in six countries, and what this implies for service planning. Methods and analysis. We used cross-sectional data from community screening programmes (n = 2,338,193; all ages) conducted in 2022-2023 in India, Pakistan and Nepal (South Asia) and Kenya, Tanzania and Uganda (sub-Saharan Africa). Total eye care need was defined as the presence of distance visual impairment (VI), near VI, or any other eye condition requiring care in at least one eye. Distance and near VI were assessed on presenting visual acuity, measured with existing correction where available; estimates therefore reflect unmet need rather than total impairment. Self-presenting attendances (walk-ins) were excluded. Analyses are descriptive: the dataset comprises all individuals screened rather than a probability sample,…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett&apos;s Esophagus Dysplasia Spectrum</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2</link>
+      <guid isPermaLink="false">d-90c6ad69aa</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Objective To evaluate the cost-effectiveness of risk-stratified esophageal adenocarcinoma (EAC) prevention strategies for patients with Barrett&amp;apos;s esophagus (BE) and to identify which patient groups benefit most from surveillance, endoscopic eradication therapy (EET), or no surveillance. Design Incidence-based Markov state-transition models were developed for four entry phenotypes: short-segment BE (SSBE), nondysplastic BE (NDBE), low-grade dysplasia (LGD), and high-grade dysplasia (HGD). Models were calibrated to contemporary U.S. epidemiologic data and conducted from a healthcare payer perspective over a lifetime horizon, with annual cycles and 3% discounting applied to costs and quality-adjusted life years (QALYs). One-way and probabilistic sensitivity analyses were performed across wide parameter ranges, and the willingness-to-pay (WTP) threshold was US$100,000 per QALY gained. Markov cohort analyses were also conducted. Setting United States. Population A hypothetical cohort of 50…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Parent-report Nationwide Quality of Life Scale (P-NQLS): Psychometric Properties and Normative Benchmarks</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.04.16.26350886v2</link>
+      <guid isPermaLink="false">d-caa8fdbb86</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Introduction: The Nationwide Quality of Life Scale (NQLS) is a brief, mental-health focused quality of life (QoL) scale with seven items that are non-overlapping with symptom scales. We developed a parent-report version (P-NQLS), evaluated its psychometrics, and established national norms. Methods: Parents (N=2251) of children aged 6-18 years, representative of the U.S. population on key demographics, completed the P-NQLS along with mental and behavioral health measures. We evaluated the P-NQLS&amp;apos;s factor structure, measurement invariance, internal reliability, and convergent validity. Age- and sex-adjusted norms were established using Generalized Additive Models for Location, Scale, and Shape. Results: The P-NQLS is best represented by one dominant general factor with two borderline reliable subfactors. The scale demonstrated full scalar invariance across child sex and partial scalar invariance across age groups (6-11 vs. 12-18 years), as well as good internal consistency (Cronbach&amp;apos;s a…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.04.16.26350886v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MERIT: Multi-agent EHR-grounded Risk Identification and Tailored Care for Early Cognitive Decline in Primary Care</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.11.02.26367125v2</link>
+      <guid isPermaLink="false">d-fa6d6f0410</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79583-6 Researchers developed a chest CT foundation model called Gigaheart, which achieves the best performance on multiple classification tasks and finetuned it for heart transplant size matching.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79583-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Background: Dementia is frequently underdiagnosed in primary care, with fewer than half of cases identified and only 8-20% detected at early stages. Our objective is to develop an Agentic AI-powered clinical decision support systems (CDSS) maintaining the patient&amp;apos;s virtual cognitive status and provide physicians with ready-to-use summaries and next step suggestions. Methods: We developed MERIT (Multi-agent EHR-grounded Risk Identification and Tailored Care for Early Cognitive Decline in Primary Care) via participatory co-design with primary care provider. It dynamically summarizes the patient&amp;apos;s cognitive status based on the patient&amp;apos;s electronic health records (EHR) and conversation with the patient and provides clinical decision support based on it. Retrieval augmented generation (RAG) was employed by the system to retrieve dementia-related risk factors from multimodal EHR. Additionally, we used reflection Agentic AI design pattern to improve quality of AI Agent generated text. We use…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.02.26367125v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -39,6 +189,16 @@
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>GigaHeart: a cardiac-specific CT foundation model for heart sizing</title>
+      <link>https://www.nature.com/articles/s41467-026-79583-6</link>
+      <guid isPermaLink="false">d-3412c0eff4</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79583-6 Researchers developed a chest CT foundation model called Gigaheart, which achieves the best performance on multiple classification tasks and finetuned it for heart transplant size matching.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-79583-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
       <guid isPermaLink="false">d-794fe3a924</guid>
@@ -46,166 +206,6 @@
       <category>AI 与智能体</category>
       <description>&lt;p&gt;We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.&lt;/p&gt;
 &lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/introducing-gpt-6-3-astra&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</link>
-      <guid isPermaLink="false">d-9b176b1e62</guid>
-      <pubDate>Fri, 11 Dec 2026 16:12:47 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&amp;apos;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Easing power grid congestion</title>
-      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
-      <guid isPermaLink="false">d-bfb1a22ce8</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.&lt;/p&gt;
-&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</title>
-      <link>https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</link>
-      <guid isPermaLink="false">d-d3266607d4</guid>
-      <pubDate>Fri, 11 Dec 2026 02:00:19 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft&amp;apos;s AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .&lt;/p&gt;
-&lt;p&gt;Microsoft Research · 官方一手 · &lt;a href=&quot;https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3</link>
-      <guid isPermaLink="false">d-82e20d18e6</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Circulating tumor DNA is conventionally viewed as a cell-free molecule, with its persistence governed primarily by nuclease-mediated degradation and systemic clearance. Here, we show that tumor-derived DNA is associated with the tumor-cell surface and is sequestered on the surface of red blood cells (RBCs), establishing a previously unrecognized reservoir of circulating DNA beyond the freely diffusible plasma pool. We term this RBC-bound fraction RBC-associated tumor DNA (rtDNA). rtDNA is acquired through an active process regulated by RBC Toll-like receptor 9 and RBC surface sialylation. In patients with lung and pancreatic cancers, rtDNA analysis identifies tissue-concordant oncogenic mutations, including alterations missed by commercial plasma assays. In paired analysis of RBCs and plasma, more than 99% of tumor DNA is associated with the RBCs. These findings redefine circulating tumor DNA biology and challenge the prevailing plasma-centric paradigm of liquid biopsy, with broad imp…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Individual-to-individual mapping of color similarity structures: Is my &quot;red&quot; relationally your &quot;red&quot;?</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.02.13.705699v3</link>
-      <guid isPermaLink="false">d-fa3645dc8d</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Is my &amp;quot;red&amp;quot; the same as your &amp;quot;red&amp;quot;? Although we cannot directly test whether two individuals&amp;apos; experiences (qualia) are identical, we reframe this question as an empirical one: whether my &amp;quot;red&amp;quot; is relationally your &amp;quot;red&amp;quot;. We addressed this question by finding the best possible mappings between color similarity structures across individuals, without using color labels. We collected a complete set of similarity judgments across 93 colors from each of 11 participants and compared their structures. These comparisons revealed two groups of four participants in this sample whose structures aligned robustly within each group: the best possible mappings matched the same color stimuli, such as my &amp;quot;red&amp;quot; to your &amp;quot;red&amp;quot;. Between groups, however, the best mappings did not match the same stimuli. The remaining participants showed structural variations that did not fit either group. This framework opens a path to classifying diverse color experiences through their relational structures.&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.02.13.705699v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Multiple coexisting pathways to synchronization shape seizure dynamics in a mesoscale mouse brain model</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.06.08.730931v2</link>
-      <guid isPermaLink="false">d-7099d3671e</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The computational study of epileptic seizure dynamics has primarily focused on the identification of seizure onset zones and propagation pathways. Here, we present a network dynamical model implemented on the empirically measured mesoscale mouse brain network that reveals previously unresolved organizational principles underlying seizure propagation. Rather than the conventional assumption of a single dominant pathway to synchronization, the model reveals multiple competing pathways to synchronization with distinct dynamical properties including transition propensity, recruitment speed, spatial coverage, synchronization stability and transition kinetics. Consequently, node ablation does not uniformly suppress synchronization across pathways, but instead selectively alters pathway occupancy, producing non-trivial alterations to seizure dynamics with potential implications for resection and network-targeted intervention strategies. Biologically, the olfactory and limbic sub-networks eme…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.06.08.730931v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2</link>
-      <guid isPermaLink="false">d-39681d9511</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Subthalamic nucleus deep brain stimulation (STN-DBS) is an established therapy for Parkinson disease, but whether it can modify the underlying neurodegenerative process remains unresolved. Using a delayed-start design in a progressive AAV1/2-A53T alpha-synuclein rat model, we tested whether the timing of STN-DBS determines its capacity to alter disease course. Early and late stimulation improved motor performance and reaching kinematics compared with sham stimulation during active treatment, demonstrating symptomatic efficacy at both intervention stages. . However, only early STN-DBS-initiated before overt motor deficits emerged-produced behavioral recovery that persisted after a 29-day washout. In addition, early stimulation preserved nigral dopaminergic neurons and striatal terminals, restored dopamine homeostasis, reduced -synuclein pathology, and increased autophagy-associated marker expression, whereas late stimulation failed to protect the nigrostriatal system. This sustained ea…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Personalized smartphone notifications bias auditory salience across processing stages</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.01.26.701556v2</link>
-      <guid isPermaLink="false">d-aee2983d4d</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Modern digital environments expose the brain to a dense stream of personally meaningful cues that differ markedly from the conditions under which sensory systems evolved. Understanding how the brain responds and adapts to such environments is increasingly relevant for cognitive and mental well-being. In this study, we used auditory event-related potentials (ERPs) recorded during a task-irrelevant auditory oddball paradigm to obtain a time-resolved account of neural responses to smartphone notifications. We dissociated the effects of generic notification sounds from the learning-related effects of personalized notification sounds, and examined how these responses varied across levels of smartphone use. Among early stages of processing, generic tones exhibited experience-dependent strengthening of auditory representations, whereas personalized tones engaged stable, pre-learned representations, as reflected in P2 dynamics. The strongest stimulus-dependent modulation was observed in pre-a…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.01.26.701556v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An intrinsically disordered molecular switch controls SRC self-association, oncogenic signaling, and therapeutic vulnerability</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1</link>
-      <guid isPermaLink="false">d-02406d7619</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;SRC is a major oncogenic kinase, yet therapeutic strategies targeting its catalytic activity have shown limited clinical benefit in solid tumors. Here, we identify a non-catalytic regulatory mechanism by which the intrinsically disordered Unique Domain (UD) regulates SRC oncogenic signaling. Using deep mutational scanning coupled with functional screening in colorectal cancer (CRC) cells, we identify two conserved regulatory regions within the UD that exert opposing effects on SRC transforming activity. Mechanistically, these regions regulate SRC self-association at the membrane without affecting its intrinsic kinase activity. Notably, enhanced SRC self-association promotes selective phosphorylation of adhesion-associated receptor tyrosine kinases, thereby amplifying oncogenic signaling. Optogenetic analyses further demonstrate that the UD regulates the signaling competence of SRC clusters at adhesion sites, promoting invadosome formation and cell invasion. Finally, we identify the cl…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Post-fire landscapes reshape the mating behaviors of dragonflies</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1</link>
-      <guid isPermaLink="false">d-e224bb7529</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Wildfires are reshaping the American West, destroying vegetation and creating warmer, drier habitats. Although research details how animals grow and survive after wildfire, impacts on mating behavior remain poorly understood. Dragonflies offer an ideal model given their 1) energetically demanding territorial mating behaviors and 2) melanin wing ornaments, which improve mating success but increase overheating risk and energetic costs. We tested if burned habitats impede dragonfly territorial behaviors, particularly in males with ornaments. Behavioral observations showed that, compared to unburned habitats, all males had shorter territorial fights after wildfire. This effect was strongest in ornamented males, who also engaged in more interspecific fights in burned habitats. We next tested if habitat warming, limited food, or breeding habitat loss following wildfire could explain these changes. Field measurements confirmed that burned habitats were hotter and non-ornamented males were wa…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DYNAMIN-RELATED PROTEIN 1A Interacts with SEIPIN and LDIP to Modulate Lipid Droplet Biogenesis</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1</link>
-      <guid isPermaLink="false">d-8342aae62c</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Lipid droplets (LDs) are endoplasmic reticulum (ER)-derived subcellular compartments that store neutral lipids within the aqueous cytoplasm and play pivotal roles in plant development, stress responses, and energy storage. Despite their importance, the molecular mechanisms underlying LD biogenesis are not fully understood. Previous studies identified proteins key to LD biogenesis in plant cells, including SEIPIN and LD-ASSOCIATED PROTEIN-INTERACTING PROTEN (LDIP). Here, using complementary biochemistry, cell biology, and genetic approaches, we identified DYNAMIN-RELATED PROTEIN 1A (DRP1A) as an additional factor that functionally interacts with SEIPIN1 and LDIP during LD biogenesis. DRP1A is a member of the dynamin guanosine triphosphatase family with established roles in vesicle trafficking in Arabidopsis thaliana. Disruption of DRP1A results in aberrant LD morphology in Arabidopsis seeds, a phenotype resembling but distinct from the LD defects observed in ldip and seipin loss-of-fun…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2</link>
-      <guid isPermaLink="false">d-4f8a10c4fb</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;BACKGROUND: Functional connectivity (FC) abnormalities in major depressive disorder (MDD) repeatedly involve common brain systems, yet the connections affected vary markedly between patients. Whether these individual differences follow a common organization at broader spatial scales remains unclear. METHODS: We used normative modeling to characterize positive and negative resting-state FC deviations in a multisite cohort of 2,880 participants, including 1,577 individuals with MDD and 1,303 healthy controls. Individual deviations were examined at the levels of connections, brain regions, and large-scale functional networks. RESULTS: Individuals with MDD showed a greater burden of extreme positive and negative deviations, although the same abnormal connection was rarely shared across patients (maximum overlap, 3.68%). At the regional and network levels, deviations showed greater overlap in MDD, involving association, medial temporal, thalamic, and striatal systems. Positive deviations w…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Right Atrial and Ventricular Strain/Area Mismatch and Clinical Outcomes in Secondary Tricuspid Regurgitation: An Automated Echocardiographic Analysis</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2</link>
-      <guid isPermaLink="false">d-5d88717c03</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: The role of jointly characterizing right atrial (RA) and right ventricular (RV) deformation relative to chamber size in secondary tricuspid regurgitation (TR) remains uncertain. We examined strain/area mismatch phenotypes and their associations with outcomes. Methods: This retrospective two-center study included 8,231 patients with mild or greater secondary TR. Strain and chamber areas were measured using automated echocardiographic analysis. Indices were calculated as RA reservoir strain/RA maximal area and absolute RV free wall strain/RV end-diastolic area. Values below the sex-specific 5th percentile of a low-risk reference group defined mismatch, yielding four phenotypes: no mismatch, RA mismatch only, RV mismatch only, and both mismatch. The primary outcome was cardiovascular death or heart failure hospitalization. Results: During a median follow-up of 19.3 months, 316 patients (3.8%) experienced the primary outcome. Each additional mismatched chamber was associated w…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EchoLens: Expert-level localization of fine-grained cardiac structures across the transthoracic echocardiogram</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3</link>
-      <guid isPermaLink="false">d-4459485b46</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Echocardiography is the primary non-invasive test of cardiac structure and function, yet current deep learning models summarize echocardiography images or clips without offering a region-based interpretation, and post hoc saliency maps localize poorly in this imaging modality. We examined whether structure localization arises from the scale or medical pretraining of current models; general-purpose and medical vision-language models and an open-vocabulary detector recalled 3% or fewer of cardiac structures, performing below an image-independent prior, and their predicted locations showed no correspondence with image content. We then show that localization can be learned from a modest, carefully annotated dataset. EchoLens, trained on 5,912 structures and 4,219 Doppler signals from 137 patients, detects 21 cardiac structures across 11 standard views and 11 spectral Doppler signal types. On held-out frames, it located 86.5% of structures and placed its boxes on the correct structure as r…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v2</link>
-      <guid isPermaLink="false">d-7217146909</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Leveraging its non-invasive and convenient nature, urinary cytology offers a way for the early diagnosis and surveillance of bladder cancer (BCa). However, its sensitivity remains substantially inferior to the histopathological gold standard, rendering it inadequate to support precise clinical diagnosis. Here, we developed Lipid-featured Urine Cytology with Intelligent Detection (LUCID), an automated platform integrating single-cell stimulated Raman scattering (SRS) imaging and explainable AI model for accurate BCa detection. Following a newly developed standardized urine-preprocessing protocol, 19,678 urinary exfoliated cells from 26 BCa patients and 54 non-BCa participants were imaged using two-color SRS microscopy to simultaneously visualize lipid and protein distributions. For cell-level analysis, a customized deep-supervised Cellpose segmentation algorithm and a YOLO-based detection model were developed to enable precise single-cell segmentation and intracellular lipid droplet (L…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>WITHDRAWN: Risk-Based Cardiovascular-Kidney-Metabolic Staging Identifies a Population With Mortality Comparable to Established Cardiovascular Disease: Disability-Adjusted Life Years Across AHA Stages,</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.11.05.26367395v5</link>
-      <guid isPermaLink="false">d-4cc192dc6a</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The authors have withdrawn this manuscript because the 1999-2004 National Health and Nutrition Examination Survey cycles were excluded on the assumption that serum creatinine was not available for 2001-2002, whereas serum creatinine is in fact available, so the mortality cohort has been rebuilt on ten two-year cycles and the numerical estimates reported in this preprint are superseded. Therefore, the authors do not wish this work to be cited as reference for the project. If you have any questions, please contact the corresponding author.&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.11.05.26367395v5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
