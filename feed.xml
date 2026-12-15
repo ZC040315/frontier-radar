@@ -5,207 +5,205 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:30:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:39:36 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>Beyond Marie Skłodowska-Curie: women in science need more than one role model</title>
-      <link>https://www.nature.com/articles/d41586-026-03458-5</link>
-      <guid isPermaLink="false">d-f4f79d25d7</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/</link>
+      <guid isPermaLink="false">d-4576b7c87f</guid>
+      <pubDate>Tue, 15 Dec 2026 19:38:01 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03458-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs</title>
-      <link>https://www.nature.com/articles/s41467-026-80665-8</link>
-      <guid isPermaLink="false">d-edb00e7054</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/</link>
+      <guid isPermaLink="false">d-c358a99567</guid>
+      <pubDate>Tue, 15 Dec 2026 19:22:56 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80665-8 Near-infrared emitters are promising for imaging and communications, but hybrid tandem devices suffer from mismatched charge transport. Wang et al. engineered carrier transport and the charge-generation interface, achieving 35% peak external quantum efficiency.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-80665-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Amazon SageMaker AI online model monitoring scores your model&amp;apos;s live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>HBMAP: Bayesian inference of neural circuits from barcoded projection mapping</title>
-      <link>https://www.nature.com/articles/s41592-026-03354-w</link>
-      <guid isPermaLink="false">d-6c60a039d2</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Lyria 4: Evolving music generation into co-production</title>
+      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+      <guid isPermaLink="false">d-f4be694d48</guid>
+      <pubDate>Tue, 15 Dec 2026 18:01:30 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03354-w HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths.&lt;/p&gt;
-&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03354-w&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>User-aligned optimization of a compact particle accelerator</title>
-      <link>https://www.nature.com/articles/s42256-026-01341-6</link>
-      <guid isPermaLink="false">d-4b4c1930f9</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid isPermaLink="false">d-45b73411fa</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01341-6 Eberle et al. introduce a Bayesian method that optimizes a particle accelerator by learning a user’s goals directly from feedback, outperforming hand-crafted objectives. The uncertainty-aware policy reduces reward hacking and enables safer, user-aligned automation.&lt;/p&gt;
-&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01341-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/the-judgement-bubble&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Efficient task generalization and human-like face perception in models that learn to discriminate face geometry</title>
-      <link>https://www.nature.com/articles/s42256-026-01363-0</link>
-      <guid isPermaLink="false">d-8464cb57ce</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <guid isPermaLink="false">d-ec7a01c578</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01363-0 Lee et al. find that networks trained on millions of face photographs fail to recognize faces from 3D shape alone but can learn face geometry from the emotions of just four individuals, leading to task generalization and more human-like errors.&lt;/p&gt;
-&lt;p&gt;Nature Machine Intelligence · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s42256-026-01363-0&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/dynamic-weird-machine-programming&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Reply to: From metabolomic clustering to clinical management: interpreting frailty subtypes with caution</title>
-      <link>https://www.nature.com/articles/s41746-026-03404-9</link>
-      <guid isPermaLink="false">d-142c7c1634</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 14 December 2026; doi:10.1038/s41746-026-03404-9 Reply to: From metabolomic clustering to clinical management: interpreting frailty subtypes with caution&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03404-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>A more helpful creative agent in Google Flow</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+      <guid isPermaLink="false">d-ea001097a7</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Lessons learned from deploying imaging AI with the open PACS-AI platform</title>
-      <link>https://www.nature.com/articles/s41746-026-03577-3</link>
-      <guid isPermaLink="false">d-55978441bc</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 14 December 2026; doi:10.1038/s41746-026-03577-3 Lessons learned from deploying imaging AI with the open PACS-AI platform&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03577-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+      <guid isPermaLink="false">d-0c86d7f693</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:30 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Real-time environmental intelligence and conversational AI for allergic rhinitis management: a propensity score-matched evaluation of ENTenna</title>
-      <link>https://www.nature.com/articles/s41746-026-03513-5</link>
-      <guid isPermaLink="false">d-534cc8a0e2</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+      <guid isPermaLink="false">d-d2f1bcf3c7</guid>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 14 December 2026; doi:10.1038/s41746-026-03513-5 Real-time environmental intelligence and conversational AI for allergic rhinitis management: a propensity score-matched evaluation of ENTenna&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03513-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bridging biological stratification and clinical implementation: interpreting metabolomic frailty subtypes with caution</title>
-      <link>https://www.nature.com/articles/s41746-026-03210-3</link>
-      <guid isPermaLink="false">d-c03f6d2721</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 14 December 2026; doi:10.1038/s41746-026-03210-3 Bridging biological stratification and clinical implementation: interpreting metabolomic frailty subtypes with caution&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03210-3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/</link>
+      <guid isPermaLink="false">d-3743fd272b</guid>
+      <pubDate>Tue, 15 Dec 2026 16:39:10 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Most teams start with a Q&amp;amp;amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;amp;amp;A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GABRP loss and OXTR/INHBA gain mark a functional-resistance-associated state in progestin-insensitive endometrial lesions</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.08.772187v1</link>
-      <guid isPermaLink="false">d-9bc527b051</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: PGR immunohistochemistry guides fertility-sparing progestin therapy in endometrial cancer (EC), but many PGR-positive tumors fail. We tested whether a cell-resolved resistance state, rather than PGR loss alone, is associated with this. Methods: We re-analyzed transcriptomes: GSE201926 (6 progestin-insensitive [PIS] vs 6 sensitive [PS] endometrial lesions) for discovery; TCGA-UCEC, GSE17025 (91 tumors vs 11 normal) and GSE121367 (Ishikawa vs MPA-resistant cells) as supportive sets; and GSE173682 (11 tumors; 77,888 cells) plus GSE251923 for localization. Results: PIS lesions showed GABRP loss (log2FC -3.47; adjusted P = 5.4 x 10^-5), OXTR gain (+2.95; 2.4 x 10^-7) and INHBA gain (+3.13; 4.4 x 10^-7), whereas PGR was not lower (+0.66; adjusted P = 0.58). In TCGA-UCEC, GABRP correlated with PGR/ESR1 and grade, but the tumor-normal difference was not significant (P = 0.16); GSE17025 showed lower GABRP in tumors (-3.24; P &amp;lt; 0.001). OXTR was gained in MPA-resistant cells (+2.08; …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.08.772187v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Harness engineering in practice: moving Deep Insight from development to production</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/</link>
+      <guid isPermaLink="false">d-8498242f9c</guid>
+      <pubDate>Tue, 15 Dec 2026 16:34:45 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1</link>
-      <guid isPermaLink="false">d-859ffbeaa4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Reversion mutations that restore BRCA1 or BRCA2 (BRCA1/2) open reading frames cause clinical resistance to PARP inhibitors (PARPi). As many BRCA1/2 reversions are deletions flanked by short microhomologies, DNA Polymerase Theta (Pol{theta})-mediated end joining has been implicated in their formation. This observation has led to the hypothesis that Pol{theta} inhibitors (Pol{theta}i) could suppress BRCA1/2 reversions. After confirming in &amp;gt;300 cancer patients that most BRCA1/2 reversions are microhomology associated deletions, we developed an in vitro CRISPR-Cas9 approach to assess the impact of Pol{theta}i on BRCA1/2 reversion frequency. This assay showed that although Pol{theta}i exposure suppresses the formation of microhomology associated BRCA1/2 reversions (supporting a role for Pol{theta} in their aetiology), reversions still occur but emerge as non-microhomology deletions likely caused by non homologous end joining (NHEJ). Inhibiting the NHEJ kinase DNAPK had the reciprocal effec…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>How scientists really use AI, according to new data</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
+      <guid isPermaLink="false">d-6a0a2ad4b0</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1</link>
-      <guid isPermaLink="false">d-bdb9b10b00</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Immunoglobulin (Ig) transcripts detected in malignant epithelial cells by droplet single-cell RNA sequencing have been reported as cancer-derived Ig and linked to metastasis, expression of programmed death-ligand 1 and therapeutic targets. Droplets also capture cell-free RNA of their suspension, and plasma cells contain Ig mRNA at levels far above those of other cells. This study tested whether Ig in non-B cells carries the signature of the plasma cells of the same sample. In 74 droplet atlases with 21.9 million cells, Ig in all five non-B cell classes arrived with plasma-cell marker transcripts at the plasma-cell ratio and rose with the plasma-cell Ig load of the sample. In a lung cancer atlas, Ig-high malignant cells occurred at the rate of Ig-high T and natural killer (NK) cells of the same sample, and blood T and NK cells pooled into one droplet run with tumour cells carried the Ig level of tumour T and NK cells. Plate-based libraries, which lyse each cell in its own well, contain…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>3 things we learned from 60 million AI interactions</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
+      <guid isPermaLink="false">d-e92eeda6b6</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Integrated multi-omics reveals kidney metabolic remodeling following chronic exposure to real-world PM2.5 during aging</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.08.772213v1</link>
-      <guid isPermaLink="false">d-6d3ebb433f</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Long-term exposure to ambient fine particulate matter (PM2.5) is associated with declining kidney function, yet the pathological and molecular consequences of cumulative exposure during aging at tissue level remain poorly described. Here, male mice were exposed to real-world ambient PM2.5 or filtered air for 18 months, spanning early adulthood to old age, at a mean PM2.5 concentration of 13.9 g/m3. Kidney functional assessment, electron microscopy, and AI-based quantitative histopathology (pathomics) were combined with integrated transcriptomic, lipidomic, and metabolomic profiling. Chronic PM2.5 exposure increased plasma creatinine levels and was associated with glomerular and tubular enlargement, without significant increases in proteinuria, urinary injury biomarkers, interstitial fibrosis, or macrophage infiltration. Integrated multi-omics analysis linked tubular enlargement to alterations in lipid metabolism and downregulation of translation-related programs. Molecular profiling r…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.08.772213v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>How Meesho lets AI clear low-risk pull requests</title>
+      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+      <guid isPermaLink="false">d-5d73ad21da</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/meesho-code-review-codex&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Detection of Enterococcus cecorum in broiler breeders and eggs: a potential source of chick exposure</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.09.772773v1</link>
-      <guid isPermaLink="false">d-187986102e</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Enterococcus cecorum causes septicemia and locomotor disease in broilers, yet how chicks first acquire the organism remains poorly understood despite reports of yolk sac detection and established horizontal spread. We used 16S rRNA gene sequencing to detect and characterize the distribution and relative abundance of Enterococcus, and of E. cecorum specifically, in ten 47-week-old broiler breeder hens and their eggs (Experiment 1), sampling the ceca, small intestine, reproductive tract, cloaca, eggshell, and nest. Experiment 2 described early chick gut colonization using whole intestines at day of hatch (DOH) and ceca at days 3 and 10. In hens, Enterococcus comprised 3.96% of the microbiome, with E. cecorum the dominant species. E. cecorum was detected at every site, highest in the small intestine and lowest in the ceca where only this difference was significant (P = 0.0372). Given few birds and wide between-bird variation, nonsignificant differences elsewhere do not imply uniform dist…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.09.772773v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>AI use is accelerating. So is the gap between companies.</title>
+      <link>https://openai.com/index/enterprise-ai-in-2027</link>
+      <guid isPermaLink="false">d-2f522bc06d</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.&lt;/p&gt;
+&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/enterprise-ai-in-2027&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Structural characterization of the serotype-converting, temperate Shigella phage SfV</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1</link>
-      <guid isPermaLink="false">d-0e9d16595c</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Who gets trusted access to frontier AI during a disease outbreak?</title>
+      <link>https://www.nature.com/articles/d41586-026-04086-9</link>
+      <guid isPermaLink="false">d-173b724695</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;Bacteriophage SfV is a temperate, serotype-converting phage of Shigella flexneri with a mosaic genome containing structural genes homologous to different bacteriophage morphologies. Using cryo-electron microscopy and protein modeling, the architecture of the mature SfV virion was characterized. High-resolution reconstructions and atomic models were obtained for the capsid (3.05 [A]), neck (3.07 [A]), helical tail (3.05 [A]), baseplate (3.06 [A]), and short tail fibers (3.26 [A]). The T = 7 capsid is composed of the major capsid protein gp5, which adopts the conserved HK97-like fold and exhibits distinct inter-subunit interactions between and within pentameric versus hexameric capsomers. Mass spectrometry analysis and the unresolved N-terminal region of major capsid protein gp5 suggests possible proteolytic processing during capsid maturation. The neck consists of the dodecameric portal and head-tail adaptor complexes followed by the hexameric head-closure, tail-completion, and collar …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04086-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Diabetes Associated Immune Proteomic Signatures among Ghanaian, African American, and European American men</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.07.771935v1</link>
-      <guid isPermaLink="false">d-a4f53c0ad7</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: Type 2 diabetes (T2D) is characterized by chronic inflammation and immune dysregulation, but the extent to which diabetes-associated immune profiles vary by ancestry and geographic environment remains incompletely understood. We compared circulating immune-related proteins and systemic inflammation among Ghanaian, African American (AA), and European American (EA) men with and without T2D and evaluated whether systemic inflammation modified the association between diabetes and all-cause mortality. Methods: We analyzed 1,474 men from the population-based NCI-Ghana and NCI-Maryland cohorts, including 647 Ghanaians, 373 AAs, and 454 EAs. Circulating levels of 82 immune-related proteins were measured using Olink proximity extension assays. Associations between proteins and diabetes were assessed using multivariable regression models adjusted for age, body mass index (BMI), and smoking status. A composite inflammation score was derived from 32 inflammatory proteins. Mortality an…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.07.771935v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>AI data centres must account for seasonal water stress</title>
+      <link>https://www.nature.com/articles/d41586-026-04087-8</link>
+      <guid isPermaLink="false">d-f7dc0b3928</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04087-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Inferring robust gene expression variation in eukaryotic metatranscriptomes</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1</link>
-      <guid isPermaLink="false">d-3ea93b54ff</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Metatranscriptomes, sequences of the expressed genes of a community, have great potential to profile the responses of microbial eukaryotes to their environment. However, converting metatranscriptomic sequencing reads into reliable estimates of expression variation remains challenging. Three main challenges stand out. First, changes in species abundance are conflated with changes in gene expression regulation. Second, community sequencing data is compositional and, furthermore, may not accurately reflect the community due to sample preparation and sequencing biases. Third, genes evolve at different rates, meaning that sequences from conserved genes may crossmap to closely-related taxa, whereas sequence homology to distantly-related genes may be difficult to identify. These three problems are compounded by the fact that the majority of protist species remain unsequenced, leading to gaps in reference databases used for sequence mapping. Here we propose a framework to quantify and resolve…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution</title>
+      <link>https://www.nature.com/articles/d41586-026-04069-w</link>
+      <guid isPermaLink="false">d-1bf71c2bd7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04069-w&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research</title>
-      <link>https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3</link>
-      <guid isPermaLink="false">d-58e6d28527</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background The causal relationship between atherosclerosis and the development of aneurysms remains controversial. This study aims to analyze the genetically predicted association between atherosclerosis and intracranial aneurysms, as well as to explore intermediate biomarkers that may mediate the causal relationship between these two conditions. Methods This study utilized head imaging data for a cross-sectional analysis, investigating the prevalence of cerebral atherosclerosis and intracranial aneurysms in 13,739 participants. We performed Mendelian randomization analysis on two samples to explore the genetically predicted association between atherosclerosis and intracranial aneurysms. A non-FinnGen intracranial aneurysm GWAS was used for independent replication. Multivariable MR (MVMR) was performed to evaluate shared vascular risk factors, and a formal two-step analysis combining MVMR direct effects with a product-of-coefficients test was used to assess mediation. Furthermore, we …&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>How I’m using AI to help biologists reinvent discovery</title>
+      <link>https://www.nature.com/articles/d41586-026-04040-9</link>
+      <guid isPermaLink="false">d-6c55a675c6</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04040-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Cell Type-Stratified Genetic Mapping of Cerebellar Targets in Psychiatric Disorders</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.05.26369747v2</link>
-      <guid isPermaLink="false">d-e8e5fdb65e</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;BackgroundGrowing evidence links the cerebellum to psychiatric disorders. We aimed to identify candidate therapeutic targets by integrating genetic evidence across cerebellar cell types and tissues. MethodsWe integrated single-cell expression quantitative trait locus (sc-eQTL) data from 14 cerebellar cell types, GTEx v8 cis-eQTL data, and FinnGen genome-wide association study (GWAS) data for anxiety disorders (ANX), bipolar disorder (BD), depression (DEP), and schizophrenia (SCZ). Mendelian randomization (MR), summary-data-based MR (SMR), and colocalization were performed across 14 cell types and two GTEx cerebellar tissues. SMR across 47 other GTEx tissues excluded candidates with opposing associations passing screening. Follow-up included a phenome-wide association study (PheWAS), embryonic mouse expression mapping, compound screening, and molecular docking. ResultsHigher genetically predicted KCNH7 expression in endothelial cells was associated with higher ANX risk. In granule cell…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.05.26369747v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Is biology AI’s biggest challenge?</title>
+      <link>https://www.nature.com/articles/d41586-026-03979-z</link>
+      <guid isPermaLink="false">d-34eecc272c</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.&lt;/p&gt;
+&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-03979-z&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>StriatalStructuralandFunctionalDifferencesPrecedeCentralPost-StrokePain</title>
-      <link>https://www.medrxiv.org/content/10.64898/2025.12.08.25341786v2</link>
-      <guid isPermaLink="false">d-45193d954b</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Objective: Central post-stroke pain (CPSP) is a debilitating complication that may emerge weeks to months after stroke, but its mechanisms and early biomarkers remain poorly understood. We used longitudinal multimodal MRI to identify structural and related functional brain alterations associated with subsequent pain development after acute somatosensory stroke. Methods: Seventy-five patients with acute stroke and somatosensory deficits underwent T1-weighted, diffusion weighted, and resting-state functional MRI within 10 days of stroke onset and at predefined intervals during 1 year of follow-up. Patients who developed CPSP were compared with pain-free patients (NPSS) using whole-brain and region-of-interest voxel-based morphometry, diffusion metrics, and seed-based functional connectivity. Morphometric analyses were adjusted for age, sex, and total intracranial volume. Results: Twenty-six patients developed CPSP and 49 remained pain-free. Before pain onset, patients who later develope…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2025.12.08.25341786v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging</title>
+      <link>https://www.nature.com/articles/s41592-026-03343-z</link>
+      <guid isPermaLink="false">d-12b6f51910</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Methods, Published online: 15 December 2026; doi:10.1038/s41592-026-03343-z Semantic multiplexing, or SemaPlex, provides a strategy for investigating complex cellular processes through semantic unmixing of multiple markers per fluorescence imaging channel.&lt;/p&gt;
+&lt;p&gt;Nature Methods · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41592-026-03343-z&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
