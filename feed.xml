@@ -5,17 +5,27 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:27:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:18:18 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
-      <title>Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome</title>
-      <link>https://www.nature.com/articles/s41467-026-81245-6</link>
-      <guid isPermaLink="false">d-a00a660654</guid>
+      <title>BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification</title>
+      <link>https://www.nature.com/articles/s41746-026-03521-5</link>
+      <guid isPermaLink="false">d-87e3f193fe</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81245-6 Self-cleaving ribozymes are rare in the human genome. Here, the authors develop a genome-wide dual-mapping platform and discover four novel human ribozymes, expanding the catalog from 5 to 9 and revealing new RNA regulatory complexity.&lt;/p&gt;
-&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-81245-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 19 December 2026; doi:10.1038/s41746-026-03521-5 BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03521-5&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Airports and AI disruption in healthcare</title>
+      <link>https://www.nature.com/articles/s41746-026-03741-9</link>
+      <guid isPermaLink="false">d-8e0e8a6a59</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;npj Digital Medicine, Published online: 19 December 2026; doi:10.1038/s41746-026-03741-9 Airports and AI disruption in healthcare&lt;/p&gt;
+&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03741-9&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -26,6 +36,16 @@
       <category>AI 与智能体</category>
       <description>&lt;p&gt;Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81131-1 Cruzat et al. studied interactions between biological and contextual factors in aging. Combining a multimodal brain age predictor with biophysical models showed that geographical origin modulated aging trajectories and their underlying mechanisms.&lt;/p&gt;
 &lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-81131-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome</title>
+      <link>https://www.nature.com/articles/s41467-026-81245-6</link>
+      <guid isPermaLink="false">d-a00a660654</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81245-6 Self-cleaving ribozymes are rare in the human genome. Here, the authors develop a genome-wide dual-mapping platform and discover four novel human ribozymes, expanding the catalog from 5 to 9 and revealing new RNA regulatory complexity.&lt;/p&gt;
+&lt;p&gt;Nature Communications · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41467-026-81245-6&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -109,103 +129,83 @@
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">d-e4d53e1080</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/abundance-wealth-counselors&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid isPermaLink="false">d-c08f133726</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/business/customer-stories/qodo&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="false">d-149736e019</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;
-&lt;p&gt;OpenAI · 官方一手 · &lt;a href=&quot;https://openai.com/index/market-beyond-your-means&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Scaling Laws for Speech-Only Language Models</title>
-      <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
-      <guid isPermaLink="false">d-935a236c6c</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approach across over 50 model configurations trained from scratch on speech drawn from a 7M-hour corpus, we…&lt;/p&gt;
-&lt;p&gt;Apple 机器学习研究 · 官方一手 · &lt;a href=&quot;https://machinelearning.apple.com/research/scaling-laws-speech-models&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Briefing Chat: What&apos;s in store for AI in 2027?</title>
-      <link>https://www.nature.com/articles/d41586-026-04172-y</link>
-      <guid isPermaLink="false">d-1b4056e1b1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04172-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Five AI discoveries from the world’s biggest machine-learning conference</title>
-      <link>https://www.nature.com/articles/d41586-026-04106-8</link>
-      <guid isPermaLink="false">d-1fd471de6e</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.&lt;/p&gt;
-&lt;p&gt;Nature · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/d41586-026-04106-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SHAPE-AI: expert-informed development and content validation of the survey of human performance evaluation for AI in healthcare</title>
-      <link>https://www.nature.com/articles/s41746-026-03537-x</link>
-      <guid isPermaLink="false">d-d8c9dd55d1</guid>
+      <title>Early State-Dependent Sensory Gating in the Olfactory System</title>
+      <link>https://www.biorxiv.org/content/10.1101/2025.11.04.686664v3</link>
+      <guid isPermaLink="false">d-5f3b995faf</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 18 December 2026; doi:10.1038/s41746-026-03537-x SHAPE-AI: expert-informed development and content validation of the survey of human performance evaluation for AI in healthcare&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03537-x&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Sleep is a universal state characterized by reduced responsiveness to the external world, yet the mechanisms underlying sensory disconnection remain poorly understood. Although most models attribute sensory gating to thalamic and cortical mechanisms, the olfactory system--bypassing the thalamus--offers a unique window into earlier stages of sensory disconnection. Here, we combine chronic and acute recordings in rodents to test whether nasal sensory inputs are internalized during different states. We show that respiration-locked potentials and gamma activity in the olfactory bulb are strongly modulated by brain state: they diminish during sleep and urethane-induced slow-wave states and increase during wakefulness and urethane-induced cortical activation. Under urethane anesthesia, this gating persists even under controlled nasal airflow and arises near the first synapse of the olfactory pathway. Finally, we find that neocortical slow-wave activity correlates with respiratory disconnect…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.11.04.686664v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>An AI-driven framework for surgical planning and guide design in impacted teeth extraction</title>
-      <link>https://www.nature.com/articles/s41746-026-03557-7</link>
-      <guid isPermaLink="false">d-58164d8861</guid>
+      <title>Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.06.02.729447v2</link>
+      <guid isPermaLink="false">d-32dcd7fd8f</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 18 December 2026; doi:10.1038/s41746-026-03557-7 An AI-driven framework for surgical planning and guide design in impacted teeth extraction&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03557-7&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Superresolution imaging of RNAs in their native cellular context is crucial for investigating RNA biology. Here, we develop RNA Ultrastructure Expansion microscopy (RNA U-ExM), an expansion microscopy approach, that retains cellular RNAs and RNP granule condensates. We demonstrate that RNA U-ExM retains the highly ordered core-shell architecture of Neat1 RNA in the paraspeckles, confirming RNA ultrastructure preservation. In addition to robust RNA retention, our protocol also preserves protein epitopes and overall cellular protein ultrastructure thus enabling context-dependent visualization of RNAs in cells as well as intact tissues. Employing RNA U-ExM, we visualize RNP condensates in the intact Drosophila germline and resolve diffraction-limited oskar granules into RNP nanoclusters. Together, our findings establish RNA U-ExM as a broadly applicable resource to interrogate the nanoscale spatial organization of RNAs and proteins within diffraction-limited RNP assemblies.&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.06.02.729447v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Emotionally and interactionally adaptive real-time voice virtual patients for clinical communication training</title>
-      <link>https://www.nature.com/articles/s41746-026-03718-8</link>
-      <guid isPermaLink="false">d-5fe014705e</guid>
+      <title>Time-series foundation models for monthly lake water-quality forecasting</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.09.13.751332v2</link>
+      <guid isPermaLink="false">d-6459b35a79</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 18 December 2026; doi:10.1038/s41746-026-03718-8 Emotionally and interactionally adaptive real-time voice virtual patients for clinical communication training&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03718-8&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Time-series foundation models pretrained on large and diverse corpora promise accurate forecasts without building a model for each record, but their value for long-term ecological monitoring data remains poorly understood. We provide the first leakage-free, multi-origin benchmark of current zero-shot and fine-tuned foundation models against a broad set of established methods and seasonal benchmarks for monthly lake water quality. We benchmarked two foundation models, Chronos-2 and Lag-Llama, each used zero-shot and after fine-tuning, against 15 statistical, machine learning, and deep learning methods and two seasonal reference forecasts, using 27-30 years of monthly water-quality records from six sites in two contrasting Japanese lakes: deep, stratified Lake Biwa and shallow, eutrophic Lake Kasumigaura. Each model issued 12-month forecasts of seven variables (chlorophyll-a, water temperature, dissolved oxygen, pH, and three dissolved nutrients) from five successive forecast origins (h…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.09.13.751332v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure</title>
-      <link>https://www.nature.com/articles/s41746-026-03703-1</link>
-      <guid isPermaLink="false">d-acc3f86c18</guid>
+      <title>Comparative Phylogenomics of Human-Associated Glutamate Metabolic Enzymes, Transporters, and Receptors Across 89 Eukaryotic Proteomes</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.09.05.749567v3</link>
+      <guid isPermaLink="false">d-f16cc0ea6c</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 18 December 2026; doi:10.1038/s41746-026-03703-1 Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03703-1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Glutamate occupies a central position in cellular metabolism and serves as the principal excitatory neurotransmitter in the mammalian brain. How did protein families with such diverse evolutionary histories become integrated into a common signaling system? To investigate this question, we examined 11 protein families involved in glutamate metabolism, transport and receptor signaling across 89 eukaryotic proteomes using 40 human reference proteins. We combined homology searches, conserved domain analysis, phylogenetic reconstruction and gene-tree/species-tree reconciliation. Sequences related to aspartate aminotransferases, alanine aminotransferases and glutamate dehydrogenases were recovered from 79, 75 and 64 species, respectively, spanning diverse eukaryotic lineages. In contrast, retained transporter and receptor sequences were confined to sampled animals. Excitatory amino acid transporter-associated sequences were recovered from 51 species, encompassing all 46 species represented …&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.09.05.749567v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.16.774716v2</link>
+      <guid isPermaLink="false">d-7c64bf1343</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Generative AI methods for protein design have the potential to revolutionize drug discovery. However, they still face limitations because they generate antibodies based on the structural plausibility of the complex, and this does not ensure a high binding affinity. Here we propose a filtering strategy for generative AI methods based on MM/PBSA binding energies computed on a large number of configurations generated by molecular dynamics trajectories. We apply this strategy to five generative methods (ProteinMPNN, AbMPNN, AntiBMPNN, AntiFold and RFantibody) used to redesign an existing, very potent antibody (MG1131) against the immune checkpoint TIGIT. ProteinMPNN gave the most favourable binding energies, on average comparable to the starting antibody, while AbMPNN, AntiBMPNN and AntiFold performed similarly and RFantibody showed a much broader distribution. The internal scores of the generative models do not predict the MM/PBSA binding energy among their top-ranked candidates, so phys…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.16.774716v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9</title>
+      <link>https://www.biorxiv.org/content/10.1101/869115v3</link>
+      <guid isPermaLink="false">d-7c3c8aaf68</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations. To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR. Instead of relying on whole genome assembly, kRISP-meR models the k-mer frequency spectrum of the sequencing data using an Expectation-Maximization (EM) algorithm and uses a probabilistic model to calculate the expected number of cuts for candidate gRNAs by estimating genomic copy numbers. Results on datasets from three different organisms show that the expected cuts estimated by kRISP-meR from reads agree closely with those computed from reference assemblies. Furthermore, analysis of human and rice sequencing data reveals that kRISP-meR successfully detects and filters candidate gRNAs within repetitive genomic …&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/869115v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Programmable Color and Optical Function in Engineered Living Materials</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1</link>
+      <guid isPermaLink="false">d-51c477c2b1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Nearly every manufactured object is colored, yet almost none produces its own color. Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost. Living organisms work differently, generating optical properties from genetically encoded molecules assembled as they grow. Engineered Living Materials (ELMs) could, in principle, do the same, but existing approaches have limited color diversity, lack direct genetic coupling between material assembly and coloration, and primarily rely on optical absorption or scattering. This work introduces MOSAIC (Multicolor Optics and Structure Assembled In Cells), a platform in which a genetic program in Escherichia coli co-produces the protein fibers that build the material and the fluorescent proteins that color it. Through single and fused fluorescent proteins, combined with strain co-cultures at defined ratios, MOSAIC generates 30 distinct colors. Beyond coloration, these materials support energy transfer…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Semi-automated phenotyping of the gastropod shell from the geometry of the conchospiral</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.04.771344v2</link>
+      <guid isPermaLink="false">d-1393e20dc9</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;We describe a protocol for the semi-automated phenotyping of gastropod shells. From a 3D model of a shell reconstructed from computed tomography (CT) data, the digitized spiral suture allows placing the model in standard orientation based on the differential geometric properties of the conchospiral. Within this standard reference frame, virtual shell sections containing the coiling axis are obtained and the inner and outer surface outlines of the shell are automatically landmarked at high-density using a radius-based neighborhood search applied to a specified subset of the mesh vertices. Configurations of landmarks and semi-landmarks can then be processed with the tools of geometric morphometrics to provide detailed, longitudinal information on size and shape ontogenetic variation. While the overall approach rests on the geometry of the conchospiral, it is shown to be robust to allometric variation in the rates of shell expansion and translation, as well as to the presence of ornament…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.04.771344v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
