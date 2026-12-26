@@ -5,9 +5,29 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:27:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:14:16 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
+    <item>
+      <title>Tracking Depression Recovery after Deep Brain Stimulation with Generalizable Electrophysiology Biomarkers Collected at Home</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3</link>
+      <guid isPermaLink="false">d-a9069ce0c7</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Subcallosal cingulate cortex (SCC) deep brain stimulation (DBS) can provide relief for individuals with Treatment Resistant Depression (TRD), but ongoing clinical management remains challenging due to nonspecific symptom fluctuations that can obscure core depression recovery on standard rating scales. Objective, stable biomarkers that selectively track the therapeutic effects of SCC DBS are therefore essential for developing principled decision support systems to guide stimulation adjustments. Recent bidirectional DBS systems enable chronic recording of local field potentials (LFPs) and prior work using the Activa PC+S device identified an electrophysiological signature of stable clinical recovery. However, translation to practical clinical deployment requires demonstrating that this biomarker is robustly generalizable, specific to the impact of the DBS therapy, and deployable in real-world recording contexts. To address this need, we developed an at-home SCC LFP data collection platf…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2</link>
+      <guid isPermaLink="false">d-67f27d2827</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Chest radiography is widely available, yet many resource-limited clinics lack on-site radiologists, reliable internet connectivity, and specialized computing infrastructure. We developed SYPA, an offline, explainable artificial intelligence (AI) decision-support system with a Turkmen, Russian, and English interface, designed as a cognitive aid rather than an autonomous diagnostic device. In this retrospective benchmark evaluation, SYPA v1 combined a pediatric pneumonia classifier (EfficientNet-B0, trained on 5,216 radiographs of children aged 1-5 years), a 14-label classifier (EfficientNet-B0, trained on a 30,000-image CheXpert subset), and a publicly available TorchXRayVision DenseNet-121 model, complemented by saliency maps, anatomical segmentation, and automated cardiothoracic ratio measurement. Classification performance was evaluated on the Kermany pediatric test set (n = 624) and the CheXpert validation set (n = 202 frontal radiographs, three-radiologist consensus). For pediatri…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
       <link>https://arxiv.org/abs/2612.41457v1</link>
@@ -159,53 +179,33 @@
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The scale-performance gap in personalized medicine</title>
-      <link>https://www.nature.com/articles/s41746-026-03625-y</link>
-      <guid isPermaLink="false">d-6bdb47e603</guid>
+      <title>FOSL2 regulates the mesenchymal drift progression of activated parietal epithelial cells in the kidney</title>
+      <link>https://www.biorxiv.org/content/10.1101/2025.11.10.687667v3</link>
+      <guid isPermaLink="false">d-d2af4d4cb7</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;npj Digital Medicine, Published online: 24 December 2026; doi:10.1038/s41746-026-03625-y Advances in multi-omics and molecular profiling have increased the resolution at which diseases can be studied, yet this has not translated into better prediction or clinical benefit. We examine the scale-performance gap—the disconnect between biological granularity and predictive utility—and argue that macro-level phenotypic features often outperform micro-level data such as polygenic risk scores. We introduce marginal predictive efficiency as a framework to identify which biological scales offer the greatest clinical impact in personalized medicine.&lt;/p&gt;
-&lt;p&gt;npj Digital Medicine · 学术一手 · &lt;a href=&quot;https://www.nature.com/articles/s41746-026-03625-y&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Activation and proliferation of parietal epithelial cells (PECs), located along the inner rim of Bowmans capsule, drives disease progression in subtypes of glomerulonephritis and focal segmental glomerulosclerosis. In examining the mechanisms contributing to PEC activation two established mouse models were utilized in this study, nephrotoxic serum nephritis (transient model) and podocyte-specific Klf4 knockdown (progressive model). A role for transcription factor FOSL2 was uncovered through single nuclear multiomic approaches relating to the regulation of PEC transcriptional/chromatin dynamics. Co-immunoprecipitation followed by mass spectrometry assessed the FOSL2 protein-protein interactome in cultured PECs, revealing a potential role for FOSL2 in alternative splicing. Fosl2 expression was then blunted through CRISPR-Cas9 gene editing in cultured PECs, revealing reduced proliferative capacity and the downregulation of myofibroblast markers. In-vivo genetic lineage tracing of PECs af…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.11.10.687667v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</link>
-      <guid isPermaLink="false">d-475207ced3</guid>
-      <pubDate>Wed, 23 Dec 2026 23:54:25 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;HPE&amp;apos;s FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Neurons in the medial prefrontal cortex that are not modulated by hippocampal sharp-wave ripples show stronger spatial tuning and choice-related activity</title>
+      <link>https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3</link>
+      <guid isPermaLink="false">d-2369372c89</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;The hippocampus is known to encode spatial information and reactivate experienced trajectories during sharp-wave ripple events. These events are thought to be key time-points at which information about learned trajectories is transferred to the neocortex for long-term storage. It is unclear, however, how this information may be transferred and integrated in downstream cortical regions. In this study, we performed high-density probe recordings across the full depth of the medial prefrontal cortex and in the hippocampus simultaneously in rats performing a spatial rule-switching task. We find that non-local representations decoded from medial prefrontal cortex (mPFC) activity predicted the animals&amp;apos; upcoming choice on a maze, and we find that a subset of neurons in the mPFC is modulated by hippocampal sharp-wave ripples. However, neurons that were not modulated by sharp-wave ripples showed stronger spatial tuning and contributed more strongly to representations of the upcoming choice. The…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/</link>
-      <guid isPermaLink="false">d-5f7f2ef879</guid>
-      <pubDate>Wed, 23 Dec 2026 21:52:19 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal &amp;quot;second brain&amp;quot; that runs on your calendar and email and an app built and published in a single session.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
-      <link>https://arxiv.org/abs/2612.39769v1</link>
-      <guid isPermaLink="false">d-70254f7c5b</guid>
-      <pubDate>Wed, 23 Dec 2026 18:59:57 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unli…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.39769v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
-      <link>https://arxiv.org/abs/2612.39768v1</link>
-      <guid isPermaLink="false">d-9a7250ba68</guid>
-      <pubDate>Wed, 23 Dec 2026 18:59:52 GMT</pubDate>
-      <category>数字产品与交互</category>
-      <description>&lt;p&gt;We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.39768v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>The time course of co-speech gesture production: An MEG study</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2</link>
+      <guid isPermaLink="false">d-fdbcc00fa6</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Co-speech gestures are closely synchronised with semantically related speech, but models proposing that gesture facilitates conceptualisation or lexical retrieval do not specify when this influence begins. We used magnetoencephalography (MEG) to examine whether gesture availability alters neural responses before speech onset. Twenty-three native Japanese speakers described silent cartoon clips under Gesture Required and Gesture Prohibited conditions. MEG responses were aligned to speech onset. Speech duration was longer when gestures were required. Source analyses examined bilateral Broca, atlas-defined BA22, and lateral precentral hand/arm regions across four 100 ms windows from -200 to 200 ms relative to speech onset. The left BA22 contrast consistently indicated greater estimated activity when gestures were prohibited, with uncorrected differences in all four windows. Uncorrected differences also occurred in left frontal and motor regions. No main ROI comparison survived false disc…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
