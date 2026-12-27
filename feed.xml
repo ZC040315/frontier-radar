@@ -5,9 +5,89 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:14:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:01 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
+    <item>
+      <title>Differential effects of AMPA receptor inhibition on seizure-like events in murine and human brain slices</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.11.10.765159v2</link>
+      <guid isPermaLink="false">d-ed7253cdf6</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Epilepsy is a frequent neurological condition with a worldwide prevalence of 0.5-1%. Current therapies are limited by adverse effects as well as drug resistance. This highlights the need for novel, target-specific antiseizure medications with improved efficacy and fewer side effects. AMPA (-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid) receptors represent a therapeutic target as demonstrated by perampanel, an AMPA receptor antagonist used clinically as antiseizure medication. AMPA receptors typically mediate fast excitatory neurotransmission. Their properties are modulated by auxiliary proteins that can alter receptor activation, deactivation and desensitization, including converting them into slow AMPA receptors. In this study, we tested different AMPA receptor inhibitors, including perampanel, for their ability to suppress seizure-like events (SLE). SLE were recorded with extracellular electrodes in cortical brain slices from healthy mice and from epilepsy patients who underwe…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.11.10.765159v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A molecular glue in plants: The lectin domain of LecRK-I.9 creates persistent plasma membrane - cell wall connections</title>
+      <link>https://www.biorxiv.org/content/10.1101/2025.08.14.670329v3</link>
+      <guid isPermaLink="false">d-edaedf5ab8</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Water stress challenges plasma membrane - wall attachment. When plants are exposed to strong hyperosmotic stress, water exits the cell leading to plasmolysis, where the plasma membrane detaches partially from the cell wall and reveals discrete and persistent attachment sites in the form of Hechtian strands. Although these structures have been observed in several species for more than a century, the molecular bases behind plasma membrane - wall attachment are only beginning to emerge and much remains to be explored. Through a screen of candidate proteins, we reveal that the overexpression of two lectin receptor-like proteins (LecRK-I.9 and LecTM) increase the density of plasma membrane - wall connections in N. Benthamiana. The extracellular lectin domain of LecRK-I.9 was able to remain in the wall during plasmolysis. Conversely, deletion of the lectin domain in the LecRK-I.9 overexpressor restored the density of Hechtian strands to WT levels. In Arabidopsis, upon hyperosmotic stress, L…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.08.14.670329v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anionic lipids stabilize etioplast prolamellar bodies and facilitate thylakoid biogenesis during etioplast-to-chloroplast differentiation</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.31.763292v2</link>
+      <guid isPermaLink="false">d-15ed35e363</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Etioplasts of dark-grown angiosperm seedlings contain prolamellar bodies (PLBs), lattice-like membranes that are quickly transformed into thylakoids upon illumination. Phosphatidylglycerol (PG) and sulfoquinovosyldiacylglycerol (SQDG) are major anionic lipids in these membranes, but their roles in etioplast-to-chloroplast differentiation remain unclear. We analyzed Arabidopsis thaliana mutants with reduced PG biosynthesis (pgp1-1), complete SQDG deficiency (sqd1), and the pgp1-1 sqd1 double mutant. Although pgp1-1 etioplasts showed a loosened PLB lattice when fixed under white light, they retained regular, wild-type-like lattices when fixed under infrared light, suggesting that their PLBs were more susceptible to light-induced disassembly. The rapid PLB disassembly in pgp1-1 upon illumination was accompanied by rapid conversion of dark-accumulated protochlorophyllide to chlorophyll and lamellar membrane formation, suggesting a link between membrane remodeling and chlorophyll formation…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.10.31.763292v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Distinct roles of qE and PGR5 in protecting the photosynthetic machinery under submergence in Arabidopsis thaliana</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.20.775686v2</link>
+      <guid isPermaLink="false">d-075fedd21d</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Submergence restricts gas exchange in terrestrial plants, limiting CO2 availability and potentially increasing excitation pressure on the photosynthetic electron transport chain. However, how terrestrial plants protect their photosynthetic machinery under submergence remains poorly understood. Here, we investigated photoprotective responses to submergence in Arabidopsis thaliana, focusing on non-photochemical quenching (NPQ) and PROTON GRADIENT REGULATION 5 (PGR5). Submergence decreased PSII photochemical efficiency and enhanced energy-dependent quenching (qE), and these responses were suppressed by bicarbonate addition, indicating that CO2 limitation triggers enhanced energy dissipation. Analysis of npq1-2 and npq4-1 demonstrated that qE-related mechanisms protect PSII from photoinhibition under submergence. PGR5-deficient mutants also showed reduced NPQ but substantially more severe photodamage. In pgr5 mutants, illumination under submergence strongly impaired PSI-associated electro…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.20.775686v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.22.776177v1</link>
+      <guid isPermaLink="false">d-82021489ba</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms. In Cannabis sativa, sexual identity is primarily governed by an X/Y sex chromosome system, one of the oldest known sex determination systems in plants. It therefore offers an ideal opportunity to study the developmental genetic and evolutionary changes associated with ancient sex determination systems as well as the extent to which the X chromosome is essential for gametophytic and sporophytic development. Here, we leveraged the phenotypical plasticity of sex expression in C. sativa by inducing functional female flowers on genotypically male (XY) plants to perform an XY XY cross and evaluate the occurrence and viability of YY supermales. The XX:XY ratio of the offspring was statistically indistinguishable from a standard XX XY control cross, revealing a complete absence of YY individuals. These findings strongly indicate that functional female flowers on XY plants fail to produce viable …&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.22.776177v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1</link>
+      <guid isPermaLink="false">d-3b1aad6390</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx). We demonstrate that Cas12a-mediated gene drive exhibits temperature-dependent super-Mendelian inheritance, with no significant reduction in egg production, larval output or hatching efficiency among heterozygous females carrying the drive allele. Our findings highlight the potential of Cas12a…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Regulatory stochasticity drives opposing phenotypic outcomes in cell-fate decision networks</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.08.24.746658v2</link>
+      <guid isPermaLink="false">d-a6688c982c</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Models of gene regulatory networks (GRNs) underlying cell-fate decisions treat regulatory parameters as fixed quantities, although the effective strength of transcriptional regulation varies with molecular context. We asked how temporal fluctuations in interaction strength alter phenotype occupancy in multistable GRNs. We applied three stochastic update rules to the fold-change parameters of RACIPE ensembles of mutually inhibitory circuits. The rules describe fluctuations anchored to their initial values, a bounded additive random walk, and a multiplicative walk that strengthens interactions toward a maximal strength. We also tested additive and stationary (anchored) noise in Boolean models of epithelial--mesenchymal plasticity and gonadal-fate determination. Anchored fluctuations largely preserved deterministic occupancies of network states. Additive fluctuations increased occupancy of all-high co-expression states, an effect that extended to hybrid team-expression states in both bio…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.08.24.746658v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution</title>
+      <link>https://www.biorxiv.org/content/10.1101/2025.11.26.690853v2</link>
+      <guid isPermaLink="false">d-ad3a079e90</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Motivation: Measuring cell-type-specific alternative splicing remains difficult at single-cell resolution. Full-length protocols such as Smart-seq2 and combinatorial-indexing methods such as EasySci capture splice junction reads alongside gene expression, but coverage per cell is sparse. Which junctions are detected therefore depends largely on which genes a cell expresses, confounding splicing with expression. Sparse coverage leaves pseudobulk tests such as LeafCutter unable to test most alternative splicing events, especially in rare cell types. Results: We present SpliceVI, a multimodal variational autoencoder of gene expression and alternative splicing in single cells. Its partial splicing encoder uses only detected junctions and centers each junction&amp;apos;s usage on its population average. To test whether a method separates expression from splicing variation, we propose two evaluations that induce a controlled usage shift or remove splicing signal by resampling. Across 132,706 cells f…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.11.26.690853v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tracking Depression Recovery after Deep Brain Stimulation with Generalizable Electrophysiology Biomarkers Collected at Home</title>
       <link>https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3</link>
@@ -26,6 +106,66 @@
       <category>医疗健康</category>
       <description>&lt;p&gt;Chest radiography is widely available, yet many resource-limited clinics lack on-site radiologists, reliable internet connectivity, and specialized computing infrastructure. We developed SYPA, an offline, explainable artificial intelligence (AI) decision-support system with a Turkmen, Russian, and English interface, designed as a cognitive aid rather than an autonomous diagnostic device. In this retrospective benchmark evaluation, SYPA v1 combined a pediatric pneumonia classifier (EfficientNet-B0, trained on 5,216 radiographs of children aged 1-5 years), a 14-label classifier (EfficientNet-B0, trained on a 30,000-image CheXpert subset), and a publicly available TorchXRayVision DenseNet-121 model, complemented by saliency maps, anatomical segmentation, and automated cardiothoracic ratio measurement. Classification performance was evaluated on the Kermany pediatric test set (n = 624) and the CheXpert validation set (n = 202 frontal radiographs, three-radiologist consensus). For pediatri…&lt;/p&gt;
 &lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evaluation of the evolution of SARS-CoV-2 Omicron variant and the spreading of LP.8.1 and NB.1.8.1</title>
+      <link>https://www.medrxiv.org/content/10.1101/2025.06.16.25329694v2</link>
+      <guid isPermaLink="false">d-401aa25245</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Till now our understanding about the trend of evolution and spreading of SARS-CoV-2 is still limited. The fast spreading of newly emerging Omicron variants LP.8.1 and NB.1.8.1 has brought many questions regarding the evolution course and spreading trend. In this study we analyzed the evolutionary relationship among representative Omicron subvariants, and investigated spreading trend by analyzing the relative growth advantage of the newly emerging Omicron variants LP.8.1 and NB.1.8.1. The results have revealed a modest relative growth advantage of LP.8.1, and one much larger relative growth advantage of NB.1.8.1 over co-circulating BA.2.86/JN.1 subvariants including LP.8.1, indicating that NB.1.8.1 will possibly become the next dominant variant worldwide. As NB.1.8.1 is a product of intricate evolutionary events, the spreading of this variant would further complicate the prediction about future evolution and spreading trend of the SARS-CoV-2, highlighting the importance and necessity o…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.1101/2025.06.16.25329694v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v2</link>
+      <guid isPermaLink="false">d-36af545564</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;ObjectivesInternational risk models frequently show poor calibration in non-Western populations. This study aimed to evaluate the EuroSCORE II, Logistic EuroSCORE, and STS-PROM, derive a local risk model, and validate a novel hybrid EuroSCORE II model using Firths penalized logistic regression for isolated coronary artery bypass grafting (CABG) in Algeria. MethodsWe analyzed 252 consecutive patients undergoing isolated CABG at a single tertiary cardiac center in Algeria between 2014 and 2024 (ambispective cohort). Independent local predictors of in-hospital mortality were identified using Firths penalized likelihood method to mitigate small-sample bias and subsequently integrated with the logit-transformed EuroSCORE II (model updating). Discrimination (area under the receiver operating characteristic curve [AUC], DeLong test), calibration (intercept, slope, and Brier score), and likelihood ratio statistics were compared across models, with internal validation performed via 1,000 boots…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comparative Immunotherapeutic Strategies in Advanced Melanoma: A Systematic Review and Bayesian Meta-analysis of TIL and Engineered Viral Vector Therapies</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.05.26.26353583v3</link>
+      <guid isPermaLink="false">d-cc02e7c4db</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Melanoma remains a treatment-refractory malignancy in a subset of patients despite major advances with immune checkpoint inhibitors. Tumor-infiltrating lymphocyte (TIL) therapy and engineered viral vector immunotherapies represent mechanistically distinct strategies for advanced melanoma, but their comparative clinical roles remain incompletely defined. This systematic review and Bayesian meta-analysis evaluated clinical outcomes of TIL therapy and engineered viral vector immunotherapies in adults with unresectable stage III or IV melanoma. Searches of PubMed, Embase, Scopus, Web of Science, ClinicalTrials.gov, and grey literature sources identified 12 contemporary eligible studies published between 2015 and 2025. One additional pre-2015 pilot study was retained for qualitative historical context because it represented early clinical feasibility of viral vector-based immunotherapy in melanoma. Overall, 13 studies were included in the qualitative review, including four randomized contr…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.05.26.26353583v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Where Does the Time Go? A mixed-methods study of acute stroke care before telestroke implementation</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.12.23.26370940v1</link>
+      <guid isPermaLink="false">d-b00c135d35</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Objective To describe acute stroke care before telestroke implementation in a rural emergency department and identify targets for future quality improvement. Methods Potential stroke encounters were identified from emergency department diagnosis codes, then medical records were reviewed to confirm eligibility. Explicit documentation of last known well, premorbid modified Rankin Scale and National Institutes of Health Stroke Scale was used as a proxy for structured assessment; free text supported retrospective classification when these fields were absent. Prespecified focused review examined delays to non-contrast computed tomography acquisition, final radiologist reporting and intravenous thrombolysis in patients who appeared potentially eligible. A pre-implementation staff survey assessed perceived barriers, anticipated benefits, training needs and confidence. Design Mixed-methods observational study comprising a 12-month retrospective cohort and cross-sectional staff survey. Setting…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.23.26370940v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Developing and harmonising codelists for multi-database studies: A scalable application of the VAC4EU CodeMapper platform</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1</link>
+      <guid isPermaLink="false">d-bdd15bade7</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Background Multi-database pharmacoepidemiologic studies require rapid and reproducible semantic harmonisation of study variables across healthcare data sources. In Europe, diverse medical vocabularies and non-standardised local coding practices complicate this process. Objectives To describe a scalable workflow for developing and semantically harmonising clinical codelists across heterogeneous healthcare coding systems within the Vaccine Monitoring Collaboration for Europe (VAC4EU). Methods VAC4EU conducts distributed analyses to generate real-world evidence on vaccines using the ConcePTION common data model. Structured Event Definition Forms (EDFs) specify clinical definitions and analytical roles (e.g., outcomes, exposures, covariates) for study variables, which are operationalised through codelists and algorithms. CodeMapper software facilitates code retrieval across medical vocabularies using the Unified Medical Language System (UMLS). Non-UMLS vocabularies can be integrated throu…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Boosted Spatial Regression for County-Level COVID-19 Case and Mortality Rates: Predictive Gains and the Role of Neighborhood Information</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1</link>
+      <guid isPermaLink="false">d-29676f9729</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence. To our knowledge, this is the first study to evaluate both boosted spatial autoregressive and boosted spatial error models for predicting county-level COVID-19 case and mortality rates in the United States. We examined whether boosting improved prediction, how estimates of spatial dependence changed, and when neighboring reports contributed to predictive accuracy. Methods: We analyzed COVID-19 case and mortality rates in 3,106 US counties during 2020. We compared boosted spatial models with classical spatial regression and nonspatial machine learning models using five-fold cross-validation. We withheld randomly selected counties, entire states or spatial blocks and predicted rates for the same period. We assessed differences in mean absolute error using a paired state-le…&lt;/p&gt;
+&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -66,146 +206,6 @@
       <category>数字产品与交互</category>
       <description>&lt;p&gt;Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in o…&lt;/p&gt;
 &lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41454v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>StreamFork: Ultra-Fast Parallel Streaming Video Reasoning</title>
-      <link>https://arxiv.org/abs/2612.41453v1</link>
-      <guid isPermaLink="false">d-8e4ae9f9d8</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:52 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightweight monitor scores each decision without decoding and calls a frozen responder only when needed. Each update is encoded once into a bounded cache shared by all requests, and AV-Fork Attention gives each request a private branch that matches a separate pass in exact arithmetic. A cumulative-sum rule and episode tuning time the first alert. With a visual 4B monitor, StreamFork improved all four proactive benchmarks with 41.4% to 99.4% fewer calls to OneStreamer-4B and raised OmniMMI-PA first-alert accuracy from 50.5% to 64.0%. It cut service time per update by 3.53$\times$ on ProactiveVideoQA, …&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41453v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
-      <link>https://arxiv.org/abs/2612.41450v1</link>
-      <guid isPermaLink="false">d-31fa2e2bba</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:37 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&amp;apos;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learni…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CL · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41450v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RGBX-SR: RGB-Guided Intrinsic Super-Resolution</title>
-      <link>https://arxiv.org/abs/2612.41449v1</link>
-      <guid isPermaLink="false">d-07b86717cb</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:34 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to those in intrinsic maps, as different intrinsic properties exhibit distinct geometric, material, and illumination discontinuities. This makes it difficult to selectively transfer high-frequency details from RGB images. To address this challenge, we propose RGBX-SR, a unified intrinsic super-resolution framework trained across multiple modalities to leverage shared scene information while accounting for their distinct relationships with RGB guidance. We further introduce multi-task boundary supervision to distinguish intrinsic-specific discontinuities and support structural reconstruction. Bui…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41449v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Motion World Models for Robot Control</title>
-      <link>https://arxiv.org/abs/2612.41448v1</link>
-      <guid isPermaLink="false">d-5349dc6d21</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:23 GMT</pubDate>
-      <category>数字产品与交互</category>
-      <description>&lt;p&gt;We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer&amp;apos;s internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achiev…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41448v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Strongly Language-Centric Causal World Models</title>
-      <link>https://arxiv.org/abs/2612.41447v1</link>
-      <guid isPermaLink="false">d-2fa9acfb17</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:21 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today&amp;apos;s video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We eva…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41447v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
-      <link>https://arxiv.org/abs/2612.41443v1</link>
-      <guid isPermaLink="false">d-abdce6ff05</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:08 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal feat…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41443v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</title>
-      <link>https://arxiv.org/abs/2612.41441v1</link>
-      <guid isPermaLink="false">d-0e9cf76db2</guid>
-      <pubDate>Thu, 24 Dec 2026 18:58:34 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme viewpoint changes. Its training-free pipeline builds pseudo-4D ground truth by reconstructing each source video as a 4D scene and completing the moving subject, so the same dynamics can be retaken along…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41441v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots</title>
-      <link>https://arxiv.org/abs/2612.41439v1</link>
-      <guid isPermaLink="false">d-cb079a1c8a</guid>
-      <pubDate>Thu, 24 Dec 2026 18:58:21 GMT</pubDate>
-      <category>数字产品与交互</category>
-      <description>&lt;p&gt;Robots that repeatedly operate in one place should become seasoned, learning how users&amp;apos; activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importa…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41439v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.41437v1</link>
-      <guid isPermaLink="false">d-5d203db7a7</guid>
-      <pubDate>Thu, 24 Dec 2026 18:58:11 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is …&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41437v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
-      <link>https://arxiv.org/abs/2612.41435v1</link>
-      <guid isPermaLink="false">d-a04c1e34ef</guid>
-      <pubDate>Thu, 24 Dec 2026 18:57:07 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value,…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.41435v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">d-cbb20e826e</guid>
-      <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent&amp;apos;s code.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FOSL2 regulates the mesenchymal drift progression of activated parietal epithelial cells in the kidney</title>
-      <link>https://www.biorxiv.org/content/10.1101/2025.11.10.687667v3</link>
-      <guid isPermaLink="false">d-d2af4d4cb7</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Activation and proliferation of parietal epithelial cells (PECs), located along the inner rim of Bowmans capsule, drives disease progression in subtypes of glomerulonephritis and focal segmental glomerulosclerosis. In examining the mechanisms contributing to PEC activation two established mouse models were utilized in this study, nephrotoxic serum nephritis (transient model) and podocyte-specific Klf4 knockdown (progressive model). A role for transcription factor FOSL2 was uncovered through single nuclear multiomic approaches relating to the regulation of PEC transcriptional/chromatin dynamics. Co-immunoprecipitation followed by mass spectrometry assessed the FOSL2 protein-protein interactome in cultured PECs, revealing a potential role for FOSL2 in alternative splicing. Fosl2 expression was then blunted through CRISPR-Cas9 gene editing in cultured PECs, revealing reduced proliferative capacity and the downregulation of myofibroblast markers. In-vivo genetic lineage tracing of PECs af…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.11.10.687667v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Neurons in the medial prefrontal cortex that are not modulated by hippocampal sharp-wave ripples show stronger spatial tuning and choice-related activity</title>
-      <link>https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3</link>
-      <guid isPermaLink="false">d-2369372c89</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The hippocampus is known to encode spatial information and reactivate experienced trajectories during sharp-wave ripple events. These events are thought to be key time-points at which information about learned trajectories is transferred to the neocortex for long-term storage. It is unclear, however, how this information may be transferred and integrated in downstream cortical regions. In this study, we performed high-density probe recordings across the full depth of the medial prefrontal cortex and in the hippocampus simultaneously in rats performing a spatial rule-switching task. We find that non-local representations decoded from medial prefrontal cortex (mPFC) activity predicted the animals&amp;apos; upcoming choice on a maze, and we find that a subset of neurons in the mPFC is modulated by hippocampal sharp-wave ripples. However, neurons that were not modulated by sharp-wave ripples showed stronger spatial tuning and contributed more strongly to representations of the upcoming choice. The…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The time course of co-speech gesture production: An MEG study</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2</link>
-      <guid isPermaLink="false">d-fdbcc00fa6</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Co-speech gestures are closely synchronised with semantically related speech, but models proposing that gesture facilitates conceptualisation or lexical retrieval do not specify when this influence begins. We used magnetoencephalography (MEG) to examine whether gesture availability alters neural responses before speech onset. Twenty-three native Japanese speakers described silent cartoon clips under Gesture Required and Gesture Prohibited conditions. MEG responses were aligned to speech onset. Speech duration was longer when gestures were required. Source analyses examined bilateral Broca, atlas-defined BA22, and lateral precentral hand/arm regions across four 100 ms windows from -200 to 200 ms relative to speech onset. The left BA22 contrast consistently indicated greater estimated activity when gestures were prohibited, with uncorrected differences in all four windows. Uncorrected differences also occurred in left frontal and motor regions. No main ROI comparison survived false disc…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
