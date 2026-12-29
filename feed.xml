@@ -5,9 +5,189 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:24:19 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
+    <item>
+      <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">d-6d0b59f7f5</guid>
+      <pubDate>Mon, 28 Dec 2026 18:05:17 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
+      <guid isPermaLink="false">d-a072aef70f</guid>
+      <pubDate>Mon, 28 Dec 2026 17:08:11 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI&amp;apos;s Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</link>
+      <guid isPermaLink="false">d-2a5aa13864</guid>
+      <pubDate>Mon, 28 Dec 2026 16:30:45 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>6 ways to stick to your 2027 resolutions with Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+      <guid isPermaLink="false">d-737a32367c</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation</title>
+      <link>https://arxiv.org/abs/2612.44685v1</link>
+      <guid isPermaLink="false">d-e4b1124161</guid>
+      <pubDate>Mon, 28 Dec 2026 11:33:29 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftM…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44685v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems</title>
+      <link>https://arxiv.org/abs/2612.44684v1</link>
+      <guid isPermaLink="false">d-fb45d6db28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:33:28 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., the agents, that build them. Therefore, there is a potential mismatch between the agent-centric design of current infrastructures and the artifact-centric nature of user objectives. This mismatch may limit the realization of objectives across independent administrative domains, hinder the discovery and reuse of existing results, and introduce unnecessary dependencies between objectives and their executors. This paper introduces the Internet of Artifacts (IoA), an alternative architectural paradigm for interconnected AI systems that treats artifacts, rather than agents, as the fundamental abstr…&lt;/p&gt;
+&lt;p&gt;arXiv cs.NI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44684v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction</title>
+      <link>https://arxiv.org/abs/2612.44678v1</link>
+      <guid isPermaLink="false">d-11f87408e8</guid>
+      <pubDate>Mon, 28 Dec 2026 11:27:49 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains achieved by current low-complexity predictors are limited by error propagation, requiring frequent pilot transmission. This paper proposes an encoder-predictor-dual-decoder (EP2D) neural architecture that jointly refines the current-slot channel estimate and predicts the next slot&amp;apos;s channel frequency response through a modular weight-tied backbone. Differentiable soft expectation-maximization allows the multi-slot estimation-and-prediction recursion to be unrolled, enabling end-to-end training of EP2D with reduced error propagation under a curriculum learning strategy. Three interchangeable p…&lt;/p&gt;
+&lt;p&gt;arXiv eess.SP · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44678v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek</title>
+      <link>https://arxiv.org/abs/2612.44674v1</link>
+      <guid isPermaLink="false">d-a0e8b3c98e</guid>
+      <pubDate>Mon, 28 Dec 2026 11:27:08 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). The benchmark comprises 5,040 clips; a held-out validation set pairs training-excluded natural recordings from two training speakers with matched syntheses. The framework combines normalization-aware word/character error rates, an offline stack (WhisperX, UTMOS, ECAPA speaker similarity), an LLM audio judge, and a 3…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44674v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ModuleFit: Preserving Module Composition in Model Merge</title>
+      <link>https://arxiv.org/abs/2612.44671v1</link>
+      <guid isPermaLink="false">d-c847437c93</guid>
+      <pubDate>Mon, 28 Dec 2026 11:25:56 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an expert to its base weights barely changes its scores, whereas resetting a whole component causes a huge drop. We therefore propose Modulefit, which merges layer by layer: it fits each linear projection in closed form, then the attention and feed-forward components in turn, and finally the full decoder block, using only a few hundred unlabeled prompts per expert. Merging six Qwen3.5-9B experts, Modulefit reaches 98.9% of the experts&amp;apos; specialist average while retaining 96.9% of the base model&amp;apos;s general capability. We also open-source MergeBench-VL, a merging benchmark of six multimodal experts built…&lt;/p&gt;
+&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44671v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model</title>
+      <link>https://arxiv.org/abs/2612.44665v1</link>
+      <guid isPermaLink="false">d-97131af070</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:21 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. Trained on 1,103 measurements of lithium electrolytes, the cascade and a single-stage baseline with the same losses reach the same point accuracy (R^2 0.61 vs. 0.62), and both rank unseen compositions of known families: at room temperature, the 10% ranked first hold five times the base rate of fast conductors (sigma &amp;gt;= 1e-3 S/cm). The mean of the five nearest known compositions ranks about as well. The cascade&amp;apos;s advantage is in its intervals. On the rows that each model ranks first, its native 90% intervals are 2.5 decades wide, against 3.5 for the baseline&amp;apos;s and 3.4 for a quantile forest&amp;apos;s, a…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44665v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations</title>
+      <link>https://arxiv.org/abs/2612.44654v1</link>
+      <guid isPermaLink="false">d-cbb520ae4b</guid>
+      <pubDate>Mon, 28 Dec 2026 11:10:52 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are calibrated and validated against point measurements only. Decametre-scale shortwave radiation maps derived from Low-Earth orbit (LEO) satellite imagery could fill this gap by providing a spatially resolved reference for super-resolving geostationary products and enhancing irradiance maps from all-sky camera networks. We present HeLEOsat, to our knowledge the first method to derive surface solar irradiance maps from LEO imagery that resolve individual clouds and their shadows at decametre scale, and evaluate its Sentinel-2 implementation on a 10 m grid. We combine a reflectance-derived cloud index, neural-network cloud detection, cloud-height estimates, and solar-satellite geometry to modulate clear-sky global horizontal irradiance (GHI). Over 290 overpasses at the Baseline Surface Radiat…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44654v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GeoAct: Queryable Geometric Representations for Autonomous Driving</title>
+      <link>https://arxiv.org/abs/2612.44652v1</link>
+      <guid isPermaLink="false">d-ebb8ed3b70</guid>
+      <pubDate>Mon, 28 Dec 2026 11:07:47 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point query asking where the surface seen at a pixel and time lies at a requested time. The encoder has about 100M parameters and is trained from projected LiDAR and monocular pseudo-labels, without distilling a large 3D model. On the NAVSIM/OpenScene test split it reaches 0.1093 AbsRel with no test-time scale alignment, more accurate than GeoX even with a per-scene oracle scale. Behind a frozen encoder, a trained adapter and DrivoR-based planner reach 91.78 PDMS, above a frozen GeoX memory under the same planner budget (90.83). Controlled continuations from one checkpoint reveal a trade-off: droppi…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44652v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\times 19$ Go</title>
+      <link>https://arxiv.org/abs/2612.44651v1</link>
+      <guid isPermaLink="false">d-e51a2c861f</guid>
+      <pubDate>Mon, 28 Dec 2026 11:07:18 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\times 19$ Go. We score board reading and move prediction on these positions and test board updates on separate games. We also release nested training cohorts from disjoint games with board, engine and mixed targets. Across three seeds, joint supervision improves board reconstruction without a consistent gain in move agreement over a token-matched control. On six tracking games, a fine-tuned model reads 65 of 66 images exactly but makes no exact updates in 60 attempts, even with the true previous board and a decoder that enforces valid output. Handing the update to a rule engine, starting from the model&amp;apos;s own reading, recovers every state. Models can…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44651v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Predictive Information to Intervention Value in Time Series Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.44650v1</link>
+      <guid isPermaLink="false">d-2eb66ef0d0</guid>
+      <pubDate>Mon, 28 Dec 2026 11:05:53 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile loss by 2.75% without target recurrence and raised it by 1.83% with recurrence. Scaling the entire cross-series attention output in its original proportions reproduced 91.72% of the contrast in absolute savings. Can earlier observations guide the choice of intervention? In a separate study of 18,432 sets of histories, Chronos-2 always saw 2,048 observations. A learned rule seeing 1,024 beat the best fixed choice among four forecasts on a bounded criterion, yet saved only 0.04% of native loss before clipping. Earlier observations retained value for an ideal chooser. The learned rule showed no c…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CL · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44650v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms</title>
+      <link>https://arxiv.org/abs/2612.44648v1</link>
+      <guid isPermaLink="false">d-1d7ac5c2ba</guid>
+      <pubDate>Mon, 28 Dec 2026 11:02:20 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicted preferences. We compared learned and constant rewards restricted to the same region near demonstrations. On Formation, the constant earned higher return under a tight restriction (1,021 versus 792). With a wider restriction, both returns fell and the ranking reversed (329 versus 540). On Escort, the learned reward reduced drift at the wider setting, but all 20 gated policies had higher tracking error than a stationary reference over a fixed window.&lt;/p&gt;
+&lt;p&gt;arXiv cs.MA · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44648v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent</title>
+      <link>https://arxiv.org/abs/2612.44646v1</link>
+      <guid isPermaLink="false">d-def49c2e68</guid>
+      <pubDate>Mon, 28 Dec 2026 11:01:34 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\geq 0$), and each observed subgradient has norm at most $L$. The exact minimax value is the minimum of the usual regret bound over stepsizes $1/(c+μt)$, with $ c\geq 0$ and $c+μ&amp;gt;0$. One box gives the matching lower bound even when the learner uses the domain and the full losses to choose its coefficients. If the adversary observes each play, the lower bound holds for every realization of a randomized projected span method. Among methods that subtract a fixed linear combination of observed gradients from the current iterate before projection, optimality forces the first $T-1$ updates to coincide with OGD. Allowing combinations of past iterates yields other …&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44646v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs</title>
+      <link>https://arxiv.org/abs/2612.44641v1</link>
+      <guid isPermaLink="false">d-3e4b0dacae</guid>
+      <pubDate>Mon, 28 Dec 2026 10:56:04 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through spatial or temporal perturbations. However, spatial and temporal understanding jointly emerge from a unified causal encoding process through which visual evidence propagates within the language model. By analyzing this process, we uncover a coarse-to-fine visual evidence pathway: the model first organizes and broadly integrates video information within and across frames, then selectively retrieves query-relevant evidence, and finally consolidates it into answer representations. Building on this finding, we propose Retrieval-Head Contrastive Decoding (RHCD), a training-free method that dynamically identifies query-relevant retrieval heads based on changes in visual attention induced by query conditioning. RHCD contrasts normal decoding with a counterfactual branch that suppresses the visu…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44641v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NICER: Neural Image Codecs with Randomness for Perceptual Quality Adaptation</title>
+      <link>https://arxiv.org/abs/2612.44640v1</link>
+      <guid isPermaLink="false">d-23fd6a1690</guid>
+      <pubDate>Mon, 28 Dec 2026 10:55:03 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Neural image codecs often produce blurry reconstructions at low bit rates. While perceptual codecs and quality enhancement methods improve perceptual quality, they often require complex adversarial training or incur excessive decoding overhead. To address these limitations, we propose NICER, which introduces randomness on the decoder side to steer existing neural image decoders towards perceptually realistic reconstructions without retraining the entire codec. NICER employs Noise Transform modules that inject random noise during decoding to enhance the realism of decoded images. NICER is optimized using Wasserstein Distortion, which aligns local statistics between the input and reconstructed images. This allows reconstructed textures to deviate from the exact ground truth while remaining perceptually plausible. Extensive experiments show that NICER significantly improves the perceptual quality of decoded images across multiple metrics, including LPIPS, DISTS, and NIQE.&lt;/p&gt;
+&lt;p&gt;arXiv eess.IV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44640v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Dedicated cryptanalysis safeguards for Gemini</title>
       <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
@@ -18,193 +198,13 @@
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v2</link>
-      <guid isPermaLink="false">d-6d8ae74d06</guid>
+      <title>SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1</link>
+      <guid isPermaLink="false">d-720ec9fde9</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;Background. Retrieving similar patients from a destination hospital is one way to adapt intensive care unit (ICU) prediction models. Two studies reached opposite conclusions about the distance used for retrieval. PRAM found a fixed cosine distance better than a learned neighbourhood components analysis (NCA) metric; PERISIM found a learned diagonal NCA metric better than cosine. We aimed to identify which differences between the two pipelines explain the discordance. Methods. Pre-registered factorial study (OSF 10.17605/OSF.IO/3SBFG). Four factors had a PERISIM and a PRAM level: use of the neighbours (standalone k-nearest-neighbour prediction or a mixture with a frozen model), vote (smoothed count or inverse distance), NCA implementation (diagonal or full matrix) and setting. Tier 1 crossed the first three factors in PERISIM&amp;apos;s setting: four ICU databases, six destination units, hypotension within 6 h. Tier 2 rebuilt PRAM&amp;apos;s setting (MIMIC-IV to eICU-CRD; acute kidney injury and 168-h m…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v2</link>
-      <guid isPermaLink="false">d-6c30925812</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background Bangladesh has become hyperendemic for dengue, with increasingly large outbreaks accompanied by shifts in the predominant serotype. Whether viral lineages persist across outbreaks or change when a serotype re-emerges remains poorly understood. Methods We retrospectively analysed routine dengue -diagnostic results and stored serum samples from an urban paediatric hospital and a rural general hospital in Bangladesh during 2019-25. Selected NS1-positive samples underwent RT-qPCR-based serotyping, whole-genome sequencing, and phylogenetic analyses. We evaluated a direct-serum serotyping approach, developed a DENV3-specific sequencing primer scheme using locally generated genomes and examined envelope protein diversity relative to dengue vaccine reference strains. Results Of 84,674 samples tested, 7782 (9.2%) were positive for NS1 and/or IgM. We successfully serotyped 1619 of 1961 selected samples and analysed 122 genomes. Direct-serum serotyping was successful in 1071 of 1384 (…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Early Prediction of Decisions on Freedom of Movement in Psychiatric Hospitalization</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371444v1</link>
-      <guid isPermaLink="false">d-d0e26ba61f</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;IMPORTANCE: Models that predict seclusion or restraint usually focus on high-risk patients. Whether low predicted risk can anticipate leave is unknown. OBJECTIVE: To examine whether first-week data predict seclusion or restraint and leave, and how leave relates to low predicted risk. DESIGN, SETTING, AND PARTICIPANTS: This prognostic study included hospitalizations admitted 2009-2024 to 2 psychiatric hospitals, Mazor and Be&amp;apos;er Sheva, and ongoing on day 7, with held-out patients and 2022-2024 admissions as test sets. Data were analyzed from May to December 2026. MAIN OUTCOMES AND MEASURES: Seclusion or restraint starting on days 7 to 13 and no leave from the ward on those days in patients still hospitalized on day 14. Gradient-boosted models predicted both. Patients without leave at day 7 were split within admission year at each hospital&amp;apos;s median predicted risk of seclusion or restraint. RESULTS: Among 32 722 hospitalizations (34.0% female; median age, 36 years), second-week seclusion …&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371444v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Feasibility, Acceptability and Safety of Cognitive Bias Modification Utilised to Rectify Errors for Depression (CURED): A Double-Blind Randomised Controlled Trial</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371424v1</link>
-      <guid isPermaLink="false">d-b13b11d408</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: Cognitive Bias Modification Utilised to Rectify Errors for Depression (CURED) targets depression-related cognitive errors. We evaluated its feasibility and acceptability before definitive efficacy testing. Methods: In this double-blind randomised feasibility trial (ISRCTN51689816), adults with depressive symptoms were allocated 1:1 to CURED (n = 30) or procedurally matched neutral training (n = 29). Training was delivered through six weekly mailed booklets with remote support. Main assessments occurred at baseline, six and 12 weeks. Outcomes included feasibility, acceptability, safety and blinding integrity. Baseline-adjusted mixed models estimated exploratory clinical and cognitive effects. Results: Recruitment reached 59 of 60 planned participants. Retention was 94.9% at six weeks and 83.1% at 12 weeks. Records for at least five sessions were available for 86.7% of CURED participants and 69.0% of controls. Exit ratings of experience and manageability were similar between…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371424v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1</link>
-      <guid isPermaLink="false">d-5ea066c6c9</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes. Longitudinal, population-representative data the burden of illness in New York City are limited. Methods The Long-term Outcomes of New Yorkers with COVID-19 study is a probability-based cohort of NYC adults with prior COVID-19 infection. The baseline survey (May-June 2024) measured long COVID defined as new or worsening symptoms &amp;lt; 3 months, symptom domains, mental health, and disability. We used weighted univariate, bivariate, and multivariable regression estimates to characterize the prevalence and symptom profiles of long COVID by sociodemographic and clinical characteristics and assess associations with depression (PHQ-2), anxiety (GAD-2), and disability (WHODAS-2). Results Based on 9,840 baseline survey completions, 28.4% of adults with prior COVID-19 ever experienced long COVID, and prevalence varied by gender, race/ethnicity, socio-economic status, and he…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Two in five women who lacked privacy to wash and change at home used pads, tampons or menstrual cups: evidence from the 2024 Nigeria Demographic and Health Survey</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371421v1</link>
-      <guid isPermaLink="false">d-eba8f43faa</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Two in five women who could not wash and change in privacy at home during their last menstrual period had used a pad, tampon or menstrual cup. We examined how often product use and lack of privacy coincided and how much adding privacy changed a product-based indicator. In this cross-sectional analysis of the 2024 Nigeria Demographic and Health Survey, we paired responses from 32,797 women aged 15-49 years. We counted any use of reusable pads, disposable pads, tampons or menstrual cups, including use alongside other materials. Of 1,514 respondents who reported lacking privacy, 650 used at least one of the four products. After survey weighting, this represented 40.0% of women who lacked privacy (95% confidence interval 35.6-44.4%). In the primary comparison across all 32,797 respondents, 44.08% used none of the four products. When we included everyone who lacked privacy, the estimate rose to 45.92%. The same 650 respondents accounted for the increase of 1.84 percentage points (95% clust…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371421v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1</link>
-      <guid isPermaLink="false">d-f8ed1181c9</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;A bacterial strain forming diffusible brown pigment was isolated from the oral cavity of a domestic cat. Designated HSC-16F19T, the strain was affiliated with the family Neisseriaceae, shared 97.41% or lower 16S rRNA gene sequence identity with characterized forms, and &amp;gt;99% identity with homologs from three feline oral microbiome taxa. HSC-16F19T is Gram-negative, non-motile, facultatively anaerobic, bacilli, with optimum growth at 0.5% NaCl, 37 {degrees}C and pH 7-8. Weak anaerobic growth occurs after 12 days. HSC-16F19T is oxidase and catalase-positive, capable of glucose fermentation, starch hydrolysis and nitrate reduction. The most common fatty acids are 18:1 {omega}7c, 16:0, and 16:1 {omega}7c; most abundant polar lipids are diphosphatidylglycerol, phosphatidylethanolamine and phosphatidylglycerol; predominant respiratory ubiquinone is Q-8, and most abundant polyamines are cadaverine, and putrescine. The HSC-16F19T genome is 2.65 Mbp, is predicted to have 2,608 genes, three CRIS…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sex chromosome variation across 500 million years of vertebrate evolution</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1</link>
-      <guid isPermaLink="false">d-1f104e88e6</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Studying sex chromosomes offers a unique opportunity to investigate convergent evolution at deep timescales. As part of the Vertebrate Genome Project (VGP) Phase I, we validate assigned sex chromosomes across the dataset and identify 11 putatively novel sex chromosome systems. We show that the VGP dataset represents the largest set of sex chromosomes across [~]500 million years of evolution. We further show that the unique biology of sex chromosomes continue to make them consistently difficult to assemble and identify across vertebrates. Across these data, we find (1) although sex-shared (X/Z) chromosomes are typically larger than sex-limited (Y/W), the size ratio between the sex-shared and sex-limited chromosomes varies extensively across clades - likely driven by lineage-specific transposable element activity, (2) no evidence for previous observations of a correlation between repeat density and sex-limited chromosome size, (3) a refugium pattern of sex-specific transposable element …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.01.29.702677v2</link>
-      <guid isPermaLink="false">d-f562d0c11a</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;\textbf{Motivation:} Reduced representation bisulfite sequencing (RRBS) offers a cost-effective alternative to whole-genome bisulfite sequencing (WGBS), but profiles only a small fraction of the genome biased towards CpG islands, limiting cross-platform integration. \\ \textbf{Results:} We introduce ARUNA, a self-supervised framework that reconstructs genome-wide methylomes from sparse RRBS without paired data or retraining. ARUNA learns local co-methylation and cross-sample covariation from public WGBS and outperforms state-of-the-art methods across held-out donors, tissues, and independent datasets. Applied to Down syndrome placenta samples, upscaling recovers candidate differentially methylated regions in CpG-poor loci not assayed by RRBS. In general, ARUNA opens existing RRBS cohorts to whole-genome analysis. \\ \textbf{Availability and Implementation:} Source code for ARUNA can be found at \href{https://github.com/ylaboratory/ARUNA}{https://github.com/ylaboratory/ARUNA}. \\ \text…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.01.29.702677v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.09.10.749670v2</link>
-      <guid isPermaLink="false">d-51282ec917</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Methyl 12-aminododecanoate (ADAME), a key precursor for Nylon 12 synthesis, can be produced from methyl dodecanoate (DAME) through sequential oxidation to 12-hydroxydodecanoic acid methyl ester (HDAME) and 12-oxododecanoic acid methyl ester (ODAME) by the Pseudomonas putida AlkBGT system, followed by transamination. In this study, we applied a machine learning-based screening approach to identify alternative enzymes for AlkB, AlkT, and omega-transaminase (omega-TA) for DAME-to-ADAME bioconversion in Escherichia coli. Among 17 selected AlkB homologs, AlkBGp01 from Alcanivorax sp. P2S70 exhibited DAME oxidation activity despite sharing only 47% amino acid sequence identity with P. putida AlkB. Although AlkBGp01 produced less HDAME and ODAME than AlkB when expressed with the P. putida oxidation system, its combination with AlkG60, a rubredoxin homolog from the same bacterial genus, and the bioinformatically identified AlkTp04 resulted in more than twofold higher combined HDAME and ODAME …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.09.10.749670v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Efficacy of Platelet-Derived Extracellular Vesicles and Heat-Treated Platelet Lysate Against Rotenone-Induced Mitochondrial Injury: Relevance to Parkinson&apos;s Disease</title>
-      <link>https://www.biorxiv.org/content/10.1101/2025.09.11.675564v3</link>
-      <guid isPermaLink="false">d-2fec1569ee</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;ABSTRACT Background: Mitochondrial dysfunction and oxidative stress are key contributors to neuronal injury in Parkinson&amp;apos;s disease (PD). Platelet-derived biomaterials have emerged as potential neuroprotective candidates; however, their potential to modulate mitochondrial injury remains insufficiently explored. Objective: This study aimed to comparatively evaluate the effects of human platelet pellet lysate (HPPL) and platelet-derived extracellular vesicles (PEVs) on rotenone-induced neuronal injury in cellular and zebrafish model. Methods: HPPL and PEVs were prepared from clinical-grade human platelet concentrates (PCs) and evaluated for their antioxidative properties. Differentiated N2A and SH-SY5Y neuronal cells were pretreated with 5% (v/v) HPPL or PEVs before rotenone exposure (5 uM). Zebrafish embryos received 20 ug/mL of either preparation before rotenone exposure (200 nM). Cell viability, oxidative stress, ATP levels, mitochondrial membrane potential, ultrastructure, and mitoch…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.1101/2025.09.11.675564v3&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dose-specific acute effects of ketamine injection on functional brain network organization in mice</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.09.03.749142v2</link>
-      <guid isPermaLink="false">d-1a30c4af4f</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;A single injection of a subanesthetic dose of ketamine, an NMDA receptor antagonist, induces psychosis-like behavior in mice. The clinical functional MRI (fMRI) showed the acute alteration of functional connectivity (FC) occurred by ketamine injection, including the DMN, the SN, the hippocampus and the thalamus in healthy volunteers. However, there has not been fMRI study to investigate the dose specific effect of ketamine in awake mice. Here, we used awake fMRI and investigated the acute dose-dependent effect of single injection of ketamine in awaked mice. The low-dose (5 mg/kg) ketamine increased functional connectivity (FC) with the hippocampus, salience network (SN), thalamus, and the hypothalamus. High-dose (50 mg/kg) ketamine increased widespread FC, including the DMN, the SN and the hippocampus. Graph theory analysis reveals that several regions of hypothalamus and cerebral cortex are essential for the network change by ketamine injection. These results indicate the feasibility…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.09.03.749142v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1</link>
-      <guid isPermaLink="false">d-94e47afb6a</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The psychoactive drug ({+/-})-3,4-methylenedioxymethamphetamine (MDMA) has shown rapid, durable symptom relief in clinical trials for the treatment of post-traumatic stress disorder (PTSD), through mechanisms thought to involve MDMA-enhanced sociability and fear extinction. Convergent clinical and preclinical data implicate the amygdala in PTSD pathophysiology as well as MDMA-evoked sociability and fear extinction. These findings led us to ask whether the neural substrates mediating MDMA-evoked sociability and fear extinction are distinct. Here, we used whole-brain neural activity mapping and activity-dependent chemogenetic strategies in TRAP2+/- mice to identify and selectively manipulate MDMA-activated neurons in the basolateral amygdala (BLAMDMA). Our results show that MDMA-elicited social approach is abolished by chemogenetic inhibition and recapitulated by chemogenetic excitation of BLAMDMA neurons in an ensemble-specific manner. We found that MDMA sex-dependently modulated fear …&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Distinct cardiac influences on visual and somatosensory detection in humans</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1</link>
-      <guid isPermaLink="false">d-c915770abf</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The brain continuously processes signals from the heart and from the outside world, which are proposed to compete for shared resources. However, whether cardiac signals interfere with perception similarly across sensory modalities remains unclear. Here, we simultaneously measured electroencephalography (EEG), electrocardiography (ECG), and respiration in young adults (N = 36) performing near-threshold visual and somatosensory detection tasks. Somatosensory but not visual detection was lower during systole than diastole, with corresponding modulation of the somatosensory Late Positivity. Beyond cardiac phase, stronger anticipatory cardiac deceleration was associated with better somatosensory detection, whereas higher trial-wise heart rate was linked to visual detection, likely through co-fluctuations with pupil size observed in an independent dataset. Pre-stimulus Heartbeat Evoked Potentials were not associated with detection in either modality. We show that distinct cardiac correlates…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v2</link>
-      <guid isPermaLink="false">d-e0c3fc9069</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR. INFO Synapse, the current release of DR. INFO, scores 51.5 overall, second of ten AI systems. Its management score under the benchmark&amp;apos;s concise prompt, 72.6%, is the highest of the ten systems. We argue that such a score describes performance on the benchmark, not clinical utility. RheumBench poses each management question inside an instruction template. Its longer, thorough template adds 360 words, including a role, scoring rules, a worked example and a word limit. These templates do not reflect the nature of questions in practice: in DR. INFO&amp;apos;s usage data, physicians&amp;apos; questions had a median of 9 words. The difference matters more for agentic systems than for language models, because an agentic system follows its own instructions as well as the benchmark&amp;apos;s. Where the two conflict, the score is confounded by the system&amp;apos;s prioritisation of instructions and no longer measures clinical knowle…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Learning-by-Doing to Adapt a Digital Community Engagement Strategy for Reaching Zero-Dose Children in Kano State, Nigeria: A Program Case Study</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.10.08.26365040v2</link>
-      <guid isPermaLink="false">d-a17ebc8c63</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;The high concentrations of zero-dose (ZD) children in Kano State, Nigeria challenge equitable immunization. Some digital innovations designed to improve data timeliness and address these gaps underperform due to limited adaptability to user needs. Learning-by-doing (LxD), combining human-centered design and adaptive management offers more context-responsive solutions. Intervention and Implementation Approach: MCH-Track, a digital platform for tracking and referral for childhood vaccinations was used by 56 community mobilizers in two out of 44 local government areas (LGAs) in Kano State. We conducted a program case study from: 1) August 2024-April 2025 (initial implementation); and 2) adapted implementation (May 2025-November 2025), where LxD was incorporated to address emergent challenges. LxD included structured shadowing, after-action reviews, and change log to track adaptations. Performance was monitored using four indicators: feedback actioned, response time-to-user feedback, ease…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.10.08.26365040v2&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Boosted Spatial Regression for County-Level COVID-19 Case and Mortality Rates: Predictive Gains and the Role of Neighborhood Information</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1</link>
-      <guid isPermaLink="false">d-29676f9729</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence. To our knowledge, this is the first study to evaluate both boosted spatial autoregressive and boosted spatial error models for predicting county-level COVID-19 case and mortality rates in the United States. We examined whether boosting improved prediction, how estimates of spatial dependence changed, and when neighboring reports contributed to predictive accuracy. Methods: We analyzed COVID-19 case and mortality rates in 3,106 US counties during 2020. We compared boosted spatial models with classical spatial regression and nonspatial machine learning models using five-fold cross-validation. We withheld randomly selected counties, entire states or spatial blocks and predicted rates for the same period. We assessed differences in mean absolute error using a paired state-le…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Developing and harmonising codelists for multi-database studies: A scalable application of the VAC4EU CodeMapper platform</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1</link>
-      <guid isPermaLink="false">d-bdd15bade7</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Background Multi-database pharmacoepidemiologic studies require rapid and reproducible semantic harmonisation of study variables across healthcare data sources. In Europe, diverse medical vocabularies and non-standardised local coding practices complicate this process. Objectives To describe a scalable workflow for developing and semantically harmonising clinical codelists across heterogeneous healthcare coding systems within the Vaccine Monitoring Collaboration for Europe (VAC4EU). Methods VAC4EU conducts distributed analyses to generate real-world evidence on vaccines using the ConcePTION common data model. Structured Event Definition Forms (EDFs) specify clinical definitions and analytical roles (e.g., outcomes, exposures, covariates) for study variables, which are operationalised through codelists and algorithms. CodeMapper software facilitates code retrieval across medical vocabularies using the Unified Medical Language System (UMLS). Non-UMLS vocabularies can be integrated throu…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Where Does the Time Go? A mixed-methods study of acute stroke care before telestroke implementation</title>
-      <link>https://www.medrxiv.org/content/10.64898/2026.12.23.26370940v1</link>
-      <guid isPermaLink="false">d-b00c135d35</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Objective To describe acute stroke care before telestroke implementation in a rural emergency department and identify targets for future quality improvement. Methods Potential stroke encounters were identified from emergency department diagnosis codes, then medical records were reviewed to confirm eligibility. Explicit documentation of last known well, premorbid modified Rankin Scale and National Institutes of Health Stroke Scale was used as a proxy for structured assessment; free text supported retrospective classification when these fields were absent. Prespecified focused review examined delays to non-contrast computed tomography acquisition, final radiologist reporting and intravenous thrombolysis in patients who appeared potentially eligible. A pre-implementation staff survey assessed perceived barriers, anticipated benefits, training needs and confidence. Design Mixed-methods observational study comprising a 12-month retrospective cohort and cross-sectional staff survey. Setting…&lt;/p&gt;
-&lt;p&gt;medRxiv · 学术一手 · &lt;a href=&quot;https://www.medrxiv.org/content/10.64898/2026.12.23.26370940v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In the mouse primary somatosensory cortex, the Slit receptor Roundabout 1 (ROBO1) localized to apical dendrites at all five ages examined between postnatal days 8 and 36. In cultured mouse hippocampal neurons, ROBO1 was enriched at the tips of multiple neurites at 2 days in vitro (DIV2). Across two independent cultures, SLIT1 treatment from DIV2 to DIV8 increased mean total dendritic length by 143 m and mean branch number by 3.19 per neuron relative to controls. Sholl analysis showed the greatest increases in complexity at proximal and intermediate distances from the soma. At DIV17, the mean spi…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
