@@ -5,9 +5,189 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:24:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:50:13 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
+    <item>
+      <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+      <link>https://arxiv.org/abs/2612.47191v1</link>
+      <guid isPermaLink="false">d-cb442fbc5d</guid>
+      <pubDate>Tue, 29 Dec 2026 18:59:57 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual token…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47191v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Imagine a World with an Evolving Panoramic Memory</title>
+      <link>https://arxiv.org/abs/2612.47188v1</link>
+      <guid isPermaLink="false">d-157ea6564a</guid>
+      <pubDate>Tue, 29 Dec 2026 18:59:44 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene cover…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47188v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bridging Perceptual and Analytic Dynamics via Function Alignment</title>
+      <link>https://arxiv.org/abs/2612.47187v1</link>
+      <guid isPermaLink="false">d-2b1dcbc533</guid>
+      <pubDate>Tue, 29 Dec 2026 18:59:37 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows …&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47187v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WorldBind: Surfel-Anchored Memory for Persistent World Generation</title>
+      <link>https://arxiv.org/abs/2612.47186v1</link>
+      <guid isPermaLink="false">d-137fbf70e9</guid>
+      <pubDate>Tue, 29 Dec 2026 18:59:33 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearance to trusted earlier keyframes, which are backward-warped through surfel depth to synthesize geometrically aligned conditioning views. Across controlled memory corruptions, multi-cycle revisits, and…&lt;/p&gt;
+&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47186v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Toner: Improving Muon and AdamW with Input Geometry</title>
+      <link>https://arxiv.org/abs/2612.47176v1</link>
+      <guid isPermaLink="false">d-764b7c688a</guid>
+      <pubDate>Tue, 29 Dec 2026 18:55:38 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer&amp;apos;s running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, paired with weight decay shaped by the outer factor. Although the coordinate derivation uses equal exponents on both sides, the inner and outer factors play distinct roles: the inner factor primarily reorients the update, while the outer factor rescales output changes along each input direction. Decoupling the two exponents to use stronger inner than outer preconditioning works markedly better in pr…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47176v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories</title>
+      <link>https://arxiv.org/abs/2612.47174v1</link>
+      <guid isPermaLink="false">d-2259561174</guid>
+      <pubDate>Tue, 29 Dec 2026 18:54:39 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object transport movements to nine spatial targets. While trajectories exhibited classical bell-shaped velocity profiles, systematic deviations from expected straight-line paths emerged, particularly for central and outer targets, reflecting tilted movement planes. Velocity profiles further revealed consistent asymmetries, with predominantly positive skewness (faster velocity increase than decrease) in right-handed participants and opposite behavior in a left-handed participant. To quantify movement trajectory variability, we introduce a multi-metric framework to characterize variation within individuals across repeated trials as well as between different spatial targets, aiming to…&lt;/p&gt;
+&lt;p&gt;arXiv q-bio.NC · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47174v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching</title>
+      <link>https://arxiv.org/abs/2612.47173v1</link>
+      <guid isPermaLink="false">d-2ef7b2dbf1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:54:34 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less under them, the endpoint law of the exact flow does not account for it. Leaving the training set at constant coefficients then takes three or more fields, some subtracted. The conjunction of two conditions averages their fields and subtracts the unconditional one. If they favour one example each with log-odds $2B$, and no third example is as near to the midpoint of the two, it ends at this midpoint, …&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47173v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Selection Regret: Validating Automatic Evaluators for Robot Policies</title>
+      <link>https://arxiv.org/abs/2612.47170v1</link>
+      <guid isPermaLink="false">d-15ec42c7be</guid>
+      <pubDate>Tue, 29 Dec 2026 18:53:44 GMT</pubDate>
+      <category>数字产品与交互</category>
+      <description>&lt;p&gt;Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator&amp;apos;s top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use doubl…&lt;/p&gt;
+&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47170v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods</title>
+      <link>https://arxiv.org/abs/2612.47169v1</link>
+      <guid isPermaLink="false">d-0e2a1d2758</guid>
+      <pubDate>Tue, 29 Dec 2026 18:53:31 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL methods alongside two types of non-pretrained baselines, using one multi-objective hyperparameter search per SSL method and dataset. This comprehensive evaluation enables a detailed analysis of how learned representations transfer across tasks and how SSL models can be selected. We find that neither the SSL loss nor the evaluated label-free metrics enable reliable selection of the best checkpoint along the pretraining trajectory. An encoder selected for one downstream task does not consistently…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47169v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Poisson Limits of Bernoulli Bandits</title>
+      <link>https://arxiv.org/abs/2612.47167v1</link>
+      <guid isPermaLink="false">d-0eec1d6f4a</guid>
+      <pubDate>Tue, 29 Dec 2026 18:52:23 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;We study Bernoulli bandits in the ``hard luck&amp;apos;&amp;apos; parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson processes associated with possible action and context pairs, each with an unknown success rate per unit of sampling effort. The approximation captures the essential dynamics---in the limit of small success probabilities, randomness from action selection and exogenous contexts averages out, leaving only randomness from success arrivals. Between success arrivals, the dynamics evolve predictably according to an ordinary differential equation, conditional on the sampling allocations and observed succe…&lt;/p&gt;
+&lt;p&gt;arXiv stat.ML · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47167v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
+      <link>https://arxiv.org/abs/2612.47164v1</link>
+      <guid isPermaLink="false">d-d7ec1b2188</guid>
+      <pubDate>Tue, 29 Dec 2026 18:51:40 GMT</pubDate>
+      <category>数字产品与交互</category>
+      <description>&lt;p&gt;Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PR…&lt;/p&gt;
+&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47164v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med</title>
+      <link>https://arxiv.org/abs/2612.47157v1</link>
+      <guid isPermaLink="false">d-547c907e62</guid>
+      <pubDate>Tue, 29 Dec 2026 18:48:09 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across fed…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47157v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trojan Workers in Decentralized LLM Inference</title>
+      <link>https://arxiv.org/abs/2612.47153v1</link>
+      <guid isPermaLink="false">d-9d557b6880</guid>
+      <pubDate>Tue, 29 Dec 2026 18:47:22 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer&amp;apos;s hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitor…&lt;/p&gt;
+&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47153v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities</title>
+      <link>https://arxiv.org/abs/2612.47148v1</link>
+      <guid isPermaLink="false">d-c0dfbfa02c</guid>
+      <pubDate>Tue, 29 Dec 2026 18:44:15 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence at its lower end. Guaranteeing total variation control of the clean laws requires reaching the rounding scale, with variance inversely logarithmic in sequence length, while the upper end stops at the single-letter scale independently of length, with truncation cost linear in $C$. Under uniform replacement noise, we prove that any single sufficiently low level suffices. For reverse samplers with arbitrary scores, we prove that errors above a dimension-free scale receive decaying weights and tha…&lt;/p&gt;
+&lt;p&gt;arXiv stat.ML · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.47148v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reuse Layer: What compounds when AI engineers leave the room</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</link>
+      <guid isPermaLink="false">d-e5261753d8</guid>
+      <pubDate>Tue, 29 Dec 2026 16:52:04 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">d-a81372bf74</guid>
+      <pubDate>Tue, 29 Dec 2026 16:50:05 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.&lt;/p&gt;
+&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>60 of our biggest announcements in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="false">d-ccba761a2a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">d-2e0a7eb13a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>AI 与智能体</category>
+      <description>&lt;p&gt;Here are Google’s latest AI updates from December 2026&lt;/p&gt;
+&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
       <link>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</link>
@@ -26,185 +206,6 @@
       <category>AI 与智能体</category>
       <description>&lt;p&gt;Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI&amp;apos;s Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.&lt;/p&gt;
 &lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</link>
-      <guid isPermaLink="false">d-2a5aa13864</guid>
-      <pubDate>Mon, 28 Dec 2026 16:30:45 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>6 ways to stick to your 2027 resolutions with Search</title>
-      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-      <guid isPermaLink="false">d-737a32367c</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.&lt;/p&gt;
-&lt;p&gt;Google AI 官方博客 · 官方一手 · &lt;a href=&quot;https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation</title>
-      <link>https://arxiv.org/abs/2612.44685v1</link>
-      <guid isPermaLink="false">d-e4b1124161</guid>
-      <pubDate>Mon, 28 Dec 2026 11:33:29 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftM…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44685v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems</title>
-      <link>https://arxiv.org/abs/2612.44684v1</link>
-      <guid isPermaLink="false">d-fb45d6db28</guid>
-      <pubDate>Mon, 28 Dec 2026 11:33:28 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., the agents, that build them. Therefore, there is a potential mismatch between the agent-centric design of current infrastructures and the artifact-centric nature of user objectives. This mismatch may limit the realization of objectives across independent administrative domains, hinder the discovery and reuse of existing results, and introduce unnecessary dependencies between objectives and their executors. This paper introduces the Internet of Artifacts (IoA), an alternative architectural paradigm for interconnected AI systems that treats artifacts, rather than agents, as the fundamental abstr…&lt;/p&gt;
-&lt;p&gt;arXiv cs.NI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44684v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction</title>
-      <link>https://arxiv.org/abs/2612.44678v1</link>
-      <guid isPermaLink="false">d-11f87408e8</guid>
-      <pubDate>Mon, 28 Dec 2026 11:27:49 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains achieved by current low-complexity predictors are limited by error propagation, requiring frequent pilot transmission. This paper proposes an encoder-predictor-dual-decoder (EP2D) neural architecture that jointly refines the current-slot channel estimate and predicts the next slot&amp;apos;s channel frequency response through a modular weight-tied backbone. Differentiable soft expectation-maximization allows the multi-slot estimation-and-prediction recursion to be unrolled, enabling end-to-end training of EP2D with reduced error propagation under a curriculum learning strategy. Three interchangeable p…&lt;/p&gt;
-&lt;p&gt;arXiv eess.SP · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44678v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek</title>
-      <link>https://arxiv.org/abs/2612.44674v1</link>
-      <guid isPermaLink="false">d-a0e8b3c98e</guid>
-      <pubDate>Mon, 28 Dec 2026 11:27:08 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). The benchmark comprises 5,040 clips; a held-out validation set pairs training-excluded natural recordings from two training speakers with matched syntheses. The framework combines normalization-aware word/character error rates, an offline stack (WhisperX, UTMOS, ECAPA speaker similarity), an LLM audio judge, and a 3…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44674v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ModuleFit: Preserving Module Composition in Model Merge</title>
-      <link>https://arxiv.org/abs/2612.44671v1</link>
-      <guid isPermaLink="false">d-c847437c93</guid>
-      <pubDate>Mon, 28 Dec 2026 11:25:56 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an expert to its base weights barely changes its scores, whereas resetting a whole component causes a huge drop. We therefore propose Modulefit, which merges layer by layer: it fits each linear projection in closed form, then the attention and feed-forward components in turn, and finally the full decoder block, using only a few hundred unlabeled prompts per expert. Merging six Qwen3.5-9B experts, Modulefit reaches 98.9% of the experts&amp;apos; specialist average while retaining 96.9% of the base model&amp;apos;s general capability. We also open-source MergeBench-VL, a merging benchmark of six multimodal experts built…&lt;/p&gt;
-&lt;p&gt;arXiv cs.AI · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44671v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model</title>
-      <link>https://arxiv.org/abs/2612.44665v1</link>
-      <guid isPermaLink="false">d-97131af070</guid>
-      <pubDate>Mon, 28 Dec 2026 11:20:21 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. Trained on 1,103 measurements of lithium electrolytes, the cascade and a single-stage baseline with the same losses reach the same point accuracy (R^2 0.61 vs. 0.62), and both rank unseen compositions of known families: at room temperature, the 10% ranked first hold five times the base rate of fast conductors (sigma &amp;gt;= 1e-3 S/cm). The mean of the five nearest known compositions ranks about as well. The cascade&amp;apos;s advantage is in its intervals. On the rows that each model ranks first, its native 90% intervals are 2.5 decades wide, against 3.5 for the baseline&amp;apos;s and 3.4 for a quantile forest&amp;apos;s, a…&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44665v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations</title>
-      <link>https://arxiv.org/abs/2612.44654v1</link>
-      <guid isPermaLink="false">d-cbb520ae4b</guid>
-      <pubDate>Mon, 28 Dec 2026 11:10:52 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are calibrated and validated against point measurements only. Decametre-scale shortwave radiation maps derived from Low-Earth orbit (LEO) satellite imagery could fill this gap by providing a spatially resolved reference for super-resolving geostationary products and enhancing irradiance maps from all-sky camera networks. We present HeLEOsat, to our knowledge the first method to derive surface solar irradiance maps from LEO imagery that resolve individual clouds and their shadows at decametre scale, and evaluate its Sentinel-2 implementation on a 10 m grid. We combine a reflectance-derived cloud index, neural-network cloud detection, cloud-height estimates, and solar-satellite geometry to modulate clear-sky global horizontal irradiance (GHI). Over 290 overpasses at the Baseline Surface Radiat…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44654v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GeoAct: Queryable Geometric Representations for Autonomous Driving</title>
-      <link>https://arxiv.org/abs/2612.44652v1</link>
-      <guid isPermaLink="false">d-ebb8ed3b70</guid>
-      <pubDate>Mon, 28 Dec 2026 11:07:47 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point query asking where the surface seen at a pixel and time lies at a requested time. The encoder has about 100M parameters and is trained from projected LiDAR and monocular pseudo-labels, without distilling a large 3D model. On the NAVSIM/OpenScene test split it reaches 0.1093 AbsRel with no test-time scale alignment, more accurate than GeoX even with a per-scene oracle scale. Behind a frozen encoder, a trained adapter and DrivoR-based planner reach 91.78 PDMS, above a frozen GeoX memory under the same planner budget (90.83). Controlled continuations from one checkpoint reveal a trade-off: droppi…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44652v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\times 19$ Go</title>
-      <link>https://arxiv.org/abs/2612.44651v1</link>
-      <guid isPermaLink="false">d-e51a2c861f</guid>
-      <pubDate>Mon, 28 Dec 2026 11:07:18 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\times 19$ Go. We score board reading and move prediction on these positions and test board updates on separate games. We also release nested training cohorts from disjoint games with board, engine and mixed targets. Across three seeds, joint supervision improves board reconstruction without a consistent gain in move agreement over a token-matched control. On six tracking games, a fine-tuned model reads 65 of 66 images exactly but makes no exact updates in 60 attempts, even with the true previous board and a decoder that enforces valid output. Handing the update to a rule engine, starting from the model&amp;apos;s own reading, recovers every state. Models can…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44651v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Predictive Information to Intervention Value in Time Series Foundation Models</title>
-      <link>https://arxiv.org/abs/2612.44650v1</link>
-      <guid isPermaLink="false">d-2eb66ef0d0</guid>
-      <pubDate>Mon, 28 Dec 2026 11:05:53 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile loss by 2.75% without target recurrence and raised it by 1.83% with recurrence. Scaling the entire cross-series attention output in its original proportions reproduced 91.72% of the contrast in absolute savings. Can earlier observations guide the choice of intervention? In a separate study of 18,432 sets of histories, Chronos-2 always saw 2,048 observations. A learned rule seeing 1,024 beat the best fixed choice among four forecasts on a bounded criterion, yet saved only 0.04% of native loss before clipping. Earlier observations retained value for an ideal chooser. The learned rule showed no c…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CL · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44650v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms</title>
-      <link>https://arxiv.org/abs/2612.44648v1</link>
-      <guid isPermaLink="false">d-1d7ac5c2ba</guid>
-      <pubDate>Mon, 28 Dec 2026 11:02:20 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicted preferences. We compared learned and constant rewards restricted to the same region near demonstrations. On Formation, the constant earned higher return under a tight restriction (1,021 versus 792). With a wider restriction, both returns fell and the ranking reversed (329 versus 540). On Escort, the learned reward reduced drift at the wider setting, but all 20 gated policies had higher tracking error than a stationary reference over a fixed window.&lt;/p&gt;
-&lt;p&gt;arXiv cs.MA · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44648v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent</title>
-      <link>https://arxiv.org/abs/2612.44646v1</link>
-      <guid isPermaLink="false">d-def49c2e68</guid>
-      <pubDate>Mon, 28 Dec 2026 11:01:34 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\geq 0$), and each observed subgradient has norm at most $L$. The exact minimax value is the minimum of the usual regret bound over stepsizes $1/(c+μt)$, with $ c\geq 0$ and $c+μ&amp;gt;0$. One box gives the matching lower bound even when the learner uses the domain and the full losses to choose its coefficients. If the adversary observes each play, the lower bound holds for every realization of a randomized projected span method. Among methods that subtract a fixed linear combination of observed gradients from the current iterate before projection, optimality forces the first $T-1$ updates to coincide with OGD. Allowing combinations of past iterates yields other …&lt;/p&gt;
-&lt;p&gt;arXiv cs.LG · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44646v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs</title>
-      <link>https://arxiv.org/abs/2612.44641v1</link>
-      <guid isPermaLink="false">d-3e4b0dacae</guid>
-      <pubDate>Mon, 28 Dec 2026 10:56:04 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through spatial or temporal perturbations. However, spatial and temporal understanding jointly emerge from a unified causal encoding process through which visual evidence propagates within the language model. By analyzing this process, we uncover a coarse-to-fine visual evidence pathway: the model first organizes and broadly integrates video information within and across frames, then selectively retrieves query-relevant evidence, and finally consolidates it into answer representations. Building on this finding, we propose Retrieval-Head Contrastive Decoding (RHCD), a training-free method that dynamically identifies query-relevant retrieval heads based on changes in visual attention induced by query conditioning. RHCD contrasts normal decoding with a counterfactual branch that suppresses the visu…&lt;/p&gt;
-&lt;p&gt;arXiv cs.CV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44641v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NICER: Neural Image Codecs with Randomness for Perceptual Quality Adaptation</title>
-      <link>https://arxiv.org/abs/2612.44640v1</link>
-      <guid isPermaLink="false">d-23fd6a1690</guid>
-      <pubDate>Mon, 28 Dec 2026 10:55:03 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Neural image codecs often produce blurry reconstructions at low bit rates. While perceptual codecs and quality enhancement methods improve perceptual quality, they often require complex adversarial training or incur excessive decoding overhead. To address these limitations, we propose NICER, which introduces randomness on the decoder side to steer existing neural image decoders towards perceptually realistic reconstructions without retraining the entire codec. NICER employs Noise Transform modules that inject random noise during decoding to enhance the realism of decoded images. NICER is optimized using Wasserstein Distortion, which aligns local statistics between the input and reconstructed images. This allows reconstructed textures to deviate from the exact ground truth while remaining perceptually plausible. Extensive experiments show that NICER significantly improves the perceptual quality of decoded images across multiple metrics, including LPIPS, DISTS, and NIQE.&lt;/p&gt;
-&lt;p&gt;arXiv eess.IV · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.44640v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dedicated cryptanalysis safeguards for Gemini</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <guid isPermaLink="false">d-5de0ad4cef</guid>
-      <pubDate>Sun, 27 Dec 2026 14:50:31 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Google DeepMind · 官方一手 · &lt;a href=&quot;https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1</link>
-      <guid isPermaLink="false">d-720ec9fde9</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <category>医疗健康</category>
-      <description>&lt;p&gt;Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In the mouse primary somatosensory cortex, the Slit receptor Roundabout 1 (ROBO1) localized to apical dendrites at all five ages examined between postnatal days 8 and 36. In cultured mouse hippocampal neurons, ROBO1 was enriched at the tips of multiple neurites at 2 days in vitro (DIV2). Across two independent cultures, SLIT1 treatment from DIV2 to DIV8 increased mean total dendritic length by 143 m and mean branch number by 3.19 per neuron relative to controls. Sholl analysis showed the greatest increases in complexity at proximal and intermediate distances from the soma. At DIV17, the mean spi…&lt;/p&gt;
-&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
