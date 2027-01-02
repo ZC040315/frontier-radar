@@ -5,7 +5,7 @@
     <link>https://zc040315.github.io/frontier-radar/</link>
     <description>由我自己策展的前沿科技信息源。只收一手来源（学术一手 + 官方一手），不收媒体转载。订阅源里有两类条目：带解读的「正式条目」，和只有原文摘要的「每日线索」——正文都直接写在条目里，不点开网站也能读完。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:15:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:47:14 GMT</lastBuildDate>
     <generator>前沿雷达 · scripts/build-feed.mjs</generator>
     <!-- 本次共 35 条：正式条目最多 15，每日线索最多 20 -->
     <item>
@@ -159,53 +159,53 @@
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</link>
-      <guid isPermaLink="false">d-dcc498817c</guid>
-      <pubDate>Wed, 30 Dec 2026 23:30:18 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">d-6defddefff</guid>
-      <pubDate>Wed, 30 Dec 2026 19:26:23 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.&lt;/p&gt;
-&lt;p&gt;AWS 机器学习博客 · 官方一手 · &lt;a href=&quot;https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AnthroVLA: Towards Human-Like Whole-Body Intelligence</title>
-      <link>https://arxiv.org/abs/2612.49157v1</link>
-      <guid isPermaLink="false">d-69e3afde82</guid>
-      <pubDate>Wed, 30 Dec 2026 18:59:49 GMT</pubDate>
-      <category>数字产品与交互</category>
-      <description>&lt;p&gt;Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchore…&lt;/p&gt;
-&lt;p&gt;arXiv cs.RO · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.49157v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In-context calibration enables universal motor decoding across individuals, tasks and species</title>
-      <link>https://arxiv.org/abs/2612.49156v1</link>
-      <guid isPermaLink="false">d-1f2f42ae2e</guid>
-      <pubDate>Wed, 30 Dec 2026 18:59:37 GMT</pubDate>
+      <title>Human commitment to goals and subgoals is supported by distinct progress momentum signals in the brain</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.19.775509v1</link>
+      <guid isPermaLink="false">d-7b34977dc6</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <category>医疗健康</category>
-      <description>&lt;p&gt;Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferr…&lt;/p&gt;
-&lt;p&gt;arXiv q-bio.NC · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.49156v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;Human goal pursuit is characterized by a remarkable capacity for persistence, yet requires flexibility when ongoing behavior ceases to be advantageous. What neural computations reconcile these competing demands? Using functional neuroimaging and a freely navigated hierarchical goal-pursuit paradigm, we identify progress momentum as a candidate computation underlying human persistence. Progress momentum, which integrates accumulated progress with the experienced rate of progress, outperforms competing accounts, including prospective valuation, in explaining behavioral choices and predicts neural activity in ventromedial prefrontal cortex (vmPFC) beyond shared task controls. We further trace a neural architecture for progress momentum computations across the goal hierarchy. Whereas medial frontal, parietal, and striatal regions represent goal progress momentum between successive decisions, frontal pole represents subgoal progress momentum during action selection. This hierarchical organ…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.19.775509v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Threat Protection Configuration for AI-Assisted Programming</title>
-      <link>https://arxiv.org/abs/2612.49152v1</link>
-      <guid isPermaLink="false">d-94946ca3d6</guid>
-      <pubDate>Wed, 30 Dec 2026 18:58:26 GMT</pubDate>
-      <category>AI 与智能体</category>
-      <description>&lt;p&gt;AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses. Our design process identified two classes …&lt;/p&gt;
-&lt;p&gt;arXiv cs.HC · 学术一手 · &lt;a href=&quot;https://arxiv.org/abs/2612.49152v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+      <title>Viral disruption of MOV10-LINE-1 complexes leads to MDA5 activation during hepatitis D virus infection</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.30.777548v1</link>
+      <guid isPermaLink="false">d-9b2333c8b0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Hepatitis D virus (HDV) infection affects more than twelve million people worldwide, frequently causing a profound interferon induction and the most severe form of viral hepatitis. Although melanoma differentiation-associated protein 5 (MDA5) is known to be the key sensor of innate immunity in HDV infection, the exact nature of its activating ligand has remained unclear. Here, we combined complementary RNA-protein interaction approaches to identify HDV-induced RNA ligands for MDA5. We found that endogenous LINE-1 RNA, rather than viral RNA, is the major immune-activating RNA species and triggers interferon-stimulated gene expression in HDV infection. Mechanistically, we show that during HDV infection, hepatitis D antigen (HDAg) directly interacts with the RNA helicase MOV10, thereby disrupting the otherwise efficient sequestration of LINE-1 RNA. As a consequence, LINE-1 RNA becomes accessible to cytoplasmic MDA5, resulting in innate immune activation. Notably, HDV genomic and antigeno…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.30.777548v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From field reports to climate grids: verifying collection localities of ticks (Acari: Ixodida) in Algeria, Morocco and Tunisia</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.30.776738v1</link>
+      <guid isPermaLink="false">d-20cdb447cd</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Georeferencing errors in vector occurrence datasets can silently distort climate-based distribution and disease-risk models. In these models, each tick record takes the climate of the grid cell where it is placed. We traced 754 Algerian, Moroccan and Tunisian records in a regional compilation to 125 country-specific reference entries. Of these, 71 entries representing 65 publications documented 135 collection localities. These comprised 91 stations, 19 geographical areas and 25 administrative areas. Fifteen localities had no corresponding row in the compilation, including 11 Tunisian delegations from one study. A further 51 place names lacked a stated extent. Positions were consistent with the source description at some geographical scale for 87 localities, including six checked only for membership of the named delegation. The comparison identified 24 displacements, three transcription errors and four justified corrections by the compilers. A separate count by publication and locality…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.30.776738v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>VevoTEC: A tool for Visualizing the evolutionary Transformation of Ecological Communities</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.27.776966v1</link>
+      <guid isPermaLink="false">d-7256ddad21</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;The fitness effect of a mutation depends not only on the genotypic background in which it occurs, but also on the composition of the population in which the de novo mutant arises. Present work on fitness landscapes is beginning to address this fact, but tools for systematically representing the topology of such eco-evolutionary landscapes is lacking. To address this, we conceptualize `set transition graphs&amp;apos; that represent the effect of de novo mutations on genetically polymorphic or multi-species communities, and introduce a new tool called VevoTEC, available as an R shiny app, that plots these graphs bassed on user input and highlights their key features.&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.27.776966v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A reference-calibrated snapshot framework for per-cell circadian amplitude reveals cell-type-resolved clock damping in human diabetic islets</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.29.776307v1</link>
+      <guid isPermaLink="false">d-7e3c080942</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医疗健康</category>
+      <description>&lt;p&gt;Snapshots of dissociated single-cell transcriptomes lack sampling-time metadata, which renders circadian phase unidentifiable: a measured phase distribution confounds per-cell oscillator amplitude with inter-cellular coherence. We formalize this amplitude-coherence degeneracy and introduce a reference-calibrated framework that measures per-cell circadian amplitude with an orthonormalised template fitted on non-diabetic cells - a score validated against time-resolved gold standards (mouse islet time series, error 0.9 h; human synchronized-islet cells, 1.04 h), genetic perturbation (Bmal1-deficient tissues, ~60% lower) and two independent probabilistic models (Tempo, scRITMO). Applying the framework across public human cohorts, we build the first cell-type-resolved clock-amplitude atlas of human pancreatic islets (48 donors; beta, alpha and delta cells; a 177-donor resource table, Table S1). In this atlas, T2D donor beta cells show reduced amplitude (1.445 vs 1.371; donor-level permutat…&lt;/p&gt;
+&lt;p&gt;bioRxiv · 学术一手 · &lt;a href=&quot;https://www.biorxiv.org/content/10.64898/2026.12.29.776307v1&quot;&gt;原文出处&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://zc040315.github.io/frontier-radar/daily.html&quot;&gt;在站内看全部每日线索 →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
